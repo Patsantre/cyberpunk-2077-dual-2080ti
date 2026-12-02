@@ -1,0 +1,122 @@
+{
+  "run": "uhd-fg-b2",
+  "official": {
+    "averageFps": 29.938045501708984,
+    "minFps": 29.86376190185547,
+    "maxFps": 30.124656677246094,
+    "time": 64.23265075683594,
+    "frameNumber": 1923
+  },
+  "settings": {
+    "gameVersion": "2.5",
+    "benchmarkName": "base\\streaming\\test\\benchmark\\benchmark.gamedef",
+    "gpuName": "NVIDIA GeForce RTX 2080 Ti",
+    "gpuMemory": 22528,
+    "gpuDriverVersion": "Nvidia v 59599 [r62115_experimental-11.0-20261123b...#<truncated>#",
+    "cpuName": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+    "systemMemory": 128706,
+    "macProductName": "",
+    "osName": "Windows 10 Pro",
+    "osVersion": "10.0.19045",
+    "presetName": "Custom",
+    "presetLocalizedName": "UI-Settings-Video-QualitySetting-Custom",
+    "textureQualityPresetLocalizedName": "UI-Settings-Video-QualitySetting-Low",
+    "renderWidth": 3840,
+    "renderHeight": 2160,
+    "windowMode": 1,
+    "verticalSync": false,
+    "fpsClamp": 30,
+    "upscalingType": 0,
+    "frameGenerationType": 0,
+    "DLAAEnabled": false,
+    "DLAASharpness": 0.0,
+    "DLSSEnabled": false,
+    "DLSSPreset": 2,
+    "DLSSDEnabled": false,
+    "DLSSQuality": 0,
+    "DLSSSharpness": 0.0,
+    "DLSSFrameGenEnabled": false,
+    "DLSSMultiFrameGenEnabled": false,
+    "DLSSMultiFrameGenFrameToGenerate": 0,
+    "FSR2Enabled": false,
+    "FSR2Quality": 0,
+    "FSR2Sharpness": 0.5,
+    "FSR3Enabled": false,
+    "FSR3Quality": 0,
+    "FSR3Sharpness": 0.5,
+    "FSR3FrameGenEnabled": false,
+    "FSR4Enabled": false,
+    "FSR4Quality": 2147483647,
+    "FSR4Sharpness": 3.4028234663852886e+38,
+    "XeSSEnabled": false,
+    "XeSSQuality": 0,
+    "XeSSSharpness": 0.5,
+    "XeSSFrameGenEnabled": false,
+    "MFXEnabled": false,
+    "MFXQuality": 0,
+    "MFXSharpness": 0.0,
+    "MFXFrameGenEnabled": false,
+    "DRSEnabled": false,
+    "DRSTargetFPS": 30,
+    "DRSMinimalResolutionPercentage": 65,
+    "DRSMaximalResolutionPercentage": 85,
+    "CASSharpeningEnabled": false,
+    "FSREnabled": false,
+    "FSRQuality": 0,
+    "rayTracingEnabled": false,
+    "rayTracedReflections": false,
+    "rayTracedSunShadows": false,
+    "rayTracedLocalShadows": false,
+    "rayTracedLightingQuality": 0,
+    "rayTracedPathTracingEnabled": false
+  },
+  "csv_frames": 1923,
+  "csv_seconds": 64.23289,
+  "csv_minus_official_seconds": 0.000239,
+  "within_csv_rounding_of_official_duration": true,
+  "official_fps_recomputed": 29.938,
+  "csv_fps": 29.9379,
+  "gap_ms_p50_p95_p99_max": [
+    33.33,
+    33.489,
+    35.033,
+    48.43
+  ],
+  "one_percent_low_fps": 24.5727,
+  "frame_counts_above_ms": {
+    "25": 1923,
+    "33.33": 953,
+    "50": 0,
+    "100": 0,
+    "250": 0,
+    "1000": 0
+  },
+  "slowest_frames": [
+    {
+      "index": 1890,
+      "ms": 48.43,
+      "seconds_from_start_when_frame_ended": 63.166
+    },
+    {
+      "index": 1440,
+      "ms": 47.81,
+      "seconds_from_start_when_frame_ended": 48.1341
+    },
+    {
+      "index": 1140,
+      "ms": 47.65,
+      "seconds_from_start_when_frame_ended": 38.1102
+    },
+    {
+      "index": 690,
+      "ms": 47.26,
+      "seconds_from_start_when_frame_ended": 23.0854
+    },
+    {
+      "index": 240,
+      "ms": 45.62,
+      "seconds_from_start_when_frame_ended": 8.0546
+    }
+  ],
+  "intervals_250ms_or_longer": 0
+}

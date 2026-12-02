@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+: "${CUDA_HOME:=/usr/local/cuda}"
+: "${CAPTURE_HEADERS:=../stream/deps/include}"
+"$CUDA_HOME/bin/nvcc" -ptx -arch=compute_75 -O3 scale.cu -o scale.ptx
+gcc -O2 -I"$CAPTURE_HEADERS" -I"$CUDA_HOME/include" capture-native.c -lcuda -ldl -o capture-native

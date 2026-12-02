@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+ulimit -c 0
+cd -- "$(dirname -- "$0")"
+b=$(pwd)
+export DISPLAY="${DISPLAY:-:0}" WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-lsfg-bench}"
+export XDG_DATA_HOME="$b/deps/root/usr/share" LD_LIBRARY_PATH="$b/deps/root/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export LSFG_LEGACY=1 LSFG_MULTIPLIER=2 LSFG_PERFORMANCE_MODE=1 LSFG_FLOW_SCALE=0.5
+export LSFG_DLL_PATH="${LSFG_DLL_PATH:-$HOME/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll}"
+exec ./stream "$@"

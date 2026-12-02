@@ -1,0 +1,1 @@
+Ensure maximum latency of 2 frames with KHR_present_wait.

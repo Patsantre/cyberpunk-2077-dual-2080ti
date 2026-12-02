@@ -1,0 +1,8 @@
+/stream/deps/
+/stream/build/
+/stream/stream
+/stream/kernels.ptx
+/native/capture-native
+/native/scale.ptx
+/uhd/compiled/
+/recordings/

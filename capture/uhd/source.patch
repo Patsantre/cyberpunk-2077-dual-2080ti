@@ -1,0 +1,103 @@
+--- a/stream/io.c
++++ b/stream/io.c
+@@ -21,3 +21,3 @@
+  NVFBC_CREATE_HANDLE_PARAMS ch={.dwVersion=NVFBC_CREATE_HANDLE_PARAMS_VER};F(api.nvFBCCreateHandle(&handle,&ch));
+- NVFBC_CREATE_CAPTURE_SESSION_PARAMS cs={.dwVersion=NVFBC_CREATE_CAPTURE_SESSION_PARAMS_VER,.eCaptureType=NVFBC_CAPTURE_SHARED_CUDA,.eTrackingType=NVFBC_TRACKING_SCREEN,.frameSize={2560,1440},.dwSamplingRateMs=8,.bPushModel=NVFBC_TRUE,.bAllowDirectCapture=NVFBC_TRUE};
++ NVFBC_CREATE_CAPTURE_SESSION_PARAMS cs={.dwVersion=NVFBC_CREATE_CAPTURE_SESSION_PARAMS_VER,.eCaptureType=NVFBC_CAPTURE_SHARED_CUDA,.eTrackingType=NVFBC_TRACKING_SCREEN,.frameSize={0,0},.dwSamplingRateMs=8,.bPushModel=NVFBC_TRUE,.bAllowDirectCapture=NVFBC_TRUE};
+  F(api.nvFBCCreateCaptureSession(handle,&cs));NVFBC_TOCUDA_SETUP_PARAMS set={.dwVersion=NVFBC_TOCUDA_SETUP_PARAMS_VER,.eBufferFormat=NVFBC_BUFFER_FORMAT_BGRA};F(api.nvFBCToCudaSetUp(handle,&set));
+@@ -25,5 +25,5 @@
+  F(api.nvFBCToCudaGrabFrame(handle,&grab));fprintf(stderr,"CAPTURE %u %u bytes %u\n",info.dwWidth,info.dwHeight,info.dwByteSize);
+- return (info.dwWidth==2560 && info.dwHeight==1440 && info.dwByteSize==2560u*1440*4)?0:6;
++ return (info.dwWidth==3840 && info.dwHeight==2160 && info.dwByteSize==3840u*2160*4)?0:6;
+ }
+-int next_capture(CUdeviceptr *p){F(api.nvFBCToCudaGrabFrame(handle,&grab));*p=devptr;return 0;}
++int next_capture(CUdeviceptr *p){F(api.nvFBCToCudaGrabFrame(handle,&grab));if(info.dwWidth!=3840 || info.dwHeight!=2160 || info.dwByteSize!=3840u*2160*4)return 6;*p=devptr;return 0;}
+ 
+--- a/stream/kernels.cu
++++ b/stream/kernels.cu
+@@ -6,4 +6,4 @@
+  if(j>=2048)return;
+- unsigned x=(j*557u+53u)%2560, y=(j*233u+(j/37u)*151u+71u)%1440;
+- uchar4 p=pixels[y*2560+x];unsigned rgb=p.x+256u*p.y+65536u*p.z;
++ unsigned x=(j*557u+53u)%3840, y=(j*233u+(j/37u)*151u+71u)%2160;
++ uchar4 p=pixels[y*3840+x];unsigned rgb=p.x+256u*p.y+65536u*p.z;
+  atomicXor(result,((uint64_t)(rgb+1)*(0x9e3779b97f4a7c15ull+2ull*j))^(uint64_t(rgb)<<(j%32)));
+@@ -12,4 +12,4 @@
+  int x=blockIdx.x*blockDim.x+threadIdx.x,y=blockIdx.y*blockDim.y+threadIdx.y;
+- if(x>=2560||y>=1440)return;
+- uchar4 a=p[y*2560+x];
++ if(x>=3840||y>=2160)return;
++ uchar4 a=p[y*3840+x];
+  ushort4 v=make_ushort4(__half_as_ushort(__float2half(a.z/255.f)),__half_as_ushort(__float2half(a.y/255.f)),__half_as_ushort(__float2half(a.x/255.f)),__half_as_ushort(__float2half(1.f)));
+--- a/stream/resources.inc
++++ b/stream/resources.inc
+@@ -20,3 +20,3 @@
+   VkExternalMemoryImageCreateInfo ext={.sType=VK_STRUCTURE_TYPE_EXTERNAL_MEMORY_IMAGE_CREATE_INFO,.handleTypes=VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD_BIT};
+-  VkImageCreateInfo ci={.sType=VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO,.pNext=&ext,.imageType=VK_IMAGE_TYPE_2D,.format=VK_FORMAT_R16G16B16A16_SFLOAT,.extent={2560,1440,1},.mipLevels=1,.arrayLayers=1,.samples=VK_SAMPLE_COUNT_1_BIT,.tiling=VK_IMAGE_TILING_OPTIMAL,.usage=VK_IMAGE_USAGE_TRANSFER_DST_BIT|VK_IMAGE_USAGE_TRANSFER_SRC_BIT|VK_IMAGE_USAGE_SAMPLED_BIT|VK_IMAGE_USAGE_STORAGE_BIT};
++  VkImageCreateInfo ci={.sType=VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO,.pNext=&ext,.imageType=VK_IMAGE_TYPE_2D,.format=VK_FORMAT_R16G16B16A16_SFLOAT,.extent={3840,2160,1},.mipLevels=1,.arrayLayers=1,.samples=VK_SAMPLE_COUNT_1_BIT,.tiling=VK_IMAGE_TILING_OPTIMAL,.usage=VK_IMAGE_USAGE_TRANSFER_DST_BIT|VK_IMAGE_USAGE_TRANSFER_SRC_BIT|VK_IMAGE_USAGE_SAMPLED_BIT|VK_IMAGE_USAGE_STORAGE_BIT};
+   VkImage image;VK(vkCreateImage(dev,&ci,0,&image));VkMemoryRequirements req;vkGetImageMemoryRequirements(dev,image,&req);
+@@ -28,3 +28,3 @@
+   CUDA_EXTERNAL_MEMORY_HANDLE_DESC ed={.type=CU_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD,.handle.fd=fd,.size=req.size,.flags=CUDA_EXTERNAL_MEMORY_DEDICATED};CUexternalMemory em;CC(cuImportExternalMemory(&em,&ed));
+-  CUDA_EXTERNAL_MEMORY_MIPMAPPED_ARRAY_DESC ad={.arrayDesc={.Width=2560,.Height=1440,.Format=CU_AD_FORMAT_HALF,.NumChannels=4,.Flags=CUDA_ARRAY3D_SURFACE_LDST},.numLevels=1};
++  CUDA_EXTERNAL_MEMORY_MIPMAPPED_ARRAY_DESC ad={.arrayDesc={.Width=3840,.Height=2160,.Format=CU_AD_FORMAT_HALF,.NumChannels=4,.Flags=CUDA_ARRAY3D_SURFACE_LDST},.numLevels=1};
+   CUmipmappedArray mm;CUarray ar;CC(cuExternalMemoryGetMappedMipmappedArray(&mm,em,&ad));CC(cuMipmappedArrayGetLevel(&ar,mm,0));
+--- a/stream/stream.cpp
++++ b/stream/stream.cpp
+@@ -26,3 +26,3 @@
+ #define C(e) check((e),#e)
+-constexpr size_t rawsize=2560ull*1440*4, nvsize=3840ull*2160*3/2;
++constexpr size_t rawsize=3840ull*2160*4, nvsize=3840ull*2160*3/2;
+ struct Slot{double due,input;bool ready=false;};
+@@ -85,3 +85,3 @@
+  auto present=(decltype(&LSFG_3_1P::presentContext))dlsym(ls,"_ZN9LSFG_3_1P14presentContextEiiRKSt6vectorIiSaIiEE");if(!create||!present)return 6;
+- int id=create(imagefds[0],imagefds[1],{imagefds[2]},VkExtent2D{2560,1440},VK_FORMAT_R16G16B16A16_SFLOAT);
++ int id=create(imagefds[0],imagefds[1],{imagefds[2]},VkExtent2D{3840,2160},VK_FORMAT_R16G16B16A16_SFLOAT);
+  select(1);CUdeviceptr raw=alloc(rawsize),nv=alloc(nvsize);CUmodule mod;CUfunction half,convert;
+@@ -105,3 +105,3 @@
+  select(0);setenv("DISABLE_LSFG","1",1);unsetenv("DRI_PRIME");if(open_encoder(ctx[0],slots))_Exit(7);
+- fprintf(stderr,"READY mode=%s capture=%s processing=%s encoder=%s source=BGRA 2560x1440 output=NV12 3840x2160 LSFG context=%d\n",argv[1],render_bus,processing_bus,render_bus,id);fflush(stderr);
++ fprintf(stderr,"READY mode=%s capture=%s processing=%s encoder=%s source=BGRA 3840x2160 output=NV12 3840x2160 LSFG context=%d\n",argv[1],render_bus,processing_bus,render_bus,id);fflush(stderr);
+  std::thread encoder([&]{select(0);for(unsigned j=0;;j++){int i=j%8;std::unique_lock<std::mutex>lk(mx);cv.wait(lk,[&]{return items[i].ready||done;});if(!items[i].ready)break;auto s=items[i];lk.unlock();until(s.due);double available=now(),finished;if(encode_one(j,i,clip,s.input,available,&finished))_Exit(8);lk.lock();items[i].ready=false;lk.unlock();cv.notify_all();}});
+@@ -112,3 +112,3 @@
+   if(frame&&h==prior){dups++;continue;}prior=h;
+-  transfer(1,raw,src,rawsize);unsigned idx=frame%2;void*pa[]={&raw,&surfaces[idx]};C(cuLaunchKernel(half,160,90,1,16,16,1,0,st[1],pa,nullptr));
++  transfer(1,raw,src,rawsize);unsigned idx=frame%2;void*pa[]={&raw,&surfaces[idx]};C(cuLaunchKernel(half,240,135,1,16,16,1,0,st[1],pa,nullptr));
+   CUDA_EXTERNAL_SEMAPHORE_SIGNAL_PARAMS signal{};C(cuSignalExternalSemaphoresAsync(&external_sems[0],&signal,1,st[1]));
+--- a/stream/bootstrap.c
++++ b/stream/bootstrap.c
+@@ -16,4 +16,4 @@
+ #define VK(x) do {VkResult _r=(x);if (_r!=VK_SUCCESS && _r!=VK_SUBOPTIMAL_KHR){fprintf(stderr,"ERROR %s = %d\n",#x,_r);return 2;}} while(0)
+-#define W 2560
+-#define H 1440
++#define W 3840
++#define H 2160
+ static struct wl_compositor* comp;static struct xdg_wm_base* wm;static struct wp_presentation* pres;static int configured;
+--- a/native/capture-native.c
++++ b/native/capture-native.c
+@@ -36,3 +36,3 @@
+  NVFBC_CREATE_HANDLE_PARAMS ch={.dwVersion=NVFBC_CREATE_HANDLE_PARAMS_VER};F(api.nvFBCCreateHandle(&handle,&ch));
+- NVFBC_CREATE_CAPTURE_SESSION_PARAMS cs={.dwVersion=NVFBC_CREATE_CAPTURE_SESSION_PARAMS_VER,.eCaptureType=NVFBC_CAPTURE_SHARED_CUDA,.eTrackingType=NVFBC_TRACKING_SCREEN,.frameSize={2560,1440},.dwSamplingRateMs=8,.bPushModel=NVFBC_TRUE,.bAllowDirectCapture=NVFBC_TRUE};
++ NVFBC_CREATE_CAPTURE_SESSION_PARAMS cs={.dwVersion=NVFBC_CREATE_CAPTURE_SESSION_PARAMS_VER,.eCaptureType=NVFBC_CAPTURE_SHARED_CUDA,.eTrackingType=NVFBC_TRACKING_SCREEN,.frameSize={0,0},.dwSamplingRateMs=8,.bPushModel=NVFBC_TRUE,.bAllowDirectCapture=NVFBC_TRUE};
+  F(api.nvFBCCreateCaptureSession(handle,&cs));NVFBC_TOCUDA_SETUP_PARAMS set={.dwVersion=NVFBC_TOCUDA_SETUP_PARAMS_VER,.eBufferFormat=NVFBC_BUFFER_FORMAT_BGRA};F(api.nvFBCToCudaSetUp(handle,&set));
+@@ -42,3 +42,3 @@
+ 
+- const uint32_t srcw=2560,srch=1440,w=3840,h=2160;
++ const uint32_t srcw=3840,srch=2160,w=3840,h=2160;
+  const size_t srcbytes=(size_t)srcw*srch*4;
+@@ -68,3 +68,3 @@
+  C(cuModuleLoad(&kernels,"scale.ptx")); C(cuModuleGetFunction(&upscale,kernels,"upscale"));
+- fprintf(stderr, "ROUTE capture=GPU0:2560x1440:BGRA transfer=%s scaler_and_NVENC=%s:4K_HEVC\n",
++ fprintf(stderr, "ROUTE capture=GPU0:3840x2160:BGRA transfer=%s scaler_and_NVENC=%s:4K_HEVC\n",
+          dual ? "peer-kernel" : "local-D2D", dual ? "GPU1" : "GPU0");
+@@ -88,3 +88,3 @@
+       void *copy_args[] = {&devptr, &source};
+-      C(cuLaunchKernel(send_frame, 3600,1,1, 256,1,1, 0, sender, copy_args, NULL));
++      C(cuLaunchKernel(send_frame, (srcw*srch/4+255)/256,1,1, 256,1,1, 0, sender, copy_args, NULL));
+       C(cuStreamSynchronize(sender));
+--- a/native/scale.cu
++++ b/native/scale.cu
+@@ -32,3 +32,3 @@
+     const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+-    if (i < 2560u * 1440u / 4u) peer[i] = display[i];
++    if (i < 3840u * 2160u / 4u) peer[i] = display[i];
+ }

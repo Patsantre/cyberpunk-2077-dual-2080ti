@@ -1,0 +1,322 @@
+{
+  "timing": "data/runs/native-a2/frames.rows",
+  "clip": "recordings/native-a2/stream.hevc",
+  "layout": "native",
+  "clip_bytes": 507181475,
+  "clip_sha256": "57c755b578f0d2e85ec3424dc8453e1a4a8782467694e2e331147c71b7f899ca",
+  "full_clip_verified_frames": 4866,
+  "stream": {
+    "codec_name": "hevc",
+    "width": 3840,
+    "height": 2160,
+    "has_b_frames": 0
+  },
+  "window": [
+    9799.37915244,
+    9849.37915244
+  ],
+  "source_capture_event_type": "NvFBC_bIsNewFrame",
+  "source_captured_updates": {
+    "events": 2996,
+    "intervals": 2995,
+    "fps_between_first_and_last": 59.916,
+    "events_per_requested_second": 59.92,
+    "gap_ms_p50_p95_p99_max": [
+      16.6637,
+      19.2199,
+      20.1704,
+      33.4035
+    ],
+    "one_percent_low_fps": 47.169,
+    "gaps_over_25ms": 2,
+    "minimum_events_in_full_second": 59
+  },
+  "packet_ready": {
+    "events": 2996,
+    "intervals": 2995,
+    "fps_between_first_and_last": 59.921,
+    "events_per_requested_second": 59.92,
+    "gap_ms_p50_p95_p99_max": [
+      16.4866,
+      20.7073,
+      23.3038,
+      31.0436
+    ],
+    "one_percent_low_fps": 41.291,
+    "gaps_over_25ms": 3,
+    "minimum_events_in_full_second": 58
+  },
+  "stage_delays": {
+    "original": {
+      "captured_input_to_ready_packet_ms_p50_p95": [
+        15.5639,
+        17.0588
+      ],
+      "encoder_entry_to_ready_ms_p50_p95": [
+        14.301,
+        15.5694
+      ]
+    }
+  },
+  "encoded_video_megabits_per_window_second": 55.05,
+  "decoded_changed_by_patch_mae": {
+    "0.25": {
+      "events": 2991,
+      "intervals": 2990,
+      "fps_between_first_and_last": 59.821,
+      "events_per_requested_second": 59.82,
+      "gap_ms_p50_p95_p99_max": [
+        16.4867,
+        20.766,
+        23.3331,
+        37.9453
+      ],
+      "one_percent_low_fps": 38.387,
+      "gaps_over_25ms": 8,
+      "minimum_events_in_full_second": 58
+    },
+    "1.0": {
+      "events": 2990,
+      "intervals": 2989,
+      "fps_between_first_and_last": 59.801,
+      "events_per_requested_second": 59.8,
+      "gap_ms_p50_p95_p99_max": [
+        16.4866,
+        20.7853,
+        23.3419,
+        37.9453
+      ],
+      "one_percent_low_fps": 37.828,
+      "gaps_over_25ms": 9,
+      "minimum_events_in_full_second": 58
+    },
+    "2.0": {
+      "events": 2938,
+      "intervals": 2937,
+      "fps_between_first_and_last": 58.761,
+      "events_per_requested_second": 58.76,
+      "gap_ms_p50_p95_p99_max": [
+        16.502,
+        21.3543,
+        32.6772,
+        83.1179
+      ],
+      "one_percent_low_fps": 21.757,
+      "gaps_over_25ms": 39,
+      "minimum_events_in_full_second": 43
+    }
+  },
+  "interpolation_sample": null,
+  "overview_frames_row_major": [
+    {
+      "index": 0,
+      "packet_ready": 9774.46802323,
+      "inside_window": false
+    },
+    {
+      "index": 114,
+      "packet_ready": 9776.46997903,
+      "inside_window": false
+    },
+    {
+      "index": 233,
+      "packet_ready": 9778.47171239,
+      "inside_window": false
+    },
+    {
+      "index": 350,
+      "packet_ready": 9780.48251992,
+      "inside_window": false
+    },
+    {
+      "index": 459,
+      "packet_ready": 9782.48595894,
+      "inside_window": false
+    },
+    {
+      "index": 566,
+      "packet_ready": 9784.46855325,
+      "inside_window": false
+    },
+    {
+      "index": 686,
+      "packet_ready": 9786.47092914,
+      "inside_window": false
+    },
+    {
+      "index": 806,
+      "packet_ready": 9788.47275826,
+      "inside_window": false
+    },
+    {
+      "index": 926,
+      "packet_ready": 9790.4740164,
+      "inside_window": false
+    },
+    {
+      "index": 1046,
+      "packet_ready": 9792.4776628,
+      "inside_window": false
+    },
+    {
+      "index": 1166,
+      "packet_ready": 9794.47848517,
+      "inside_window": false
+    },
+    {
+      "index": 1286,
+      "packet_ready": 9796.48106379,
+      "inside_window": false
+    },
+    {
+      "index": 1406,
+      "packet_ready": 9798.48098432,
+      "inside_window": false
+    },
+    {
+      "index": 1526,
+      "packet_ready": 9800.47973044,
+      "inside_window": true
+    },
+    {
+      "index": 1646,
+      "packet_ready": 9802.48405996,
+      "inside_window": true
+    },
+    {
+      "index": 1765,
+      "packet_ready": 9804.4697626,
+      "inside_window": true
+    },
+    {
+      "index": 1885,
+      "packet_ready": 9806.4713747,
+      "inside_window": true
+    },
+    {
+      "index": 2005,
+      "packet_ready": 9808.47279604,
+      "inside_window": true
+    },
+    {
+      "index": 2125,
+      "packet_ready": 9810.47655611,
+      "inside_window": true
+    },
+    {
+      "index": 2245,
+      "packet_ready": 9812.4763693,
+      "inside_window": true
+    },
+    {
+      "index": 2365,
+      "packet_ready": 9814.47579701,
+      "inside_window": true
+    },
+    {
+      "index": 2484,
+      "packet_ready": 9816.47806796,
+      "inside_window": true
+    },
+    {
+      "index": 2604,
+      "packet_ready": 9818.47698758,
+      "inside_window": true
+    },
+    {
+      "index": 2724,
+      "packet_ready": 9820.48063236,
+      "inside_window": true
+    },
+    {
+      "index": 2844,
+      "packet_ready": 9822.48264,
+      "inside_window": true
+    },
+    {
+      "index": 2964,
+      "packet_ready": 9824.48424003,
+      "inside_window": true
+    },
+    {
+      "index": 3084,
+      "packet_ready": 9826.48066342,
+      "inside_window": true
+    },
+    {
+      "index": 3204,
+      "packet_ready": 9828.48277012,
+      "inside_window": true
+    },
+    {
+      "index": 3324,
+      "packet_ready": 9830.48250644,
+      "inside_window": true
+    },
+    {
+      "index": 3443,
+      "packet_ready": 9832.4705246,
+      "inside_window": true
+    },
+    {
+      "index": 3563,
+      "packet_ready": 9834.47038277,
+      "inside_window": true
+    },
+    {
+      "index": 3683,
+      "packet_ready": 9836.47541054,
+      "inside_window": true
+    },
+    {
+      "index": 3803,
+      "packet_ready": 9838.47927625,
+      "inside_window": true
+    },
+    {
+      "index": 3923,
+      "packet_ready": 9840.47545905,
+      "inside_window": true
+    },
+    {
+      "index": 4043,
+      "packet_ready": 9842.48280888,
+      "inside_window": true
+    },
+    {
+      "index": 4162,
+      "packet_ready": 9844.48462129,
+      "inside_window": true
+    },
+    {
+      "index": 4282,
+      "packet_ready": 9846.4786715,
+      "inside_window": true
+    },
+    {
+      "index": 4402,
+      "packet_ready": 9848.48562208,
+      "inside_window": true
+    },
+    {
+      "index": 4521,
+      "packet_ready": 9850.47051396,
+      "inside_window": false
+    },
+    {
+      "index": 4642,
+      "packet_ready": 9852.48279776,
+      "inside_window": false
+    },
+    {
+      "index": 4761,
+      "packet_ready": 9854.48110651,
+      "inside_window": false
+    },
+    {
+      "index": 4848,
+      "packet_ready": 9856.48739784,
+      "inside_window": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+READY mode=link capture=0000:03:00.0 processing=0000:04:00.0 encoder=0000:03:00.0 source=BGRA 3840x2160 output=NV12 3840x2160

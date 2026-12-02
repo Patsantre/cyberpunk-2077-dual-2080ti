@@ -1,0 +1,1 @@
+ROUTE capture=GPU0:3840x2160:BGRA transfer=local-D2D scaler_and_NVENC=GPU0:4K_HEVC

@@ -1,0 +1,23 @@
+# Source only in the process tree for an in-process LSFG game pass.
+lsfg_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+lsfg_game_data="$lsfg_root/deps/game-layer/share"
+python3 - "$lsfg_root" "$lsfg_game_data" <<'PY'
+from pathlib import Path
+import json, sys
+root, data = map(Path, sys.argv[1:])
+relative = Path("vulkan/implicit_layer.d/VkLayer_LS_frame_generation.json")
+manifest = json.loads((root / "deps/root/usr/share" / relative).read_text())
+manifest["layer"]["library_path"] = str((root / "deps/root/usr/lib/liblsfg-vk.so").resolve(strict=True))
+target = data / relative
+target.parent.mkdir(parents=True, exist_ok=True)
+target.write_text(json.dumps(manifest, indent=2) + "\n")
+PY
+export XDG_DATA_DIRS="$lsfg_game_data:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+export VK_ADD_IMPLICIT_LAYER_PATH="$lsfg_game_data/vulkan/implicit_layer.d"
+lsfg_render_pci=${CAPTURE_RENDER_PCI:-0000:03:00.0}
+export DRI_PRIME="pci-${lsfg_render_pci//[:.]/_}!"
+unset lsfg_render_pci
+export LSFG_LEGACY=1 LSFG_MULTIPLIER=2 LSFG_PERFORMANCE_MODE=1 LSFG_FLOW_SCALE=0.5
+export LSFG_DLL_PATH="${LSFG_DLL_PATH:-$HOME/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll}"
+unset DISABLE_LSFG
+unset lsfg_root lsfg_game_data

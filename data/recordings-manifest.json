@@ -1,0 +1,193 @@
+{
+  "recordings": [
+    {
+      "run": "fg-a1",
+      "host_path": "recordings/fg-a1/stream.hevc",
+      "bytes": 514433139,
+      "sha256": "8293b77d109e069017c7abe9859363d57b12f30ca72643162acfe3cfc0287ce3",
+      "decoded_frames": 5002,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-a2",
+      "host_path": "recordings/fg-a2/stream.hevc",
+      "bytes": 507715103,
+      "sha256": "3508f91d285f537671520fe126adc91b3d08719d25b3e840ce78480bfc36cb7c",
+      "decoded_frames": 4926,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-b1",
+      "host_path": "recordings/fg-b1/stream.hevc",
+      "bytes": 510343091,
+      "sha256": "3d2d4581fe4a7e7197d7e9da4da55f11361a26435c6104385822267c53288f77",
+      "decoded_frames": 4944,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-b2",
+      "host_path": "recordings/fg-b2/stream.hevc",
+      "bytes": 511968831,
+      "sha256": "7643caa13b7a896bf806bd685adc27060e1071f0c7d3c903aa1da43d823a26f3",
+      "decoded_frames": 4970,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-loc1",
+      "host_path": "recordings/fg-loc1/stream.hevc",
+      "bytes": 599393434,
+      "sha256": "3cb9b346710871d1b5aa813f58aeb9dbe527a6fb519ac7d99039ae20843ea91f",
+      "decoded_frames": 6300,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-loc2",
+      "host_path": "recordings/fg-loc2/stream.hevc",
+      "bytes": 542740031,
+      "sha256": "fe99662fe84de96bc0b64b86817d6c0e1c6ddceec1ca599add37486c15fddf21",
+      "decoded_frames": 5672,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-ram",
+      "host_path": "recordings/fg-ram/stream.hevc",
+      "bytes": 509632482,
+      "sha256": "97e30006b11ef462f13482a64514508ef41d1145fa5fcacc9fe524d5cdd94184",
+      "decoded_frames": 4944,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "fg-ram2",
+      "host_path": "recordings/fg-ram2/stream.hevc",
+      "bytes": 510545460,
+      "sha256": "c4ed0958830ce9f054983980293cef613ddf2857fd352f8c1d8d304b9157fc13",
+      "decoded_frames": 4948,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "native-a1",
+      "host_path": "recordings/native-a1/stream.hevc",
+      "bytes": 500269242,
+      "sha256": "332a8510f4ebccdb7c2b3419b75f6413b9944807a141c131eddb0eb26d4f964c",
+      "decoded_frames": 4837,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "native-a2",
+      "host_path": "recordings/native-a2/stream.hevc",
+      "bytes": 507181475,
+      "sha256": "57c755b578f0d2e85ec3424dc8453e1a4a8782467694e2e331147c71b7f899ca",
+      "decoded_frames": 4866,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "native-b1",
+      "host_path": "recordings/native-b1/stream.hevc",
+      "bytes": 503303763,
+      "sha256": "ca1248c3a1b20431d1f22a325c8dc79442121a0b9df77369335bb287e53dc97b",
+      "decoded_frames": 4807,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "native-b2",
+      "host_path": "recordings/native-b2/stream.hevc",
+      "bytes": 505114844,
+      "sha256": "3c0d5cc40271a4732dafd895484d30b534b9af9c83360531b921a9f96c3dc1cf",
+      "decoded_frames": 4854,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "uhd-fg-a1",
+      "host_path": "recordings/uhd-fg-a1/stream.hevc",
+      "bytes": 518976145,
+      "sha256": "c1f293cd2da4fb801588b9ddec3c0d4c1204f04626f6d3c10b353b78417a05e9",
+      "decoded_frames": 4952,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "uhd-fg-a2",
+      "host_path": "recordings/uhd-fg-a2/stream.hevc",
+      "bytes": 516083509,
+      "sha256": "d469f15d7d1a80716e92730b63fd6acf1f3d902f36debc39630495bcef26cc7b",
+      "decoded_frames": 4930,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "uhd-fg-b1",
+      "host_path": "recordings/uhd-fg-b1/stream.hevc",
+      "bytes": 519536576,
+      "sha256": "1cd42010a5ada4366b8e5e8cbf3a79e21c59527c53382bf67f0f645a5d81184c",
+      "decoded_frames": 4932,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "uhd-fg-b2",
+      "host_path": "recordings/uhd-fg-b2/stream.hevc",
+      "bytes": 521736091,
+      "sha256": "7821e5244a553795a2a286b1fd565661715e559509953d2f4ac5afcc8a745bb3",
+      "decoded_frames": 4958,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "uhd-raw",
+      "host_path": "recordings/uhd-raw/stream.hevc",
+      "bytes": 375551121,
+      "sha256": "12de8e8ad8d3af3aa51b271562e3b04a271a2fc7ae29c432eadfc27eeb5a520d",
+      "decoded_frames": 3677,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    }
+  ],
+  "count": 17,
+  "bytes_total": 8674524337
+}

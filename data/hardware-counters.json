@@ -1,0 +1,326 @@
+{
+  "link": {
+    "scene_offset_seconds": [
+      21.468,
+      24.468
+    ],
+    "capture_offset_seconds": [
+      2.776,
+      5.776
+    ],
+    "counters": [
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 3182,
+        "average_pct": 1.46606,
+        "max_pct": 53,
+        "nonzero": 155
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 3182,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 3182,
+        "average_pct": 0.85449,
+        "max_pct": 32,
+        "nonzero": 121
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 3182,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 3182,
+        "average_pct": 1.56285,
+        "max_pct": 16,
+        "nonzero": 2901
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 3182,
+        "average_pct": 1.08297,
+        "max_pct": 4,
+        "nonzero": 3182
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 2621,
+        "average_pct": 0.84891,
+        "max_pct": 25,
+        "nonzero": 113
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 2621,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 2621,
+        "average_pct": 1.44334,
+        "max_pct": 42,
+        "nonzero": 135
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 2621,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 2621,
+        "average_pct": 0.22625,
+        "max_pct": 1,
+        "nonzero": 593
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 2621,
+        "average_pct": 1.0,
+        "max_pct": 1,
+        "nonzero": 2621
+      }
+    ]
+  },
+  "ram": {
+    "scene_offset_seconds": [
+      36.142,
+      39.142
+    ],
+    "capture_offset_seconds": [
+      2.537,
+      5.537
+    ],
+    "counters": [
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 3141,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 3141,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 3141,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 3141,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 3141,
+        "average_pct": 6.68099,
+        "max_pct": 87,
+        "nonzero": 2945
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 3141,
+        "average_pct": 4.58803,
+        "max_pct": 94,
+        "nonzero": 3141
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 2620,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 2620,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 2620,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 2620,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 2620,
+        "average_pct": 3.29313,
+        "max_pct": 87,
+        "nonzero": 801
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 2620,
+        "average_pct": 6.31183,
+        "max_pct": 78,
+        "nonzero": 2620
+      }
+    ]
+  },
+  "native-dual": {
+    "scene_offset_seconds": [
+      51.137,
+      54.137
+    ],
+    "capture_offset_seconds": [
+      3.298,
+      6.298
+    ],
+    "counters": [
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 2844,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 2844,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 2844,
+        "average_pct": 0.8815,
+        "max_pct": 28,
+        "nonzero": 123
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 2844,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 2844,
+        "average_pct": 2.61603,
+        "max_pct": 31,
+        "nonzero": 2654
+      },
+      {
+        "gpu_pci": "0000:03:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 2844,
+        "average_pct": 1.06259,
+        "max_pct": 3,
+        "nonzero": 2844
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Requests User Data [Throughput %]",
+        "samples": 2622,
+        "average_pct": 0.87757,
+        "max_pct": 25,
+        "nonzero": 117
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink RX Responses User Data [Throughput %]",
+        "samples": 2622,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Requests User Data [Throughput %]",
+        "samples": 2622,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "NVLink TX Responses User Data [Throughput %]",
+        "samples": 2622,
+        "average_pct": 0.0,
+        "max_pct": 0,
+        "nonzero": 0
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe RX Throughput [Throughput %]",
+        "samples": 2622,
+        "average_pct": 0.21014,
+        "max_pct": 1,
+        "nonzero": 551
+      },
+      {
+        "gpu_pci": "0000:04:00.0",
+        "metric": "PCIe TX Throughput [Throughput %]",
+        "samples": 2622,
+        "average_pct": 1.0,
+        "max_pct": 1,
+        "nonzero": 2622
+      }
+    ]
+  }
+}

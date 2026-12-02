@@ -1,0 +1,1 @@
+READY mode=single capture=0000:03:00.0 processing=0000:03:00.0 encoder=0000:03:00.0 source=BGRA 2560x1440 output=NV12 3840x2160

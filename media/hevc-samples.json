@@ -1,0 +1,32 @@
+{
+  "asset": "hevc-samples-1440p.zip",
+  "zip_sha256": "805d49c7606ab0b816ab435c5fbdcf722e00eed974e3cdfb7ec37ee76b1560d8",
+  "samples": [
+    {
+      "run": "fg-a1",
+      "first_packet_index_in_full_recording": 2520,
+      "coded_frames": 434,
+      "hevc_bytes": 48583285,
+      "hevc_sha256": "00ca932dbdb169ee6d865c5550b6a361408386160858b1d290ef6656a6a7ef72",
+      "rows_sha256": "2da51c6e013711a2886fd3e5dc115ac372d11cfc4809f84815e14908a291a29f",
+      "analysis_window_monotonic_seconds": [
+        9015.665234926348,
+        9021.625234926347
+      ],
+      "expected_changed_fps_threshold_1": 54.11
+    },
+    {
+      "run": "fg-b1",
+      "first_packet_index_in_full_recording": 2520,
+      "coded_frames": 368,
+      "hevc_bytes": 42353959,
+      "hevc_sha256": "d09a14554618f408fdd14473b140b255b2605fbca76e13421a92d55ee2d1b4a1",
+      "rows_sha256": "e2919c6f888195cd5734ddf6e6ef853d52053698fd31f868cf82b450e2b35661",
+      "analysis_window_monotonic_seconds": [
+        9116.404467532851,
+        9122.404467532851
+      ],
+      "expected_changed_fps_threshold_1": 59.781
+    }
+  ]
+}

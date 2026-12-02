@@ -1,0 +1,7 @@
+lsfg-vk: Loaded configuration for GameThread:
+  Multiplier: 2
+  Flow Scale: 0.5
+  Performance Mode: Enabled
+lsfg-vk: Vulkan instance layer initialized successfully.
+lsfg-vk: Vulkan device layer initialized successfully.
+lsfg-vk: Swapchain context created (using 5 images).

@@ -1,0 +1,11 @@
+{
+  "lsfg_library_mapped": true,
+  "profile": {
+    "DRI_PRIME": "pci-0000_03_00_0!",
+    "LSFG_FLOW_SCALE": "0.5",
+    "VKD3D_VULKAN_DEVICE": "0",
+    "LSFG_LEGACY": "1",
+    "LSFG_MULTIPLIER": "2",
+    "LSFG_PERFORMANCE_MODE": "1"
+  }
+}

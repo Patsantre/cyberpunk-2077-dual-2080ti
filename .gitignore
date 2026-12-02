@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+capture/stream/build/
+capture/stream/deps/
+capture/stream/stream
+capture/stream/*.ptx
+capture/native/capture-native
+capture/native/*.ptx
+capture/uhd/compiled/
+*.hevc

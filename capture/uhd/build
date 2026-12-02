@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Build both captures for native 3840x2160 input in their own private directory.
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+stream=$(realpath ../stream)
+native=$(realpath ../native)
+out="$PWD/compiled"
+mkdir -p "$out"/{stream/deps,native}
+cp ../pci.h "$out/pci.h"
+cp "$stream"/{rebuild,run-stream,stream.cpp,bootstrap.c,io.c,resources.inc,kernels.cu} "$out/stream/"
+cp -a "$stream"/deps/{root,include} "$out/stream/deps/"
+cp "$native"/{build,capture-native.c,scale.cu} "$out/native/"
+patch -d "$out" --batch --forward -p1 < source.patch
+"$out/stream/rebuild"
+CAPTURE_HEADERS="$out/stream/deps/include" "$out/native/build"
+(cd "$out" && sha256sum stream/{stream,kernels.ptx} native/{capture-native,scale.ptx} > SHA256SUMS)
+cat "$out/SHA256SUMS"

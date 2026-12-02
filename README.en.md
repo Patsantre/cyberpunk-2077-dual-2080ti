@@ -1,0 +1,15 @@
+# Cyberpunk 2077 on two RTX 2080 Ti cards
+
+[Русская версия](README.md)
+
+The game rendered on GPU0. We moved the same external Lossless Scaling frame generator from GPU0 to GPU1 over NVLink while keeping the in-game cap at 30 FPS and encoding 4K HEVC on GPU0. In the built-in benchmark at **native 4K**, this raised the measured rate of distinct picture updates from **53.5–53.6 to 58.7–59.2 per second**. The 95th-percentile gap between updates fell from **40.5–42.3 to 19.5–20.4 ms**. The game reported about 29.9 FPS in both modes. Combined GPU power went from about 154 W to 195–196 W.
+
+At a **1440p render resolution** with 4K output, the equivalent comparison was **55.0–55.3 vs. 56.8–57.7 updates/s**. In a separate test, an in-process LSFG Vulkan layer on one card achieved **59.85 updates/s** in both runs with the game's limiter disabled.
+
+The two-GPU comparison used two runs per mode in A–B–B–A order. Each analyzed 50-second window comes from the built-in camera sequence. A distinct update crosses a mean luma change of one level out of 255 on at least one of four sampled patches of the decoded video. At 4K the gain was 10.1% by this measure, or 6.6% at a threshold of 0.25. The endpoint was the encoder’s ready packet. A physical monitor or controller was not instrumented.
+
+The test rig used a Xeon E5-2697 v3, two 22 GiB RTX 2080 Ti cards, a 125 W limit per GPU and a 32 GiB BAR1 per card. Cyberpunk 2077 v2.5 ran under Proton Experimental on Linux. Ray tracing, dynamic resolution and in-game frame generation were disabled.
+
+[Measurements by run](data/series.csv) · [Verification scripts](analysis/README.md) · [Capture source and build](capture/README.md) · [Six-second comparison](media/comparison-1440p.mp4) · [Original HEVC samples](media/README.md)
+
+This is an unofficial experiment and is not endorsed by CD PROJEKT RED. [Fan content guidelines](https://www.cdprojektred.com/en/fan-content)

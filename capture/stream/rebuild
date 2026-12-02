@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+mkdir -p build
+protocols=$(pkg-config --variable=pkgdatadir wayland-protocols)
+for spec in xdg-shell:xdg-stage presentation-time:wp-stage viewporter:viewport; do
+    protocol=${spec%:*}
+    output=${spec#*:}
+    xml="$protocols/stable/$protocol/$protocol.xml"
+    wayland-scanner client-header "$xml" "build/$output.h"
+    wayland-scanner private-code "$xml" "build/$output.c"
+done
+cuda=${CUDA_HOME:-/usr/local/cuda}
+cflags=(-O2 -fPIC -Ideps/include -Ibuild "-I$cuda/include")
+for source in bootstrap.c io.c build/xdg-stage.c build/wp-stage.c build/viewport.c; do
+    name=$(basename "$source" .c)
+    gcc "${cflags[@]}" -c "$source" -o "build/$name.o"
+done
+"$cuda/bin/nvcc" -ptx -arch=compute_75 -O3 kernels.cu -o kernels.ptx
+g++ -std=c++17 -O2 "-I$cuda/include" -Ideps/include stream.cpp \
+    build/{bootstrap,io,xdg-stage,wp-stage,viewport}.o \
+    -l:libvulkan.so.1 -l:libwayland-client.so.0 -lcuda -ldl -pthread -o stream

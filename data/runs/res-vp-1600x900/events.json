@@ -1,0 +1,22 @@
+[
+  {
+    "event": "launcher_started",
+    "monotonic": 11289.966333409,
+    "unix": 946676532.1615033
+  },
+  {
+    "event": "new_report_directory",
+    "monotonic": 11304.208708552,
+    "unix": 946676546.4038782
+  },
+  {
+    "event": "frames_csv_created",
+    "monotonic": 11385.907468447,
+    "unix": 946676628.102638
+  },
+  {
+    "event": "summary_json_complete",
+    "monotonic": 11385.908307706,
+    "unix": 946676628.1034772
+  }
+]
