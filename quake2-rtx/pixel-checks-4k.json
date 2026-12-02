@@ -1,0 +1,44 @@
+{
+  "split-a": {
+    "frame": 120,
+    "x": [
+      2160,
+      3600
+    ],
+    "y": [
+      540,
+      1620
+    ],
+    "identical_pixels": 1555200,
+    "presented_sha256": "f218706006bea0661ce4fa75f64e5cfbbb5cc6db9d077cca090231bf21716995",
+    "gpu1_sha256": "f218706006bea0661ce4fa75f64e5cfbbb5cc6db9d077cca090231bf21716995"
+  },
+  "split-b": {
+    "frame": 120,
+    "x": [
+      2160,
+      3600
+    ],
+    "y": [
+      540,
+      1620
+    ],
+    "identical_pixels": 1555200,
+    "presented_sha256": "dafef29ddc6f311a454206a0354f2d1ccfb6d6242da5d7ddcc825fa42ee1f14e",
+    "gpu1_sha256": "dafef29ddc6f311a454206a0354f2d1ccfb6d6242da5d7ddcc825fa42ee1f14e"
+  },
+  "split-c": {
+    "frame": 120,
+    "x": [
+      2160,
+      3600
+    ],
+    "y": [
+      540,
+      1620
+    ],
+    "identical_pixels": 1555200,
+    "presented_sha256": "5a42fb59dac3a5b7e3202acc465e30a6f79fb8e05dcb3fadaa35d9fe8dcdd375",
+    "gpu1_sha256": "5a42fb59dac3a5b7e3202acc465e30a6f79fb8e05dcb3fadaa35d9fe8dcdd375"
+  }
+}

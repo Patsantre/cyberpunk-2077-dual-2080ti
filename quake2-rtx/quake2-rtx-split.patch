@@ -1,0 +1,869 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index d4eda26..3acde6b 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -27,6 +27,7 @@ execute_process(
+ 
+ OPTION(CONFIG_GL_RENDERER "Enable GL renderer" ON)
+ OPTION(CONFIG_VKPT_RENDERER "Enable VKPT renderer" ON)
++OPTION(CONFIG_LINUX_SPLIT_FRAME "Build the Linux CUDA/Vulkan split-frame experiment" OFF)
+ OPTION(CONFIG_VKPT_ENABLE_DEVICE_GROUPS "Enable device groups (multi-gpu) support" ON)
+ OPTION(CONFIG_VKPT_ENABLE_IMAGE_DUMPS "Enable image dumping functionality" OFF)
+ OPTION(CONFIG_USE_CURL "Use CURL for HTTP support" ON)
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 398297b..6d8c532 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -579,6 +579,20 @@ IF(UNIX)
+     TARGET_LINK_LIBRARIES(server dl rt m pthread)
+     IF(TARGET client)
+         TARGET_LINK_LIBRARIES(client m)
++        if(CONFIG_LINUX_SPLIT_FRAME)
++            if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux" OR NOT CONFIG_VKPT_RENDERER)
++                message(FATAL_ERROR "Split frame requires Linux and VKPT")
++            endif()
++            find_path(Q2_CUDA_INCLUDE cuda.h HINTS "$ENV{CUDA_PATH}/include" /usr/local/cuda/include)
++            find_library(Q2_CUDA_DRIVER cuda)
++            if(NOT Q2_CUDA_INCLUDE OR NOT Q2_CUDA_DRIVER)
++                message(FATAL_ERROR "Split frame requires CUDA driver headers and libcuda")
++            endif()
++            target_compile_definitions(client PRIVATE Q2RTX_SPLIT_FRAME=1)
++            target_sources(client PRIVATE client/split_frame.c refresh/vkpt/split_transfer.c)
++            target_include_directories(client PRIVATE "${Q2_CUDA_INCLUDE}")
++            target_link_libraries(client "${Q2_CUDA_DRIVER}")
++        endif()
+     ENDIF()
+ ENDIF()
+ 
+diff --git a/src/client/view.c b/src/client/view.c
+index a236b81..340c606 100644
+--- a/src/client/view.c
++++ b/src/client/view.c
+@@ -19,6 +19,7 @@ with this program; if not, write to the Free Software Foundation, Inc.,
+ // cl_view.c -- player rendering positioning
+ 
+ #include "client.h"
++#include "split_frame.h"
+ #include "shared/debug.h"
+ 
+ //=============
+@@ -616,7 +617,7 @@ void V_RenderView(void)
+         qsort(cl.refdef.entities, cl.refdef.num_entities, sizeof(cl.refdef.entities[0]), entitycmpfnc);
+     }
+ 
+-    R_RenderFrame(&cl.refdef);
++    split_view(&cl.refdef);
+ #if USE_DEBUG
+     if (cl_stats->integer)
+         Com_Printf("ent:%i  lt:%i  part:%i\n", r_numentities, r_numdlights, r_numparticles);
+diff --git a/src/refresh/vkpt/main.c b/src/refresh/vkpt/main.c
+index 8493ca6..17c9290 100644
+--- a/src/refresh/vkpt/main.c
++++ b/src/refresh/vkpt/main.c
+@@ -38,6 +38,9 @@ with this program; if not, write to the Free Software Foundation, Inc.,
+ #include "physical_sky.h"
+ #include "conversion.h"
+ #include "../../client/client.h"
++#include "../../client/split_frame.h"
++#include "split_transfer.h"
++
+ #include "../../client/ui/ui.h"
+ 
+ #include "shader/vertex_buffer.h"
+@@ -1052,6 +1055,7 @@ init_vulkan(void)
+ 
+ 	for(int i = 0; i < num_devices; i++) 
+ 	{
++		if (split_role() && i != split_role() - 1) continue;
+ 		VkPhysicalDeviceDriverProperties driver_properties = {
+ 			.sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DRIVER_PROPERTIES,
+ 			.pNext = NULL
+@@ -1423,11 +1427,15 @@ init_vulkan(void)
+ 	};
+ 
+ 	uint32_t max_extension_count = LENGTH(vk_requested_device_extensions_common);
++	if (split_role()) ++max_extension_count;
+ 	max_extension_count += max(LENGTH(vk_requested_device_extensions_ray_pipeline), LENGTH(vk_requested_device_extensions_ray_query));
+ 	max_extension_count += NUM_OPTIONAL_DEVICE_EXTENSIONS;
+ 
+ 	const char** device_extensions = alloca(sizeof(char*) * max_extension_count);
+ 	uint32_t device_extension_count = 0;
++#ifdef Q2RTX_SPLIT_FRAME
++	if (split_role()) device_extensions[device_extension_count++] = VK_KHR_EXTERNAL_MEMORY_FD_EXTENSION_NAME;
++#endif
+ 
+ 	append_string_list(device_extensions, &device_extension_count, max_extension_count, 
+ 		vk_requested_device_extensions_common, LENGTH(vk_requested_device_extensions_common));
+@@ -2780,7 +2788,8 @@ prepare_ubo(refdef_t *fd, mleaf_t* viewleaf, const reference_mode_t* ref_mode, c
+ 	ubo->projection_fov_scale[0] = fov_scale[0];
+ 	ubo->projection_fov_scale[1] = fov_scale[1];
+ 	ubo->pt_projection = render_world ? cvar_pt_projection->integer : 0; // always use rectilinear projection when rendering the player setup view
+-	ubo->current_frame_idx = qvk.frame_counter;
++	ubo->split_tile[0] = split_in_frame ? (float)split_role() : 0.f;
++	ubo->current_frame_idx = split_in_frame ? split_frame_id : qvk.frame_counter;
+ 	ubo->width = qvk.extent_render.width;
+ 	ubo->height = qvk.extent_render.height;
+ 	ubo->prev_width = qvk.extent_render_prev.width;
+@@ -2840,7 +2849,7 @@ prepare_ubo(refdef_t *fd, mleaf_t* viewleaf, const reference_mode_t* ref_mode, c
+ 
+ 		// swap the checkerboard fields every frame in reference or noisy mode to accumulate 
+ 		// both reflection and refraction in every pixel
+-		ubo->pt_swap_checkerboard = (qvk.frame_counter & 1);
++		ubo->pt_swap_checkerboard = (ubo->current_frame_idx & 1);
+ 
+ 		if (ref_mode->enable_accumulation)
+ 		{
+@@ -2915,7 +2924,7 @@ prepare_ubo(refdef_t *fd, mleaf_t* viewleaf, const reference_mode_t* ref_mode, c
+ 
+ 	if (qvk.effective_aa_mode == AA_MODE_UPSCALE)
+ 	{
+-		int taa_index = (int)(qvk.frame_counter % NUM_TAA_SAMPLES);
++		int taa_index = (int)(ubo->current_frame_idx % NUM_TAA_SAMPLES);
+ 		ubo->sub_pixel_jitter[0] = taa_samples[taa_index][0];
+ 		ubo->sub_pixel_jitter[1] = taa_samples[taa_index][1];
+ 	}
+@@ -3623,6 +3632,15 @@ R_EndFrame_RTX(void)
+ 		frame_ready = false;
+ 	}
+ 
++	bool composed = split_in_frame;
++#ifdef Q2RTX_SPLIT_FRAME
++	bool sampled = split_trace_world || split_in_frame;
++	split_trace_world = false;
++	if (composed) {
++		cmd_buf = split_compose(cmd_buf);
++		split_in_frame = false;
++	}
++#endif
+ 	vkpt_draw_submit_stretch_pics(cmd_buf);
+ 
+ 	VkSemaphore wait_semaphores[] = { qvk.semaphores[qvk.current_frame_index][0].image_available };
+@@ -3641,7 +3659,7 @@ R_EndFrame_RTX(void)
+ 		cmd_buf,
+ 		qvk.queue_graphics,
+ 		(1 << qvk.device_count) - 1,
+-		LENGTH(wait_semaphores), wait_semaphores, wait_stages, wait_device_indices,
++		composed ? 0 : LENGTH(wait_semaphores), wait_semaphores, wait_stages, wait_device_indices,
+ 		qvk.device_count, signal_semaphores, signal_device_indices,
+ 		qvk.fences_frame_sync[qvk.current_frame_index]);
+ 
+@@ -3692,10 +3710,17 @@ R_EndFrame_RTX(void)
+ 	}
+ #endif
+ 
++#ifdef Q2RTX_SPLIT_FRAME
++	if (sampled) split_capture_composite();
++#endif
+ 	VkResult res_present = vkQueuePresentKHR(qvk.queue_graphics, &present_info);
+ 	if(res_present == VK_ERROR_OUT_OF_DATE_KHR || res_present == VK_SUBOPTIMAL_KHR) {
+ 		recreate_swapchain();
+ 	}
++
++#ifdef Q2RTX_SPLIT_FRAME
++	if (sampled) split_trace_present(vkpt_refdef.fd);
++#endif
+ 	qvk.frame_counter++;
+ }
+ 
+diff --git a/src/refresh/vkpt/shader/direct_lighting.rgen b/src/refresh/vkpt/shader/direct_lighting.rgen
+index 6261eca..8475528 100644
+--- a/src/refresh/vkpt/shader/direct_lighting.rgen
++++ b/src/refresh/vkpt/shader/direct_lighting.rgen
+@@ -142,6 +142,7 @@ direct_lighting(ivec2 ipos, bool is_odd_checkerboard, out vec3 high_freq, out ve
+ void
+ main() 
+ {
++	if (outside_split_tile()) return;
+ 	ivec2 ipos = ivec2(rt_LaunchID.xy);
+ 	if(rt_LaunchID.z != 0)
+ 		ipos.x += global_ubo.width / 2;
+diff --git a/src/refresh/vkpt/shader/global_ubo.h b/src/refresh/vkpt/shader/global_ubo.h
+index 2a3a996..ea421a9 100644
+--- a/src/refresh/vkpt/shader/global_ubo.h
++++ b/src/refresh/vkpt/shader/global_ubo.h
+@@ -202,7 +202,7 @@ with this program; if not, write to the Free Software Foundation, Inc.,
+ 	GLOBAL_UBO_VAR_LIST_DO(vec2,            projection_fov_scale) \
+ 	GLOBAL_UBO_VAR_LIST_DO(vec2,            projection_fov_scale_prev) \
+ 	\
+-	GLOBAL_UBO_VAR_LIST_DO(vec3,            padding) \
++	GLOBAL_UBO_VAR_LIST_DO(vec3,            split_tile) \
+ 	GLOBAL_UBO_VAR_LIST_DO(int,             pt_projection) \
+ 	\
+ 	GLOBAL_UBO_VAR_LIST_DO(uvec4,           easu_const0) \
+diff --git a/src/refresh/vkpt/shader/indirect_lighting.rgen b/src/refresh/vkpt/shader/indirect_lighting.rgen
+index 917f8ca..b93b2c2 100644
+--- a/src/refresh/vkpt/shader/indirect_lighting.rgen
++++ b/src/refresh/vkpt/shader/indirect_lighting.rgen
+@@ -461,6 +461,7 @@ indirect_lighting(
+ void
+ main() 
+ {
++	if (outside_split_tile()) return;
+ 	ivec2 ipos = ivec2(rt_LaunchID.xy);
+ 	if(rt_LaunchID.z != 0)
+ 		ipos.x += global_ubo.width / 2;
+diff --git a/src/refresh/vkpt/shader/path_tracer_rgen.h b/src/refresh/vkpt/shader/path_tracer_rgen.h
+index a70660a..c5d5d62 100644
+--- a/src/refresh/vkpt/shader/path_tracer_rgen.h
++++ b/src/refresh/vkpt/shader/path_tracer_rgen.h
+@@ -143,6 +143,15 @@ ivec2 get_image_position()
+ 	return pos;
+ }
+ 
++// Film-space tiles overlap by 32 pixels to feed the spatial filters near the seam.
++bool outside_split_tile()
++{
++    int role = int(global_ubo.split_tile.x);
++    int x = get_image_position().x;
++    int mid = int(global_ubo.width) / 2;
++    return (role == 1 && x >= mid + 32) || (role == 2 && x < mid - 32);
++}
++
+ ivec2 get_image_size()
+ {
+ 	return ivec2(global_ubo.width, global_ubo.height);
+diff --git a/src/refresh/vkpt/shader/primary_rays.rgen b/src/refresh/vkpt/shader/primary_rays.rgen
+index a1574c4..d280a56 100644
+--- a/src/refresh/vkpt/shader/primary_rays.rgen
++++ b/src/refresh/vkpt/shader/primary_rays.rgen
+@@ -112,6 +112,7 @@ void generate_rng_seed(ivec2 ipos, bool is_odd_checkerboard)
+ void
+ main()
+ {
++	if (outside_split_tile()) return;
+ 	ivec2 ipos = ivec2(rt_LaunchID.xy);
+ 	if(rt_LaunchID.z != 0)
+ 		ipos.x += global_ubo.width / 2;
+diff --git a/src/refresh/vkpt/shader/reflect_refract.rgen b/src/refresh/vkpt/shader/reflect_refract.rgen
+index 59cace9..63054b6 100644
+--- a/src/refresh/vkpt/shader/reflect_refract.rgen
++++ b/src/refresh/vkpt/shader/reflect_refract.rgen
+@@ -63,6 +63,7 @@ get_primary_ray(vec2 screen_pos)
+ void
+ main() 
+ {
++	if (outside_split_tile()) return;
+ 	ivec2 ipos = ivec2(rt_LaunchID.xy);
+ 	if(rt_LaunchID.z != 0)
+ 		ipos.x += global_ubo.width / 2;
+diff --git a/src/unix/system.c b/src/unix/system.c
+index f3887f6..49fd2f9 100644
+--- a/src/unix/system.c
++++ b/src/unix/system.c
+@@ -319,7 +319,7 @@ void Sys_Error(const char *error, ...)
+     va_end(argptr);
+ 
+ #if USE_CLIENT
+-    SDL_ShowSimpleMessageBox(
++    if (!getenv("Q2RTX_SPLIT_ROLE")) SDL_ShowSimpleMessageBox(
+ 		    SDL_MESSAGEBOX_ERROR,
+ 		    PRODUCT " Fatal Error",
+ 		    text,
+diff --git a/src/unix/video/sdl.c b/src/unix/video/sdl.c
+index a596c9b..033223f 100644
+--- a/src/unix/video/sdl.c
++++ b/src/unix/video/sdl.c
+@@ -363,6 +363,7 @@ static bool init(graphics_api_t api)
+ 		flags |= SDL_WINDOW_VULKAN;
+ 	}
+ 
++	if (getenv("Q2RTX_SPLIT_ROLE") && !strcmp(getenv("Q2RTX_SPLIT_ROLE"), "worker")) flags |= SDL_WINDOW_HIDDEN;
+ 	sdl.window = SDL_CreateWindow(PRODUCT, rc.x, rc.y, rc.width, rc.height, flags);
+     if (!sdl.window) {
+         Com_EPrintf("Couldn't create SDL window: %s\n", SDL_GetError());
+diff --git a/src/client/split_frame.c b/src/client/split_frame.c
+new file mode 100644
+index 0000000..fbe1e77
+--- /dev/null
++++ b/src/client/split_frame.c
+@@ -0,0 +1,222 @@
++#include "client.h"
++#include "split_frame.h"
++#include "refresh/images.h"
++#include "refresh/models.h"
++#include <errno.h>
++#include <sys/socket.h>
++#include <unistd.h>
++
++unsigned split_frame_id;
++bool split_in_frame, split_trace_world;
++
++int split_role(void)
++{
++    static int role = -1;
++    if (role < 0) {
++        const char *name = getenv("Q2RTX_SPLIT_ROLE");
++        role = !name ? 0 : strcmp(name, "worker") == 0 ? 2 : 1;
++    }
++    return role;
++}
++
++int split_socket(void)
++{
++    const char *fd = getenv("Q2RTX_SPLIT_FD");
++    if (!fd)
++        Com_Error(ERR_FATAL, "Missing split socket");
++    return atoi(fd);
++}
++
++static void transport(void *data, size_t size, bool writing)
++{
++    byte *cursor = data;
++    while (size) {
++        ssize_t n = writing ? send(split_socket(), cursor, size, MSG_NOSIGNAL)
++                            : recv(split_socket(), cursor, size, 0);
++        if (n < 0 && errno == EINTR)
++            continue;
++        if (!n && split_role() == 2)
++            _exit(0);
++        if (n <= 0)
++            Com_Error(ERR_FATAL, "Split renderer disconnected (%s)", strerror(errno));
++        cursor += n;
++        size -= n;
++    }
++}
++void split_receive(void *data, size_t size) { transport(data, size, false); }
++void split_send(const void *data, size_t size) { transport((void *)data, size, true); }
++
++typedef struct {
++    unsigned frame;
++    char map[MAX_QPATH];
++    refdef_t view;
++    bool area_visible;
++} scene_packet_t;
++
++static entity_t entities[MAX_ENTITIES];
++static dlight_t lights[MAX_DLIGHTS];
++static particle_t particles[MAX_PARTICLES];
++static lightstyle_t styles[MAX_LIGHTSTYLES];
++static byte areas[MAX_MAP_AREA_BYTES];
++
++/* Renderer handles are local to each process; some assets are registered on demand. */
++typedef struct {
++    int kind, handle, type, flags;
++    char name[MAX_QPATH];
++} resource_t;
++static qhandle_t model_map[8192], image_map[MAX_RIMAGES];
++static bool sent_models[8192], sent_images[MAX_RIMAGES];
++
++static void send_resource(int kind, qhandle_t h)
++{
++    if (h <= 0)
++        return;
++    resource_t r = {.kind = kind, .handle = h};
++    if (kind == 1) {
++        if (h > r_numModels || (unsigned)h >= sizeof(model_map) / sizeof(*model_map))
++            Com_Error(ERR_FATAL, "Invalid source model %d of %d", h, r_numModels);
++        if (sent_models[h])
++            return;
++        sent_models[h] = true;
++        Q_strlcpy(r.name, r_models[h - 1].name, sizeof(r.name));
++    } else {
++        if (h >= r_numImages)
++            Com_Error(ERR_FATAL, "Invalid source image %d", h);
++        if (sent_images[h])
++            return;
++        sent_images[h] = true;
++        image_t *img = IMG_ForHandle(h);
++        Q_strlcpy(r.name, img->name, sizeof(r.name));
++        r.type = img->type;
++        r.flags = img->flags;
++    }
++    split_send(&r, sizeof(r));
++}
++
++static void send_resources(refdef_t *v)
++{
++    for (int i = 0; i < v->num_entities; i++) {
++        send_resource(1, v->entities[i].model);
++        send_resource(2, v->entities[i].skin);
++    }
++    for (int i = 0; i < v->num_dlights; i++)
++        if (v->dlights[i].light_type == DLIGHT_SPOT &&
++            v->dlights[i].spot.emission_profile == DLIGHT_SPOT_EMISSION_PROFILE_AXIS_ANGLE_TEXTURE)
++            send_resource(2, v->dlights[i].spot.texture);
++    resource_t end = {0};
++    split_send(&end, sizeof(end));
++}
++
++static void receive_resources(refdef_t *v)
++{
++    for (;;) {
++        resource_t r;
++        split_receive(&r, sizeof(r));
++        if (!r.kind)
++            break;
++        if (r.kind == 1 && (unsigned)r.handle < sizeof(model_map) / sizeof(*model_map)) {
++            model_map[r.handle] = R_RegisterModel(r.name);
++            if (!model_map[r.handle])
++                Com_Error(ERR_FATAL, "Cannot mirror model %s", r.name);
++        } else if (r.kind == 2 && (unsigned)r.handle < MAX_RIMAGES) {
++            image_t *img = IMG_Find(r.name, r.type, r.flags);
++            if (!img || img == R_NOTEXTURE)
++                Com_Error(ERR_FATAL, "Cannot mirror image %s", r.name);
++            image_map[r.handle] = img - r_images;
++        } else
++            Com_Error(ERR_FATAL, "Invalid split resource");
++    }
++    for (int i = 0; i < v->num_entities; i++) {
++        if (entities[i].model > 0)
++            entities[i].model = model_map[entities[i].model];
++        if (entities[i].skin > 0)
++            entities[i].skin = image_map[entities[i].skin];
++    }
++    for (int i = 0; i < v->num_dlights; i++) {
++        if (lights[i].light_type == DLIGHT_SPOT &&
++            lights[i].spot.emission_profile == DLIGHT_SPOT_EMISSION_PROFILE_AXIS_ANGLE_TEXTURE)
++            lights[i].spot.texture = image_map[lights[i].spot.texture];
++    }
++}
++
++static void master_view(refdef_t *v)
++{
++    if (!split_frame_id) {
++        /* Snapshot the real master's configstrings, baselines and current map for asset registration. */
++        const char *ready_fd = getenv("Q2RTX_SPLIT_READY");
++        if (cls.demo.recording || !ready_fd)
++            Com_Error(ERR_FATAL, "Cannot initialize split bootstrap");
++        Cmd_ExecuteString(&cmd_buffer, "record -e split-bootstrap");
++        if (!cls.demo.recording)
++            Com_Error(ERR_FATAL, "Could not create split bootstrap");
++        for (int i = 0; i < 3; ++i) {
++            CL_EmitDemoFrame();
++            CL_WriteDemoMessage(&cls.demo.buffer);
++            SZ_Clear(&cls.demo.buffer);
++        }
++        CL_Stop_f();
++        if (write(atoi(ready_fd), "B", 1) != 1)
++            Com_Error(ERR_FATAL, "Cannot start render worker");
++    }
++    scene_packet_t p = {.frame = ++split_frame_id, .view = *v, .area_visible = v->areabits != NULL};
++    Q_strlcpy(p.map, cl.mapname, sizeof(p.map));
++    p.view.areabits = NULL;
++    p.view.lightstyles = NULL;
++    p.view.entities = NULL;
++    p.view.dlights = NULL;
++    p.view.particles = NULL;
++    split_send(&p, sizeof(p));
++    if (p.area_visible)
++        split_send(v->areabits, sizeof(areas));
++    split_send(v->lightstyles, sizeof(styles));
++    split_send(v->entities, v->num_entities * sizeof(entity_t));
++    split_send(v->dlights, v->num_dlights * sizeof(dlight_t));
++    split_send(v->particles, v->num_particles * sizeof(particle_t));
++    send_resources(v);
++    split_in_frame = true;
++    R_RenderFrame(v);
++}
++
++static void worker_loop(void)
++{
++    for (;;) {
++        scene_packet_t p;
++        split_receive(&p, sizeof(p));
++        refdef_t *v = &p.view;
++        if (p.frame != split_frame_id + 1 || strcmp(p.map, cl.mapname) ||
++            (unsigned)v->num_entities > MAX_ENTITIES || (unsigned)v->num_particles > MAX_PARTICLES ||
++            (unsigned)v->num_dlights > MAX_DLIGHTS)
++            Com_Error(ERR_FATAL, "Invalid split scene %u (%s / %s)", p.frame, p.map, cl.mapname);
++        split_frame_id = p.frame;
++        if (p.area_visible)
++            split_receive(areas, sizeof(areas));
++        split_receive(styles, sizeof(styles));
++        split_receive(entities, v->num_entities * sizeof(entity_t));
++        split_receive(lights, v->num_dlights * sizeof(dlight_t));
++        split_receive(particles, v->num_particles * sizeof(particle_t));
++        v->areabits = p.area_visible ? areas : NULL;
++        receive_resources(v);
++        v->lightstyles = styles;
++        v->entities = entities;
++        v->dlights = lights;
++        v->particles = particles;
++        split_in_frame = true;
++        R_RenderFrame(v);
++        R_EndFrame();
++        R_BeginFrame();
++    }
++}
++
++void split_view(refdef_t *v)
++{
++    split_trace_world = cl.frame.valid;
++    if (split_role() == 2)
++        worker_loop();
++    else if (split_role() == 1 && cl.frame.valid)
++        master_view(v);
++    else {
++        if (split_trace_world && getenv("Q2RTX_SPLIT_AUDIT"))
++            ++split_frame_id;
++        R_RenderFrame(v);
++    }
++}
+diff --git a/src/client/split_frame.h b/src/client/split_frame.h
+new file mode 100644
+index 0000000..8a2ce51
+--- /dev/null
++++ b/src/client/split_frame.h
+@@ -0,0 +1,16 @@
++#pragma once
++/* Two render processes connected by a private socketpair; only the master advances the game. */
++#ifdef Q2RTX_SPLIT_FRAME
++int split_role(void); /* 0 ordinary game, 1 left/master, 2 right/worker */
++int split_socket(void);
++void split_send(const void *data, size_t size);
++void split_receive(void *data, size_t size);
++extern unsigned split_frame_id;
++extern bool split_in_frame, split_trace_world;
++void split_view(refdef_t *view);
++#else
++#define split_role() 0
++#define split_in_frame false
++#define split_frame_id 0u
++#define split_view(v) R_RenderFrame(v)
++#endif
+diff --git a/src/refresh/vkpt/split_transfer.c b/src/refresh/vkpt/split_transfer.c
+new file mode 100644
+index 0000000..d9cce9b
+--- /dev/null
++++ b/src/refresh/vkpt/split_transfer.c
+@@ -0,0 +1,330 @@
++#include "shared/shared.h"
++#include "common/common.h"
++#include "vkpt.h"
++#include "../../client/split_frame.h"
++#include "split_transfer.h"
++#include <cuda.h>
++#include <sys/socket.h>
++#include <unistd.h>
++#include <errno.h>
++#include <time.h>
++#include "common/files.h"
++#include "refresh/images.h"
++
++#define VK_TRY(call)                                                                                       \
++    do {                                                                                                   \
++        VkResult r = (call);                                                                               \
++        if (r != VK_SUCCESS)                                                                               \
++            Com_Error(ERR_FATAL, #call " failed (%d)", r);                                                 \
++    } while (0)
++#define CU_TRY(call)                                                                                       \
++    do {                                                                                                   \
++        CUresult r = (call);                                                                               \
++        if (r != CUDA_SUCCESS) {                                                                           \
++            const char *s = "";                                                                            \
++            cuGetErrorString(r, &s);                                                                       \
++            Com_Error(ERR_FATAL, #call " failed: %s", s);                                                  \
++        }                                                                                                  \
++    } while (0)
++
++typedef struct {
++    uint64_t allocation_size;
++    unsigned char uuid[VK_UUID_SIZE];
++    uint32_t width, height, format;
++} tile_info_t;
++typedef struct {
++    CUcontext context;
++    CUdevice device;
++    CUexternalMemory memory;
++    CUdeviceptr ptr;
++} cuda_buffer_t;
++
++static VkBuffer tile;
++static VkDeviceMemory allocation;
++static tile_info_t local;
++static cuda_buffer_t source, destination;
++static CUstream stream;
++
++static void pass_fd(int *fd, bool sending)
++{
++    char ancillary[CMSG_SPACE(sizeof(int))] = {0}, tag = 'F';
++    struct iovec iov = {&tag, 1};
++    struct msghdr msg = {
++        .msg_iov = &iov, .msg_iovlen = 1, .msg_control = ancillary, .msg_controllen = sizeof(ancillary)};
++    struct cmsghdr *c;
++    if (sending) {
++        c = CMSG_FIRSTHDR(&msg);
++        c->cmsg_level = SOL_SOCKET;
++        c->cmsg_type = SCM_RIGHTS;
++        c->cmsg_len = CMSG_LEN(sizeof(int));
++        memcpy(CMSG_DATA(c), fd, sizeof(*fd));
++        if (sendmsg(split_socket(), &msg, MSG_NOSIGNAL) != 1)
++            Com_Error(ERR_FATAL, "Could not pass Vulkan memory fd");
++    } else {
++        if (recvmsg(split_socket(), &msg, MSG_CMSG_CLOEXEC) != 1 || tag != 'F' ||
++            (msg.msg_flags & MSG_CTRUNC))
++            Com_Error(ERR_FATAL, "Missing Vulkan memory fd");
++        c = CMSG_FIRSTHDR(&msg);
++        if (!c || c->cmsg_level != SOL_SOCKET || c->cmsg_type != SCM_RIGHTS ||
++            c->cmsg_len != CMSG_LEN(sizeof(int)))
++            Com_Error(ERR_FATAL, "Bad memory handle");
++        memcpy(fd, CMSG_DATA(c), sizeof(*fd));
++    }
++}
++
++static void import_cuda(cuda_buffer_t *buffer, const tile_info_t *info, int fd)
++{
++    int count;
++    CU_TRY(cuDeviceGetCount(&count));
++    bool found = false;
++    for (int i = 0; i < count; i++) {
++        CUuuid uuid;
++        CU_TRY(cuDeviceGet(&buffer->device, i));
++        CU_TRY(cuDeviceGetUuid(&uuid, buffer->device));
++        if (!memcmp(uuid.bytes, info->uuid, VK_UUID_SIZE)) {
++            found = true;
++            break;
++        }
++    }
++    if (!found)
++        Com_Error(ERR_FATAL, "CUDA/Vulkan device UUID mismatch");
++    CU_TRY(cuDevicePrimaryCtxRetain(&buffer->context, buffer->device));
++    CU_TRY(cuCtxSetCurrent(buffer->context));
++    CUDA_EXTERNAL_MEMORY_HANDLE_DESC handle = {.type = CU_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD,
++                                               .size = info->allocation_size,
++                                               .flags = CUDA_EXTERNAL_MEMORY_DEDICATED};
++    handle.handle.fd = fd;
++    CU_TRY(cuImportExternalMemory(&buffer->memory, &handle));
++    CUDA_EXTERNAL_MEMORY_BUFFER_DESC region = {.size = (uint64_t)info->width * info->height * 4};
++    CU_TRY(cuExternalMemoryGetMappedBuffer(&buffer->ptr, buffer->memory, &region));
++}
++
++static void init_tile(void)
++{
++    VkPhysicalDeviceIDProperties id = {.sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_ID_PROPERTIES};
++    VkPhysicalDeviceProperties2 props = {.sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2,
++                                         .pNext = &id};
++    vkGetPhysicalDeviceProperties2(qvk.physical_device, &props);
++    memcpy(local.uuid, id.deviceUUID, VK_UUID_SIZE);
++    local.width = qvk.extent_unscaled.width - qvk.extent_unscaled.width / 2;
++    local.height = qvk.extent_unscaled.height;
++    local.format = qvk.surf_format.format;
++    if (local.format != VK_FORMAT_B8G8R8A8_SRGB && local.format != VK_FORMAT_R8G8B8A8_SRGB)
++        Com_Error(ERR_FATAL, "Split output requires an SDR 32-bit swapchain");
++    VkExternalMemoryBufferCreateInfo ext = {.sType = VK_STRUCTURE_TYPE_EXTERNAL_MEMORY_BUFFER_CREATE_INFO,
++                                            .handleTypes = VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD_BIT};
++    VkBufferCreateInfo b = {.sType = VK_STRUCTURE_TYPE_BUFFER_CREATE_INFO,
++                            .pNext = &ext,
++                            .size = (uint64_t)local.width * local.height * 4,
++                            .usage = VK_BUFFER_USAGE_TRANSFER_SRC_BIT | VK_BUFFER_USAGE_TRANSFER_DST_BIT,
++                            .sharingMode = VK_SHARING_MODE_EXCLUSIVE};
++    VK_TRY(vkCreateBuffer(qvk.device, &b, NULL, &tile));
++    VkMemoryRequirements req;
++    vkGetBufferMemoryRequirements(qvk.device, tile, &req);
++    VkPhysicalDeviceMemoryProperties mem;
++    vkGetPhysicalDeviceMemoryProperties(qvk.physical_device, &mem);
++    uint32_t type = 0;
++    while (type < mem.memoryTypeCount &&
++           (!(req.memoryTypeBits & (1u << type)) ||
++            !(mem.memoryTypes[type].propertyFlags & VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT)))
++        ++type;
++    if (type == mem.memoryTypeCount)
++        Com_Error(ERR_FATAL, "No device memory for split tile");
++    VkMemoryDedicatedAllocateInfo dedicated = {.sType = VK_STRUCTURE_TYPE_MEMORY_DEDICATED_ALLOCATE_INFO,
++                                               .buffer = tile};
++    VkExportMemoryAllocateInfo exp = {.sType = VK_STRUCTURE_TYPE_EXPORT_MEMORY_ALLOCATE_INFO,
++                                      .pNext = &dedicated,
++                                      .handleTypes = VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD_BIT};
++    VkMemoryAllocateInfo a = {.sType = VK_STRUCTURE_TYPE_MEMORY_ALLOCATE_INFO,
++                              .pNext = &exp,
++                              .allocationSize = req.size,
++                              .memoryTypeIndex = type};
++    VK_TRY(vkAllocateMemory(qvk.device, &a, NULL, &allocation));
++    VK_TRY(vkBindBufferMemory(qvk.device, tile, allocation, 0));
++    local.allocation_size = req.size;
++    VkMemoryGetFdInfoKHR fi = {.sType = VK_STRUCTURE_TYPE_MEMORY_GET_FD_INFO_KHR,
++                               .memory = allocation,
++                               .handleType = ext.handleTypes};
++    PFN_vkGetMemoryFdKHR getfd = (PFN_vkGetMemoryFdKHR)vkGetDeviceProcAddr(qvk.device, "vkGetMemoryFdKHR");
++    if (!getfd)
++        Com_Error(ERR_FATAL, "No external memory FD export");
++    int fd;
++    VK_TRY(getfd(qvk.device, &fi, &fd));
++    if (split_role() == 1) {
++        split_send(&local, sizeof(local));
++        pass_fd(&fd, true);
++        close(fd);
++    } else {
++        tile_info_t remote;
++        int other_fd;
++        split_receive(&remote, sizeof(remote));
++        pass_fd(&other_fd, false);
++        if (remote.width != local.width || remote.height != local.height || remote.format != local.format)
++            Com_Error(ERR_FATAL, "Mismatched split extents/format");
++        CU_TRY(cuInit(0));
++        import_cuda(&destination, &remote, other_fd);
++        import_cuda(&source, &local, fd);
++        int peer;
++        CU_TRY(cuDeviceCanAccessPeer(&peer, source.device, destination.device));
++        if (!peer)
++            Com_Error(ERR_FATAL, "CUDA peer access unavailable");
++        CUresult r = cuCtxEnablePeerAccess(destination.context, 0);
++        if (r != CUDA_SUCCESS && r != CUDA_ERROR_PEER_ACCESS_ALREADY_ENABLED)
++            Com_Error(ERR_FATAL, "cuCtxEnablePeerAccess (%d)", (int)r);
++        CU_TRY(cuStreamCreate(&stream, CU_STREAM_NON_BLOCKING));
++    }
++    Com_Printf("Split renderer role %d, %ux%u right tile, Vulkan device UUID %02x%02x%02x%02x\n",
++               split_role(), local.width, local.height, local.uuid[0], local.uuid[1], local.uuid[2],
++               local.uuid[3]);
++}
++
++static void ownership(VkCommandBuffer cmd, bool release, VkAccessFlags usage)
++{
++    VkBufferMemoryBarrier barrier = {
++        .sType = VK_STRUCTURE_TYPE_BUFFER_MEMORY_BARRIER,
++        .srcAccessMask = release ? usage : 0,
++        .dstAccessMask = release ? 0 : usage,
++        .srcQueueFamilyIndex = release ? qvk.queue_idx_graphics : VK_QUEUE_FAMILY_EXTERNAL,
++        .dstQueueFamilyIndex = release ? VK_QUEUE_FAMILY_EXTERNAL : qvk.queue_idx_graphics,
++        .buffer = tile,
++        .size = VK_WHOLE_SIZE};
++    vkCmdPipelineBarrier(cmd, VK_PIPELINE_STAGE_ALL_COMMANDS_BIT, VK_PIPELINE_STAGE_ALL_COMMANDS_BIT, 0, 0,
++                         NULL, 1, &barrier, 0, NULL);
++}
++
++static void copy_region(VkCommandBuffer cmd, bool from_image)
++{
++    VkImage image = qvk.swap_chain_images[qvk.current_swap_chain_image_index];
++    VkImageLayout layout =
++        from_image ? VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL : VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL;
++    VkAccessFlags access = from_image ? VK_ACCESS_TRANSFER_READ_BIT : VK_ACCESS_TRANSFER_WRITE_BIT;
++    VkImageMemoryBarrier barrier = {.sType = VK_STRUCTURE_TYPE_IMAGE_MEMORY_BARRIER,
++                                    .image = image,
++                                    .oldLayout = VK_IMAGE_LAYOUT_PRESENT_SRC_KHR,
++                                    .newLayout = layout,
++                                    .srcAccessMask = VK_ACCESS_MEMORY_WRITE_BIT,
++                                    .dstAccessMask = access,
++                                    .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
++                                    .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
++                                    .subresourceRange = {VK_IMAGE_ASPECT_COLOR_BIT, 0, 1, 0, 1}};
++    VkBufferImageCopy region = {.imageSubresource = {VK_IMAGE_ASPECT_COLOR_BIT, 0, 0, 1},
++                                .imageOffset = {(int)(qvk.extent_unscaled.width / 2), 0, 0},
++                                .imageExtent = {local.width, local.height, 1}};
++    vkCmdPipelineBarrier(cmd, VK_PIPELINE_STAGE_ALL_COMMANDS_BIT, VK_PIPELINE_STAGE_TRANSFER_BIT, 0, 0,
++                         NULL, 0, NULL, 1, &barrier);
++    if (from_image)
++        vkCmdCopyImageToBuffer(cmd, image, layout, tile, 1, &region);
++    else
++        vkCmdCopyBufferToImage(cmd, tile, image, layout, 1, &region);
++    barrier.oldLayout = layout;
++    barrier.newLayout = VK_IMAGE_LAYOUT_PRESENT_SRC_KHR;
++    barrier.srcAccessMask = access;
++    barrier.dstAccessMask = VK_ACCESS_MEMORY_READ_BIT | VK_ACCESS_MEMORY_WRITE_BIT;
++    vkCmdPipelineBarrier(cmd, VK_PIPELINE_STAGE_TRANSFER_BIT, VK_PIPELINE_STAGE_ALL_COMMANDS_BIT, 0, 0,
++                         NULL, 0, NULL, 1, &barrier);
++}
++
++VkCommandBuffer split_compose(VkCommandBuffer cmd)
++{
++    if (!tile)
++        init_tile();
++    if (local.width != qvk.extent_unscaled.width - qvk.extent_unscaled.width / 2 ||
++        local.height != qvk.extent_unscaled.height)
++        Com_Error(ERR_FATAL, "Restart split renderer to change resolution");
++    bool worker = split_role() == 2;
++    if (worker) {
++        if (split_frame_id > 1)
++            ownership(cmd, false, VK_ACCESS_TRANSFER_WRITE_BIT);
++        copy_region(cmd, true);
++    }
++    ownership(cmd, true, worker ? VK_ACCESS_TRANSFER_WRITE_BIT : VK_ACCESS_TRANSFER_READ_BIT);
++    VkPipelineStageFlags stage = VK_PIPELINE_STAGE_ALL_COMMANDS_BIT;
++    uint32_t index = 0;
++    VkSemaphore available = qvk.semaphores[qvk.current_frame_index][0].image_available;
++    vkpt_submit_command_buffer(cmd, qvk.queue_graphics, 1, 1, &available, &stage, &index, 0, NULL, NULL,
++                               VK_NULL_HANDLE);
++    VK_TRY(vkQueueWaitIdle(qvk.queue_graphics));
++    unsigned token;
++    if (worker) {
++        split_receive(&token, sizeof(token));
++        if (token != split_frame_id)
++            Com_Error(ERR_FATAL, "Split transfer request out of order");
++        size_t bytes = (size_t)local.width * local.height * 4;
++        CU_TRY(cuMemcpyPeerAsync(destination.ptr, destination.context, source.ptr, source.context, bytes,
++                                 stream));
++        CU_TRY(cuStreamSynchronize(stream));
++        if (split_frame_id == 120 && getenv("Q2RTX_SPLIT_AUDIT")) {
++            char path[1024];
++            snprintf(path, sizeof(path), "%s/right.raw", getenv("Q2RTX_SPLIT_AUDIT"));
++            FILE *f = fopen(path, "wb");
++            void *pixels = malloc(bytes);
++            if (!f || !pixels)
++                Com_Error(ERR_FATAL, "Cannot save worker audit");
++            CU_TRY(cuMemcpyDtoH(pixels, source.ptr, bytes));
++            if (fwrite(pixels, 1, bytes, f) != bytes)
++                Com_Error(ERR_FATAL, "Incomplete worker audit");
++            fclose(f);
++            free(pixels);
++        }
++        split_send(&token, sizeof(token));
++    } else {
++        split_send(&split_frame_id, sizeof(split_frame_id));
++        split_receive(&token, sizeof(token));
++        if (token != split_frame_id)
++            Com_Error(ERR_FATAL, "Split tile out of order");
++    }
++    cmd = vkpt_begin_command_buffer(&qvk.cmd_buffers_graphics);
++    if (!worker) {
++        ownership(cmd, false, VK_ACCESS_TRANSFER_READ_BIT);
++        copy_region(cmd, false);
++    }
++    if (split_frame_id == 1 || split_frame_id % 100 == 0)
++        Com_Printf("Split %s frame %u, %u bytes GPU1->GPU0\n", worker ? "sent" : "composed", split_frame_id,
++                   local.width * local.height * 4);
++    return cmd;
++}
++
++void split_capture_composite(void)
++{
++    if (split_role() != 2 && (split_frame_id == 120 || split_frame_id == 320) &&
++        getenv("Q2RTX_SPLIT_AUDIT")) {
++        screenshot_t shot = {0};
++        extern void IMG_ReadPixels_RTX(screenshot_t * s);
++        IMG_ReadPixels_RTX(&shot);
++        if (shot.pixels) {
++            char path[1024];
++            snprintf(path, sizeof(path), "%s/frame-%u.ppm", getenv("Q2RTX_SPLIT_AUDIT"), split_frame_id);
++            FILE *file = fopen(path, "wb");
++            if (!file)
++                Com_Error(ERR_FATAL, "Cannot save composite audit");
++            fprintf(file, "P6\n%d %d\n255\n", shot.width, shot.height);
++            for (int y = shot.height - 1; y >= 0; --y)
++                fwrite((byte *)shot.pixels + y * shot.rowbytes, 1, shot.width * 3, file);
++            fclose(file);
++            FS_FreeTempMem(shot.pixels);
++        }
++    }
++}
++
++void split_trace_present(const refdef_t *fd)
++{
++    if (getenv("Q2RTX_SPLIT_AUDIT")) {
++        static FILE *trace;
++        if (!trace) {
++            char path[1024];
++            snprintf(path, sizeof(path), "%s/%s-frames.csv", getenv("Q2RTX_SPLIT_AUDIT"),
++                     split_role() == 2 ? "worker" : "master");
++            trace = fopen(path, "w");
++            if (!trace)
++                Com_Error(ERR_FATAL, "Cannot open frame trace");
++            setvbuf(trace, NULL, _IOLBF, 0);
++            fprintf(trace, "frame,monotonic,x,y,z,pitch,yaw,entities,width,height\n");
++        }
++        struct timespec t;
++        clock_gettime(CLOCK_MONOTONIC, &t);
++
++        fprintf(trace, "%u,%ld.%09ld,%g,%g,%g,%g,%g,%d,%u,%u\n", split_frame_id, t.tv_sec, t.tv_nsec,
++                fd->vieworg[0], fd->vieworg[1], fd->vieworg[2], fd->viewangles[0], fd->viewangles[1],
++                fd->num_entities, qvk.extent_render.width, qvk.extent_render.height);
++    }
++}
+diff --git a/src/refresh/vkpt/split_transfer.h b/src/refresh/vkpt/split_transfer.h
+new file mode 100644
+index 0000000..b6a29e9
+--- /dev/null
++++ b/src/refresh/vkpt/split_transfer.h
+@@ -0,0 +1,4 @@
++#pragma once
++VkCommandBuffer split_compose(VkCommandBuffer rendered);
++void split_capture_composite(void);
++void split_trace_present(const refdef_t *fd);

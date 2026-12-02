@@ -12,4 +12,8 @@ The test rig used a Xeon E5-2697 v3, two 22 GiB RTX 2080 Ti cards, a 125 W limit
 
 [Measurements by run](data/series.csv) · [Verification scripts](analysis/README.md) · [Capture source and build](capture/README.md) · [Six-second comparison](media/comparison-1440p.mp4) · [Original HEVC samples](media/README.md)
 
+## Quake II RTX on the same GPUs
+
+A patched renderer splits one game frame between both cards. At 4K and a 250 W limit per GPU, warmed performance rose from **23.69 to 29.03 FPS (+22.5%)**. The full 631-frame demo averaged 23.59 versus 22.63 FPS including worker startup. [Report, renderer patch and per-frame data](quake2-rtx/)
+
 This is an unofficial experiment and is not endorsed by CD PROJEKT RED. [Fan content guidelines](https://www.cdprojektred.com/en/fan-content)
