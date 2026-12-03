@@ -1,0 +1,34 @@
+{
+  "live_restore": [
+    {
+      "run": "validation/split-strong",
+      "sequence": 650,
+      "groups_x": 6088,
+      "pixels": 8294400,
+      "color_different": 0,
+      "mask_different": 0,
+      "pre_to_reference_changed_pixels": 1282085,
+      "pre_to_reference_changed_bytes": 5956800
+    },
+    {
+      "run": "validation/split-strong",
+      "sequence": 651,
+      "groups_x": 5920,
+      "pixels": 8294400,
+      "color_different": 0,
+      "mask_different": 0,
+      "pre_to_reference_changed_pixels": 1238739,
+      "pre_to_reference_changed_bytes": 5760125
+    },
+    {
+      "run": "validation/split-strong",
+      "sequence": 652,
+      "groups_x": 5924,
+      "pixels": 8294400,
+      "color_different": 0,
+      "mask_different": 0,
+      "pre_to_reference_changed_pixels": 1249681,
+      "pre_to_reference_changed_bytes": 5798513
+    }
+  ]
+}

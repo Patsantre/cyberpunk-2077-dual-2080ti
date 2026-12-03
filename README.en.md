@@ -2,7 +2,7 @@
 
 [Русская версия](README.md)
 
-**December 3 update.** A modified Proton build splits screen-space reflections for the same Cyberpunk frame across two RTX 2080 Ti cards. The built-in benchmark at native 4K with frame generation off averaged **18.64 FPS on one card and 19.29 on two (+3.48%)**. [Report, Proton patch and per-frame measurements](cyberpunk-ssr/)
+**December 3 update.** A modified Proton build splits screen-space reflections within one Cyberpunk frame. Compact transfers raised native 4K performance from **19.15 FPS with one card on stock Proton to 20.57 FPS on two cards (+7.45%)**. [New runs, frame times and image checks](cyberpunk-ssr/pipeline/) · [First experiment and vkd3d-proton patch](cyberpunk-ssr/)
 
 The game rendered on GPU0. We moved the same external Lossless Scaling frame generator from GPU0 to GPU1 over NVLink while keeping the in-game cap at 30 FPS and encoding 4K HEVC on GPU0. In the built-in benchmark at **native 4K**, this raised the measured rate of distinct picture updates from **53.5–53.6 to 58.7–59.2 per second**. The 95th-percentile gap between updates fell from **40.5–42.3 to 19.5–20.4 ms**. The game reported about 29.9 FPS in both modes. Combined GPU power went from about 154 W to 195–196 W.
 

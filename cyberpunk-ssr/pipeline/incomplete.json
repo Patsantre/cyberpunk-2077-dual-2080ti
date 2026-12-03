@@ -1,0 +1,15 @@
+{
+  "run": "cross-b/split-v5-b",
+  "mode": "previous-split",
+  "complete": false,
+  "fps": null,
+  "game_summary_written": false,
+  "driver_xid": 13,
+  "gpu": 0,
+  "client": "GameThread",
+  "graphics_class": "0xc597",
+  "api_error": "VK_ERROR_DEVICE_LOST",
+  "last_sampled_submit": 240,
+  "hook_sha256": "270554106fea47e40ec0fa66f95a7e45a417eae6a8dcba821ff498b8cf840fc0",
+  "root_cause": "undetermined"
+}

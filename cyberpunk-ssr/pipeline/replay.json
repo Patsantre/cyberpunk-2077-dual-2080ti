@@ -1,0 +1,83 @@
+{
+  "frame": 3747,
+  "render_width": 3840,
+  "render_height": 2160,
+  "power_limit_per_board_w": 250,
+  "sampled_replays": 5,
+  "warmed_up": true,
+  "events": 6903,
+  "sum_ms": 60.732639999999435,
+  "ms_by_kind": {
+    "dispatch": 48.33935999999996,
+    "draw": 11.19897599999947,
+    "copy": 1.0651520000000048,
+    "resolve": 0.082528,
+    "clear": 0.04662399999999999
+  },
+  "top": [
+    [
+      178407,
+      "vkCmdDispatchIndirect(<22252, 4, 1>)",
+      27.494623999999998
+    ],
+    [
+      178409,
+      "vkCmdDispatchIndirect(<9352, 4, 1>)",
+      9.10576
+    ],
+    [
+      178065,
+      "vkCmdDispatch()",
+      2.474944
+    ],
+    [
+      178491,
+      "vkCmdDraw()",
+      2.436544
+    ],
+    [
+      165577,
+      "vkCmdDispatch()",
+      1.9699200000000001
+    ],
+    [
+      178203,
+      "vkCmdDispatchIndirect(<47136, 2, 1>)",
+      1.404288
+    ],
+    [
+      178448,
+      "vkCmdDraw()",
+      0.765984
+    ],
+    [
+      180522,
+      "vkCmdDraw()",
+      0.48016000000000003
+    ]
+  ],
+  "ssr_tile_counts": {
+    "178407": 5563,
+    "178409": 2338
+  },
+  "next_largest_compute_output": {
+    "eid": 178065,
+    "extent": [
+      480,
+      272,
+      128
+    ],
+    "format": "RGBA16F",
+    "bytes_per_texel": 8
+  },
+  "transfer_bytes_per_frame": {
+    "dense": {
+      "input": 122056960,
+      "output": 41472000
+    },
+    "compact": {
+      "input": 76673280,
+      "output": 13107200
+    }
+  }
+}
