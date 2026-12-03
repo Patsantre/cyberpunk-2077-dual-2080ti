@@ -1,0 +1,150 @@
+--- a/libs/vkd3d/command.c
++++ b/libs/vkd3d/command.c
+@@ -9382,6 +9382,24 @@
+             list->device, list->cmd.vk_command_buffer);
+ }
+ 
++/* Optional application-renderer bridge: delimit just one original DXIL compute pass.
++ * The remaining D3D12 command list is recorded in a fresh Vulkan command buffer,
++ * allowing a layer to splice a cross-device semaphore at a legal submit boundary. */
++static pthread_once_t cp_split_init_once = PTHREAD_ONCE_INIT;
++static uint64_t cp_split_dxil_hash;
++/* Isolate the selected dispatch on both sides. The Vulkan integration can submit
++ * a read of its inputs, run the two disjoint tiles in parallel, and join before
++ * the application's first consumer without disturbing a live rendering scope. */
++static bool cp_split_isolate_both;
++
++static void cp_split_init_selector(void)
++{
++    char hex[32];
++    cp_split_isolate_both = vkd3d_get_env_var("CP_SPLIT_ISOLATE_BOTH", hex, sizeof(hex)) && !strcmp(hex, "1");
++    if (vkd3d_get_env_var("CP_SPLIT_DXIL", hex, sizeof(hex)))
++        cp_split_dxil_hash = strtoull(hex, NULL, 16);
++}
++
+ static void STDMETHODCALLTYPE d3d12_command_list_Dispatch(d3d12_command_list_iface *iface,
+         UINT x, UINT y, UINT z)
+ {
+@@ -9389,6 +9407,7 @@
+     const struct vkd3d_vk_device_procs *vk_procs = &list->device->vk_procs;
+     struct vkd3d_scratch_allocation scratch;
+     const VkPhysicalDeviceLimits *limits;
++    bool bridge_boundary;
+ 
+     TRACE("iface %p, x %u, y %u, z %u.\n", iface, x, y, z);
+ 
+@@ -9438,6 +9457,35 @@
+         return;
+     }
+ 
++    pthread_once(&cp_split_init_once, cp_split_init_selector);
++    bridge_boundary = cp_split_dxil_hash && list->state &&
++            list->state->compute.code.meta.hash == cp_split_dxil_hash &&
++            !list->predication.fallback_enabled && !list->predication.enabled_on_command_buffer &&
++            list->cmd.iteration_count < VKD3D_MAX_COMMAND_LIST_SEQUENCES &&
++            d3d12_command_list_allows_new_sequence(list);
++    if (bridge_boundary && cp_split_isolate_both)
++    {
++        unsigned int before = list->cmd.iteration_count;
++        /* Reserve one more sequence for the join at the end of the pass. */
++        if (before + 1 < VKD3D_MAX_COMMAND_LIST_SEQUENCES)
++        {
++            d3d12_command_list_begin_new_sequence(list, false);
++            bridge_boundary = before != list->cmd.iteration_count;
++            /* A split invalidates the current pipeline, push data and bindings.
++             * Record them again into the new native command buffer. */
++            if (bridge_boundary && !d3d12_command_list_update_compute_state(list))
++            {
++                d3d12_command_list_mark_as_invalid(list, "Could not restore compute state for the peer pass.");
++                return;
++            }
++            if (bridge_boundary)
++                d3d12_command_list_debug_mark_label(list, "CP_SPLIT_DISPATCH_ONLY", 0.2f, 0.4f, 0.8f, 1.0f);
++        }
++        else
++            bridge_boundary = false;
++    }
++    if (bridge_boundary)
++        d3d12_command_list_debug_mark_label(list, "CP_SPLIT_BOUNDARY", 0.3f, 0.7f, 0.2f, 1.0f);
+     list->cmd.estimated_cost += VKD3D_COMMAND_COST_HIGH;
+ 
+     if (!list->predication.fallback_enabled)
+@@ -9451,6 +9499,13 @@
+     VKD3D_BREADCRUMB_COMMAND(DISPATCH);
+ 
+     d3d12_command_list_check_compute_barrier(list);
++    if (bridge_boundary)
++    {
++        unsigned int before = list->cmd.iteration_count;
++        d3d12_command_list_begin_new_sequence(list, false);
++        if (before == list->cmd.iteration_count)
++            d3d12_command_list_mark_as_invalid(list, "Could not allocate the cross-device pass boundary.");
++    }
+ }
+ 
+ static void STDMETHODCALLTYPE d3d12_command_list_CopyBufferRegion(d3d12_command_list_iface *iface,
+@@ -18831,6 +18886,7 @@
+     const D3D12_INDIRECT_ARGUMENT_DESC *last_arg_desc;
+     struct vkd3d_scratch_allocation scratch;
+     uint32_t unrolled_stride;
++    bool peer_indirect = false;
+     unsigned int i;
+ 
+     TRACE("iface %p, command_signature %p, max_command_count %u, arg_buffer %p, "
+@@ -19028,6 +19084,31 @@
+                 break;
+             }
+ 
++            pthread_once(&cp_split_init_once, cp_split_init_selector);
++            if (cp_split_isolate_both && cp_split_dxil_hash && list->state &&
++                    list->state->compute.code.meta.hash == cp_split_dxil_hash &&
++                    max_command_count == 1 && !count_buffer && !list->predication.fallback_enabled &&
++                    !list->predication.enabled_on_command_buffer &&
++                    list->cmd.iteration_count + 1 < VKD3D_MAX_COMMAND_LIST_SEQUENCES &&
++                    d3d12_command_list_allows_new_sequence(list))
++            {
++                unsigned int before = list->cmd.iteration_count;
++                d3d12_command_list_begin_new_sequence(list, false);
++                peer_indirect = before != list->cmd.iteration_count;
++                if (peer_indirect)
++                {
++                    char owner[64];
++                    if (!d3d12_command_list_update_compute_state(list))
++                    {
++                        d3d12_command_list_mark_as_invalid(list, "Could not restore indirect peer state.");
++                        return;
++                    }
++                    snprintf(owner, sizeof(owner), "CP_SPLIT_OWNER_%016"PRIx64,
++                            (uint64_t)(uintptr_t)list->cmd.iterations[0].vk_command_buffer);
++                    d3d12_command_list_debug_mark_label(list, owner, 0.2f, 0.4f, 0.8f, 1.0f);
++                    d3d12_command_list_debug_mark_label(list, "CP_SPLIT_BOUNDARY", 0.3f, 0.7f, 0.2f, 1.0f);
++                }
++            }
+             /* Without state changes, we can always just unroll the dispatches.
+              * Not the most useful feature ever, but it has to work. */
+             for (i = 0; i < max_command_count; i++)
+@@ -19081,6 +19162,13 @@
+ 
+     if (list->state && list->state->pipeline_type == VKD3D_PIPELINE_TYPE_COMPUTE)
+         d3d12_command_list_check_compute_barrier(list);
++    if (peer_indirect)
++    {
++        unsigned int before = list->cmd.iteration_count;
++        d3d12_command_list_begin_new_sequence(list, false);
++        if (before == list->cmd.iteration_count)
++            d3d12_command_list_mark_as_invalid(list, "Could not close the indirect peer boundary.");
++    }
+ }
+ 
+ static void STDMETHODCALLTYPE d3d12_command_list_AtomicCopyBufferUINT(d3d12_command_list_iface *iface,
+--- a/libs/vkd3d/vkd3d_private.h
++++ b/libs/vkd3d/vkd3d_private.h
+@@ -3288,7 +3288,7 @@
+     VKD3D_COMMAND_BUFFER_SUBMIT_INFO_DEVICE_MASK_FALLBACK_QUEUE = 1u << 0,
+ };
+ 
+-#define VKD3D_MAX_COMMAND_LIST_SEQUENCES 2
++#define VKD3D_MAX_COMMAND_LIST_SEQUENCES 8
+ 
+ #define VKD3D_COMMAND_COST_LOW              (1u)
+ #define VKD3D_COMMAND_COST_HIGH             (16u)
