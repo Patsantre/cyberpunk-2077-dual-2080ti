@@ -1,0 +1,283 @@
+{
+  "run": "r1634",
+  "score": {
+    "fps_in_cdpr_slices": {
+      "2-35": 31.423010439658263,
+      "40-64": 25.092117266931044
+    },
+    "average_fps": 28.574430465698242,
+    "frame_count_cdpr": 1869,
+    "seconds": 65.40812683105469,
+    "frame_csv_count": 1869,
+    "p95_ms": 44.012,
+    "p99_ms": 51.0192,
+    "slowest_1pc_fps": 8.4256458922759,
+    "settings": {
+      "gameVersion": "2.5",
+      "renderWidth": 3840,
+      "renderHeight": 2160,
+      "DLSSEnabled": true,
+      "DLSSQuality": 2,
+      "DLSSFrameGenEnabled": false,
+      "rayTracingEnabled": true,
+      "rayTracedReflections": true,
+      "rayTracedSunShadows": false,
+      "rayTracedLocalShadows": false,
+      "rayTracedLightingQuality": 0,
+      "rayTracedPathTracingEnabled": false
+    }
+  },
+  "hook_events": {
+    "consume": 16,
+    "native-order": 83,
+    "peer": 83,
+    "published": 83,
+    "record": 83,
+    "submit": 8,
+    "verify": 83
+  },
+  "seconds_relative_to_cdpr_start": {
+    "record": [
+      39.46917986869812,
+      65.31569337844849
+    ],
+    "consume": [
+      39.46978759765625,
+      60.83679270744324
+    ],
+    "submit": [
+      39.88234806060791,
+      60.84072685241699
+    ],
+    "verify": [
+      40.29008913040161,
+      65.3340334892273
+    ],
+    "native-order": [
+      40.29057550430298,
+      65.3343403339386
+    ],
+    "peer": [
+      40.29058647155762,
+      65.3343493938446
+    ],
+    "published": [
+      40.29107904434204,
+      65.33488249778748
+    ]
+  },
+  "official_wall_window": {
+    "duration": 65.40812683105469,
+    "event_counts": {
+      "record": 83,
+      "consume": 16,
+      "submit": 8,
+      "verify": 83,
+      "native-order": 83,
+      "peer": 83,
+      "published": 83
+    }
+  },
+  "official_wall_window_trimmed_1s": {
+    "duration": 63.40812683105469,
+    "event_counts": {
+      "record": 80,
+      "consume": 16,
+      "submit": 8,
+      "verify": 80,
+      "native-order": 80,
+      "peer": 80,
+      "published": 80
+    }
+  },
+  "reference_reruns": 83,
+  "gpu0_dispatches_replaced": 0,
+  "recorded_without_worker_completion": [],
+  "raygen_sampled_physical_grid_binding": [
+    {
+      "rt_call": 1,
+      "producer_call": 1,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 623
+    },
+    {
+      "rt_call": 2,
+      "producer_call": 2,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 439
+    },
+    {
+      "rt_call": 3,
+      "producer_call": 3,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 339
+    },
+    {
+      "rt_call": 4,
+      "producer_call": 4,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 379
+    },
+    {
+      "rt_call": 128,
+      "producer_call": 128,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 163
+    },
+    {
+      "rt_call": 256,
+      "producer_call": 256,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 176
+    },
+    {
+      "rt_call": 384,
+      "producer_call": 384,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 173
+    },
+    {
+      "rt_call": 512,
+      "producer_call": 512,
+      "same_buffer_and_offset": true,
+      "microseconds_record_to_ray": 178
+    }
+  ],
+  "submitted_peer_bytes_per_completed_dispatch": {
+    "lights": 8192,
+    "grid_parameters": 32,
+    "clusters_returned": 1048576
+  },
+  "rendezvous_worker_roundtrip_us": {
+    "min": 2742,
+    "median": 5012,
+    "max": 293458,
+    "p95": 6190.999999999999
+  },
+  "telemetry_during_first_to_last_completed_transfer": {
+    "0": {
+      "samples": 24,
+      "utilization.gpu [%]": {
+        "min": 23.0,
+        "median": 96.0,
+        "max": 97.0,
+        "p95": 97.0
+      },
+      "power.draw [W]": {
+        "min": 179.28,
+        "median": 243.695,
+        "max": 255.66,
+        "p95": 254.03699999999998
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 1620.0,
+        "median": 1695.0,
+        "max": 1740.0,
+        "p95": 1725.0
+      }
+    },
+    "1": {
+      "samples": 24,
+      "utilization.gpu [%]": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 1.0,
+        "p95": 1.0
+      },
+      "power.draw [W]": {
+        "min": 32.83,
+        "median": 33.79,
+        "max": 69.93,
+        "p95": 69.8715
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 300.0,
+        "median": 300.0,
+        "max": 1350.0,
+        "p95": 1350.0
+      }
+    }
+  },
+  "comparison": {
+    "snapshots": 83,
+    "cells": 339968,
+    "active_light_counts": {
+      "min": 76,
+      "median": 112,
+      "max": 128,
+      "p95": 128.0
+    },
+    "observed_light_cell_pairs": 953455,
+    "invalid_ids_or_count": 0,
+    "membership_mismatch_cells": 0,
+    "order_mismatch_cells": 45810,
+    "saturated_cells": 0,
+    "with_independent_native_reference": true
+  },
+  "repeat_original": {
+    "samples": 83,
+    "membership_mismatch_cells": 0,
+    "order_mismatch_cells": 46019,
+    "second_vs_gpu1_membership_mismatch_cells": 0,
+    "second_vs_gpu1_order_mismatch_cells": 45896
+  },
+  "readback": {
+    "verified": 83,
+    "sample_count": 83
+  },
+  "helper_completions_by_pci": {
+    "0000:04:00.0": 83
+  },
+  "worker_gpu_submission_through_readback_us": {
+    "min": 169,
+    "median": 1603,
+    "max": 1990,
+    "p95": 1645.8
+  },
+  "baseline": {
+    "run": "r1606",
+    "score": {
+      "fps_in_cdpr_slices": {
+        "2-35": 31.440601064250703,
+        "40-64": 26.016694045345762
+      },
+      "average_fps": 28.96839714050293,
+      "frame_count_cdpr": 1877,
+      "seconds": 64.79474639892578,
+      "frame_csv_count": 1877,
+      "p95_ms": 42.262,
+      "p99_ms": 44.6212,
+      "slowest_1pc_fps": 11.666175459278909,
+      "settings": {
+        "gameVersion": "2.5",
+        "renderWidth": 3840,
+        "renderHeight": 2160,
+        "DLSSEnabled": true,
+        "DLSSQuality": 2,
+        "DLSSFrameGenEnabled": false,
+        "rayTracingEnabled": true,
+        "rayTracedReflections": true,
+        "rayTracedSunShadows": false,
+        "rayTracedLocalShadows": false,
+        "rayTracedLightingQuality": 0,
+        "rayTracedPathTracingEnabled": false
+      }
+    }
+  },
+  "delta_fps": -0.3939666748046875,
+  "delta_percent": -1.3599878270581032,
+  "difference_by_slice": {
+    "2-35": {
+      "control_fps": 31.440601064250703,
+      "test_fps": 31.423010439658263,
+      "percent": -0.05594875414911549,
+      "mean_frame_time_change_ms": 0.01780502675151041
+    },
+    "40-64": {
+      "control_fps": 26.016694045345762,
+      "test_fps": 25.092117266931044,
+      "percent": -3.553782724289367,
+      "mean_frame_time_change_ms": 1.416294482639337
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "source": "optimization-checks/campaign-results.json",
+  "independent": {
+    "selection": "h1",
+    "mean_treatment_fps_from_mean_ms": 32.91206245629887,
+    "pair_gains_ms": [
+      0.0779236171704909,
+      0.258571635458015,
+      0.4243594356642042,
+      0.28679324242853,
+      0.300856515875747,
+      -0.05159213265356044,
+      0.08062824560161985,
+      0.4564696640755628
+    ],
+    "mean_gain_ms": 0.22925127795257616,
+    "paired_95_ci_ms": [
+      0.0800819080082901,
+      0.37842064789686225
+    ],
+    "pair_p95_changes_ms": [
+      -0.10599999999999454,
+      -0.17849999999999255,
+      -0.0835000000000008,
+      -0.05999999999999517,
+      -0.020000000000003126,
+      0.5900000000000034,
+      0.18999999999999773,
+      -0.24849999999999994
+    ],
+    "paired_p95_95_ci_ms": [
+      -0.2128087608915205,
+      0.23368376089152426
+    ],
+    "confirmed": true
+  },
+  "previous_ordinary_and_fixed": [
+    {
+      "config": "c1.json",
+      "series": "qfullgpuopt04c1",
+      "validation": {
+        "series": "qfullgpuopt04c1",
+        "cases": [
+          {
+            "name": "split-shared00-r801",
+            "valid": true,
+            "fps": 31.459463119506836,
+            "frames": 2024,
+            "p95_ms": 35.8685,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 8.787463933596378
+          },
+          {
+            "name": "split-shared01-r801",
+            "valid": true,
+            "fps": 32.72008514404297,
+            "frames": 2106,
+            "p95_ms": 33.22,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 10.076685044137726
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "config": "c2.json",
+      "series": "qfullgpuopt04c2",
+      "validation": {
+        "series": "qfullgpuopt04c2",
+        "cases": [
+          {
+            "name": "split-shared01-r802",
+            "valid": true,
+            "fps": 32.82392501831055,
+            "frames": 2112,
+            "p95_ms": 33.2045,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 10.188718207457638
+          },
+          {
+            "name": "split-shared00-r802",
+            "valid": true,
+            "fps": 31.41340446472168,
+            "frames": 2021,
+            "p95_ms": 35.53,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 8.85654076628966
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "config": "c3.json",
+      "series": "qfullgpuopt04c3",
+      "validation": {
+        "series": "qfullgpuopt04c3",
+        "cases": [
+          {
+            "name": "split-shared01-r803",
+            "valid": true,
+            "fps": 32.79054641723633,
+            "frames": 2110,
+            "p95_ms": 33.29,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 10.150047368679001
+          },
+          {
+            "name": "split-shared00-r803",
+            "valid": true,
+            "fps": 31.55634117126465,
+            "frames": 2030,
+            "p95_ms": 35.4455,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 8.849534685333373
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "config": "c4.json",
+      "series": "qfullgpuopt04c4",
+      "validation": {
+        "series": "qfullgpuopt04c4",
+        "cases": [
+          {
+            "name": "split-shared00-r804",
+            "valid": true,
+            "fps": 31.553543090820312,
+            "frames": 2030,
+            "p95_ms": 35.66,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 8.867661118562586
+          },
+          {
+            "name": "split-shared01-r804",
+            "valid": true,
+            "fps": 32.74668502807617,
+            "frames": 2108,
+            "p95_ms": 33.396499999999996,
+            "route": true,
+            "settings": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+            "joules_per_frame": 10.194518643686056
+          }
+        ],
+        "valid": true
+      }
+    }
+  ]
+}

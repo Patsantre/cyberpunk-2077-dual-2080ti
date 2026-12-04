@@ -1,0 +1,16 @@
+{
+  "route_seconds": 64.82963562011719,
+  "frame_times": {
+    "frames": 1856,
+    "fps": 28.628882180915227,
+    "p99_ms": 47.359500000000004,
+    "p999_ms": 143.74099999999996,
+    "max_ms": 357.44,
+    "count_ge_100_ms": 5,
+    "count_ge_1000_ms": 0,
+    "seconds_in_frames_ge_1000_ms": 0.0
+  },
+  "captures": [],
+  "eligible_events_in_scored_window": 0,
+  "consecutive_serialized_scenes": []
+}

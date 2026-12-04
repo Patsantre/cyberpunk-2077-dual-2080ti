@@ -1,0 +1,360 @@
+[
+  {
+    "stage": "800",
+    "hash": "679767e60e93e3a7",
+    "write_pointer_classes": {},
+    "atomic_targets": [],
+    "image_writes": 0,
+    "atomics": 0,
+    "clock_reads": 0
+  },
+  {
+    "stage": "800",
+    "hash": "851ad4e4b34e1521",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 1
+    },
+    "atomic_targets": [],
+    "image_writes": 0,
+    "atomics": 0,
+    "clock_reads": 0
+  },
+  {
+    "stage": "100",
+    "hash": "ca5c3cb2df753a09",
+    "write_pointer_classes": {
+      "RayPayloadKHR": 16
+    },
+    "atomic_targets": [],
+    "image_writes": 1,
+    "atomics": 0,
+    "clock_reads": 0
+  },
+  {
+    "stage": "200",
+    "hash": "57613313dc2d9ee7",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 1
+    },
+    "atomic_targets": [],
+    "image_writes": 0,
+    "atomics": 0,
+    "clock_reads": 0
+  },
+  {
+    "stage": "200",
+    "hash": "25daa91ff10d13dd",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 8
+    },
+    "atomic_targets": [],
+    "image_writes": 0,
+    "atomics": 0,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "12260a5ade3f5f16",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "f47ae7fad0914513",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "7490b0ae6a4567ed",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "124027b23b3f1f30",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "33452e17a7d2f26b",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "f83fac1b41a70d2d",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "c59279cd7ec5fc33",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "2dfea0838fcdd5a9",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "dea75bb7526565b4",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "50714332a6cb62e0",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "c23b0bba7adafcb9",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "3f97f75c59b6d860",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "a904233815d09b5b",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "58f736c6a2a6bb4c",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "e89e3591ad6f9129",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "eb34175097ee51b4",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "d5bfa7a9bff1d481",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "052bbed54cba59d5",
+    "write_pointer_classes": {
+      "Function": 20,
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  },
+  {
+    "stage": "400",
+    "hash": "45cbc3fa70019f49",
+    "write_pointer_classes": {
+      "IncomingRayPayloadKHR": 4
+    },
+    "atomic_targets": [
+      {
+        "op": "OpAtomicIAdd",
+        "target": "%blasPriorityFeedbackBuffer"
+      }
+    ],
+    "image_writes": 0,
+    "atomics": 1,
+    "clock_reads": 0
+  }
+]

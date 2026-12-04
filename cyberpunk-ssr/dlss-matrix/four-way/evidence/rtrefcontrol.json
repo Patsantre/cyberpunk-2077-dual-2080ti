@@ -1,0 +1,20 @@
+[
+  {
+    "fps": 28.967783162117907,
+    "frames": 1878,
+    "seconds": 64.83064270019531,
+    "p95_ms": 43.0,
+    "both_boards_j_per_frame": 9.627879860112333,
+    "graphics_profile_sha256": "b9b5a95bf7ee4bbf0a586530c075f975aa15c9cdf26bfebf95092cb3d9c8fead",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": true,
+    "run": "split-shared00-r1680",
+    "valid": true,
+    "mode": "native",
+    "diagnostic": false,
+    "matrix": "invalid_settings_or_frames",
+    "mux_route_samples": 41,
+    "queue_samples": 0,
+    "errors": []
+  }
+]

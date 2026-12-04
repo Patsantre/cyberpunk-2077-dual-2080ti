@@ -1,0 +1,175 @@
+{
+  "cascade_misses": {
+    "proof_id": 1677,
+    "production_id": 1678,
+    "control_id": 1679,
+    "proof": {
+      "active": 1673,
+      "certified": 23,
+      "applied": 23,
+      "mismatch": 0,
+      "opaque_distances": 0,
+      "opaque_shadow_hits": 0,
+      "original_misses": 23,
+      "independently_checked_reference_words": 0
+    },
+    "production": {
+      "active": 1633,
+      "certified": 24,
+      "applied": 24,
+      "mismatch": 0,
+      "opaque_distances": 0,
+      "opaque_shadow_hits": 0,
+      "original_misses": 0,
+      "independently_checked_reference_words": 0
+    },
+    "production_fps": 22.761844040421128,
+    "control_fps": 28.59101587052353,
+    "fps_difference": -5.829171830102403,
+    "fps_change_pct": -20.38812421531374,
+    "production_p95_ms": 44.11499999999999,
+    "control_p95_ms": 44.192499999999995,
+    "production_frame_tail": {
+      "frames": 1823,
+      "fps": 22.761844040421128,
+      "p99_ms": 113.4364,
+      "p999_ms": 1453.95566,
+      "max_ms": 1686.63,
+      "count_ge_100_ms": 28,
+      "count_ge_1000_ms": 10,
+      "seconds_in_frames_ge_1000_ms": 13.5061
+    },
+    "control_frame_tail": {
+      "frames": 1856,
+      "fps": 28.59101587052353,
+      "p99_ms": 49.9005,
+      "p999_ms": 170.73500000000004,
+      "max_ms": 377.56,
+      "count_ge_100_ms": 4,
+      "count_ge_1000_ms": 0,
+      "seconds_in_frames_ge_1000_ms": 0.0
+    },
+    "production_worker_roundtrip_range_ms": [
+      1161.009848,
+      1494.012669
+    ]
+  },
+  "screen_sun_mask": {
+    "proof_id": 1700,
+    "production_id": 1701,
+    "control_id": 1702,
+    "proof": {
+      "active": 173727,
+      "certified": 33965,
+      "applied": 33965,
+      "mismatch": 0,
+      "opaque_distances": 0,
+      "opaque_shadow_hits": 0,
+      "original_misses": 39510,
+      "independently_checked_reference_words": 0
+    },
+    "production": {
+      "active": 165721,
+      "certified": 34273,
+      "applied": 34273,
+      "mismatch": 0,
+      "opaque_distances": 0,
+      "opaque_shadow_hits": 0,
+      "original_misses": 0,
+      "independently_checked_reference_words": 0
+    },
+    "production_fps": 22.242944132033408,
+    "control_fps": 28.545740328346124,
+    "fps_difference": -6.302796196312716,
+    "fps_change_pct": -22.079638236090847,
+    "production_p95_ms": 44.7325,
+    "control_p95_ms": 44.765,
+    "production_frame_tail": {
+      "frames": 1836,
+      "fps": 22.242944132033408,
+      "p99_ms": 130.31300000000002,
+      "p999_ms": 1780.5839499999997,
+      "max_ms": 1818.81,
+      "count_ge_100_ms": 28,
+      "count_ge_1000_ms": 11,
+      "seconds_in_frames_ge_1000_ms": 16.51239
+    },
+    "control_frame_tail": {
+      "frames": 1851,
+      "fps": 28.545740328346124,
+      "p99_ms": 55.845,
+      "p999_ms": 174.0185,
+      "max_ms": 347.0,
+      "count_ge_100_ms": 5,
+      "count_ge_1000_ms": 0,
+      "seconds_in_frames_ge_1000_ms": 0.0
+    },
+    "production_worker_roundtrip_range_ms": [
+      1241.010431,
+      1564.013144
+    ]
+  },
+  "cascade_hit_distance": {
+    "proof_id": 1706,
+    "production_id": 1704,
+    "control_id": 1705,
+    "proof": {
+      "active": 2095,
+      "certified": 1948,
+      "applied": 1948,
+      "mismatch": 0,
+      "opaque_distances": 1925,
+      "opaque_shadow_hits": 0,
+      "original_misses": 24,
+      "independently_checked_reference_words": 2095
+    },
+    "production": {
+      "active": 1758,
+      "certified": 1600,
+      "applied": 1600,
+      "mismatch": 0,
+      "opaque_distances": 1581,
+      "opaque_shadow_hits": 0,
+      "original_misses": 0,
+      "independently_checked_reference_words": 0
+    },
+    "production_fps": 22.622816959117173,
+    "control_fps": 28.641234315639014,
+    "fps_difference": -6.018417356521841,
+    "fps_change_pct": -21.01312146744876,
+    "production_p95_ms": 44.77499999999999,
+    "control_p95_ms": 44.628,
+    "production_frame_tail": {
+      "frames": 1824,
+      "fps": 22.622816959117173,
+      "p99_ms": 134.315,
+      "p999_ms": 1540.17223,
+      "max_ms": 1628.93,
+      "count_ge_100_ms": 25,
+      "count_ge_1000_ms": 11,
+      "seconds_in_frames_ge_1000_ms": 14.88376
+    },
+    "control_frame_tail": {
+      "frames": 1855,
+      "fps": 28.641234315639014,
+      "p99_ms": 54.45360000000001,
+      "p999_ms": 154.2439,
+      "max_ms": 310.21,
+      "count_ge_100_ms": 4,
+      "count_ge_1000_ms": 0,
+      "seconds_in_frames_ge_1000_ms": 0.0
+    },
+    "production_worker_roundtrip_range_ms": [
+      1161.029065,
+      1449.035919
+    ]
+  },
+  "scene_residency": {
+    "pairs": 30,
+    "identical_tlas": 0,
+    "blas_byte_reuse_fraction_min": 0.6197465343448829,
+    "blas_byte_reuse_fraction_median": 0.7742911747155472,
+    "blas_byte_reuse_fraction_max": 0.8684479315655479,
+    "blas_byte_reuse_fraction_weighted": 0.7433927029190474
+  }
+}

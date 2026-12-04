@@ -1,0 +1,204 @@
+{
+  "game_version": "2.5",
+  "frames": 1881,
+  "game_seconds": 69.78070068359375,
+  "official_avg_fps": 26.95587730407715,
+  "official_min_fps": 23.44687843322754,
+  "official_max_fps": 38.79999542236328,
+  "finish_unix": 1796408500.61091,
+  "inferred_start_unix": 1796408430.8302093,
+  "score_interval_method": "CDPR frame file mtime minus official duration; whole-second GPU0 event timestamps imply about 1 s ambiguity near endpoints",
+  "tokens": [
+    {
+      "token": 80,
+      "events": {
+        "armed": [
+          1796408473,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worker-return": [
+          1796408475,
+          1837575,
+          74151,
+          1,
+          0,
+          0
+        ],
+        "image-comparison": [
+          1796408475,
+          1843200,
+          0,
+          0,
+          15095110946054884059,
+          15095110946054884059
+        ],
+        "gpu0-consumed": [
+          1796408475,
+          1837575,
+          0,
+          74151,
+          0,
+          0
+        ]
+      },
+      "scene": {
+        "source_pci_bus": 3,
+        "present_at_capture": 4911,
+        "build_instances": 35303,
+        "tlas_bytes": 6435184,
+        "serialized_references": 35303,
+        "unique_children": 5582,
+        "blas_bytes": 160389392,
+        "packed_blas_bytes": 161140664,
+        "archive_bytes": 167709848
+      },
+      "gpu1": {
+        "pci_bus": 4,
+        "rays": 1837575,
+        "geometric_misses": 74151,
+        "scene_objects": 5583
+      },
+      "active": 1837575,
+      "native_verified": 0,
+      "substituted": 74151,
+      "wrong_miss": 0,
+      "operand_mismatch": 0,
+      "consumed_within_score": true,
+      "seconds_relative_to_start": 44.17,
+      "consistent": true,
+      "image_check": {
+        "pixels": 1843200,
+        "different_pixels": 0,
+        "different_components": 0,
+        "native_FNV64": "d17c9b6d98b64adb",
+        "candidate_FNV64": "d17c9b6d98b64adb",
+        "bit_exact": true
+      },
+      "CDPR_frames_at_file_publication": {
+        "ready": {
+          "index": 1316,
+          "frame_ms": 838.21
+        },
+        "input": {
+          "index": 1318,
+          "frame_ms": 1500.07
+        },
+        "cert": {
+          "index": 1318,
+          "frame_ms": 1500.07
+        }
+      },
+      "worker_elapsed_ms": 1116.009393,
+      "host_gather_ms": 240.00202
+    },
+    {
+      "token": 240,
+      "events": {
+        "armed": [
+          1796408482,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worker-return": [
+          1796408484,
+          1832834,
+          281521,
+          1,
+          0,
+          0
+        ],
+        "image-comparison": [
+          1796408484,
+          1843200,
+          0,
+          0,
+          2383369514518153077,
+          2383369514518153077
+        ],
+        "gpu0-consumed": [
+          1796408484,
+          1832834,
+          0,
+          281521,
+          0,
+          0
+        ]
+      },
+      "scene": {
+        "source_pci_bus": 3,
+        "present_at_capture": 5071,
+        "build_instances": 38744,
+        "tlas_bytes": 7062136,
+        "serialized_references": 38744,
+        "unique_children": 5586,
+        "blas_bytes": 168882800,
+        "packed_blas_bytes": 169634104,
+        "archive_bytes": 176830336
+      },
+      "gpu1": {
+        "pci_bus": 4,
+        "rays": 1832834,
+        "geometric_misses": 281521,
+        "scene_objects": 5587
+      },
+      "active": 1832834,
+      "native_verified": 0,
+      "substituted": 281521,
+      "wrong_miss": 0,
+      "operand_mismatch": 0,
+      "consumed_within_score": true,
+      "seconds_relative_to_start": 53.17,
+      "consistent": true,
+      "image_check": {
+        "pixels": 1843200,
+        "different_pixels": 0,
+        "different_components": 0,
+        "native_FNV64": "21136df221598775",
+        "candidate_FNV64": "21136df221598775",
+        "bit_exact": true
+      },
+      "CDPR_frames_at_file_publication": {
+        "ready": {
+          "index": 1476,
+          "frame_ms": 1064.46
+        },
+        "input": {
+          "index": 1478,
+          "frame_ms": 1482.75
+        },
+        "cert": {
+          "index": 1478,
+          "frame_ms": 1482.75
+        }
+      },
+      "worker_elapsed_ms": 1138.009578,
+      "host_gather_ms": 193.001624
+    }
+  ],
+  "tokens_fully_in_score": 2,
+  "in_score_native_verified": 0,
+  "in_score_physical_substitutions": 355672,
+  "in_score_eligible_rays": 3670409,
+  "captured_route_frames_pct": 0.1063264221158958,
+  "selection_statuses": {
+    "selected": 2
+  },
+  "first_checked_RT_dispatch": 80,
+  "last_checked_RT_dispatch": 560,
+  "heavy_dispatch_count_bounds": [
+    560,
+    719
+  ],
+  "transfer_bytes": {
+    "source_scene_archives": 344540184,
+    "submitted_ray_bytes": 146816360,
+    "returned_cert_bytes": 14681636
+  }
+}

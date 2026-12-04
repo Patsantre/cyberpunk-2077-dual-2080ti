@@ -1,0 +1,189 @@
+{
+  "run": "r1638",
+  "score": {
+    "fps_in_cdpr_slices": {
+      "2-35": 31.519366967339383,
+      "40-64": 25.73886418069351
+    },
+    "average_fps": 28.977466583251953,
+    "frame_count_cdpr": 1890,
+    "seconds": 65.22309112548828,
+    "frame_csv_count": 1890,
+    "p95_ms": 42.1055,
+    "p99_ms": 44.69659999999999,
+    "slowest_1pc_fps": 9.023384814118273,
+    "settings": {
+      "gameVersion": "2.5",
+      "renderWidth": 3840,
+      "renderHeight": 2160,
+      "DLSSEnabled": true,
+      "DLSSQuality": 2,
+      "DLSSFrameGenEnabled": false,
+      "rayTracingEnabled": true,
+      "rayTracedReflections": true,
+      "rayTracedSunShadows": false,
+      "rayTracedLocalShadows": false,
+      "rayTracedLightingQuality": 0,
+      "rayTracedPathTracingEnabled": false
+    }
+  },
+  "hook_events": {
+    "consume": 18,
+    "image-diff": 4,
+    "image-issued": 1,
+    "native-order": 1,
+    "peer": 1,
+    "published": 1,
+    "record": 1,
+    "submit": 9,
+    "verify": 1
+  },
+  "seconds_relative_to_cdpr_start": {
+    "consume": [
+      38.84463381767273,
+      64.03976345062256
+    ],
+    "submit": [
+      39.1015419960022,
+      64.04317045211792
+    ],
+    "record": [
+      54.679017543792725,
+      54.679017543792725
+    ],
+    "image-issued": [
+      54.690086126327515,
+      54.690086126327515
+    ],
+    "verify": [
+      55.00121712684631,
+      55.00121712684631
+    ],
+    "native-order": [
+      55.00189399719238,
+      55.00189399719238
+    ],
+    "peer": [
+      55.00190591812134,
+      55.00190591812134
+    ],
+    "published": [
+      55.00253081321716,
+      55.00253081321716
+    ],
+    "image-diff": [
+      55.206413984298706,
+      55.2201566696167
+    ]
+  },
+  "official_wall_window": {
+    "duration": 65.22309112548828,
+    "event_counts": {
+      "consume": 18,
+      "submit": 9,
+      "record": 1,
+      "image-issued": 1,
+      "verify": 1,
+      "native-order": 1,
+      "peer": 1,
+      "published": 1,
+      "image-diff": 4
+    }
+  },
+  "official_wall_window_trimmed_1s": {
+    "duration": 63.22309112548828,
+    "event_counts": {
+      "consume": 18,
+      "submit": 9,
+      "record": 1,
+      "image-issued": 1,
+      "verify": 1,
+      "native-order": 1,
+      "peer": 1,
+      "published": 1,
+      "image-diff": 4
+    }
+  },
+  "reference_reruns": 1,
+  "gpu0_dispatches_replaced": 0,
+  "recorded_without_worker_completion": [],
+  "raygen_sampled_physical_grid_binding": [],
+  "submitted_peer_bytes_per_completed_dispatch": {
+    "lights": 8192,
+    "grid_parameters": 32,
+    "clusters_returned": 1048576
+  },
+  "rendezvous_worker_roundtrip_us": {
+    "min": 299470,
+    "median": 299470,
+    "max": 299470,
+    "p95": 299470.0
+  },
+  "telemetry_during_first_to_last_completed_transfer": {},
+  "comparison": {
+    "snapshots": 1,
+    "cells": 4096,
+    "active_light_counts": {
+      "min": 108,
+      "median": 108,
+      "max": 108,
+      "p95": 108.0
+    },
+    "observed_light_cell_pairs": 13976,
+    "invalid_ids_or_count": 0,
+    "membership_mismatch_cells": 0,
+    "order_mismatch_cells": 742,
+    "saturated_cells": 0,
+    "with_independent_native_reference": true
+  },
+  "repeat_original": {
+    "samples": 1,
+    "membership_mismatch_cells": 0,
+    "order_mismatch_cells": 730,
+    "second_vs_gpu1_membership_mismatch_cells": 0,
+    "second_vs_gpu1_order_mismatch_cells": 778
+  },
+  "reflection_image_2560_by_1440_RGBA16F": {
+    "pristine-native": {
+      "affected_pixels": 1778470,
+      "different_channels": 7006972,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 10000.0,
+      "sum_absolute_channel_errors": 2771088253.33
+    },
+    "native1-native2": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    },
+    "native1-peer": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    },
+    "native2-peer": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    }
+  },
+  "readback": {
+    "verified": 1,
+    "sample_count": 1
+  },
+  "helper_completions_by_pci": {
+    "0000:04:00.0": 1
+  },
+  "worker_gpu_submission_through_readback_us": {
+    "min": 158,
+    "median": 158,
+    "max": 158,
+    "p95": 158.0
+  }
+}

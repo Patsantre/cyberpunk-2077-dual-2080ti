@@ -1,0 +1,54 @@
+{
+  "recordings": [
+    {
+      "run": "ultra-fg-a1",
+      "bytes": 264814476,
+      "sha256": "23da2cadcf6fb18edeed55b0b26ac9ca049f4aca4fd98695199dc24299f1e3a5",
+      "decoded_frames": 2710,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "ultra-fg-a2",
+      "bytes": 264343421,
+      "sha256": "48aa023b74cff96fa73accbc43d5f6d8108ef88f60b5db1c7b8691c7c474f497",
+      "decoded_frames": 2700,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "ultra-fg-b1",
+      "bytes": 265536814,
+      "sha256": "cbbc90fb56010fd014bbd0a211548dddbef9046f9478ebde4b47c3c5c1d8b9e6",
+      "decoded_frames": 2686,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "ultra-fg-b2",
+      "bytes": 264999617,
+      "sha256": "bf4efdae5956fe9a8173cbbb5f8c5a2310d0823da9afce59bbcd03a70613dd0b",
+      "decoded_frames": 2664,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "run": "ultra-raw",
+      "bytes": 1106535614,
+      "sha256": "1a59f2589601e6344c1128dc61839f2a18f8671fbd09ac4695c45c438feb41fd",
+      "decoded_frames": 11593,
+      "output_pixels": [
+        3840,
+        2160
+      ]
+    }
+  ]
+}

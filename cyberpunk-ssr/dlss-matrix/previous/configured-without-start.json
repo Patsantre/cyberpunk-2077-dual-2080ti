@@ -1,0 +1,282 @@
+[
+  {
+    "phase": "dlss-placements",
+    "key": "qhdromit/single-hdromit-r1",
+    "state": "scheduled_only"
+  },
+  {
+    "phase": "dlss-placements",
+    "key": "qpilot/single-r1",
+    "state": "scheduled_only"
+  },
+  {
+    "phase": "dlss-placements",
+    "key": "qpilot/split-compactio-k1280-r1",
+    "state": "scheduled_only"
+  },
+  {
+    "phase": "dlss-placements",
+    "key": "qshadowresident/split-shadow00-r1",
+    "state": "scheduled_only"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h5fork/split-shared00-r926",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h5fork/split-shared01-r927",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatalljoint/split-shared16-r1522",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatallonly/split-shared00-r1523",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatbothroutes/split-shared00-r1528",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatbothroutes/split-shared00-r1529",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatbothroutes/split-shared16-r1527",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatcachedpure/split-shared00-r1531",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatjoint/split-shared16-r1525",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtmatrefonly/split-shared00-r1526",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbaa/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbaa/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbaa/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbaa/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbab/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbab/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbab/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbab/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss2/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss2/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbac/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbac/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbac/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbac/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss3/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss3/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbad/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbad/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbad/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtabbad/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss4/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss4/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss5/split-shared04-r1321",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtreversedlss5/split-shared04-r1322",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtwholebase/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtwholebase/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtwholebase4k/split-shared00-r1304",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "hardware-rt",
+    "key": "qfullgpurtwholebase4k/split-shared00-r1305",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04c5/split-shared08-r805",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04c5/split-shared09-r805",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04c6/split-shared08-r806",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04c6/split-shared09-r806",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3ab/split-shared01-r964",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3ab/split-shared01-r965",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3ba/split-shared01-r966",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3ba/split-shared01-r967",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3stock/split-shared01-r968",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3stock/split-shared01-r969",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3stockrev/split-shared01-r970",
+    "state": "configured_without_run_directory"
+  },
+  {
+    "phase": "optimization-checks",
+    "key": "qfullgpuopt04h3stockrev/split-shared01-r971",
+    "state": "configured_without_run_directory"
+  }
+]

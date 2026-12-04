@@ -1,0 +1,13 @@
+peer_submit	1	GPU0_and_GPU1_tiles
+peer_submit	2	GPU0_and_GPU1_tiles
+peer_submit	3	GPU0_and_GPU1_tiles
+peer_submit	240	GPU0_and_GPU1_tiles
+peer_submit	480	GPU0_and_GPU1_tiles
+peer_submit	720	GPU0_and_GPU1_tiles
+peer_submit	960	GPU0_and_GPU1_tiles
+peer_submit	1200	GPU0_and_GPU1_tiles
+peer_submit	1440	GPU0_and_GPU1_tiles
+peer_submit	1680	GPU0_and_GPU1_tiles
+peer_submit	1920	GPU0_and_GPU1_tiles
+peer_submit	2160	GPU0_and_GPU1_tiles
+peer_submit	2400	GPU0_and_GPU1_tiles

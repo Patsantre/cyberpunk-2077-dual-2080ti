@@ -1,0 +1,63 @@
+{
+  "run": "r1631",
+  "score": {
+    "fps_in_cdpr_slices": {
+      "2-35": 31.326335197851733,
+      "40-64": 25.59429493562805
+    },
+    "average_fps": 28.75088119506836,
+    "frame_count_cdpr": 1864,
+    "seconds": 64.83279418945312,
+    "frame_csv_count": 1864,
+    "p95_ms": 43.2685,
+    "p99_ms": 49.581399999999974,
+    "slowest_1pc_fps": 11.192996718684647,
+    "settings": {
+      "gameVersion": "2.5",
+      "renderWidth": 3840,
+      "renderHeight": 2160,
+      "DLSSEnabled": true,
+      "DLSSQuality": 2,
+      "DLSSFrameGenEnabled": false,
+      "rayTracingEnabled": true,
+      "rayTracedReflections": true,
+      "rayTracedSunShadows": false,
+      "rayTracedLocalShadows": false,
+      "rayTracedLightingQuality": 0,
+      "rayTracedPathTracingEnabled": false
+    }
+  },
+  "hook_events": {
+    "consume": 212,
+    "dispatch": 212,
+    "submit": 109,
+    "transfer": 106
+  },
+  "seconds_relative_to_cdpr_start": {
+    "consume": [
+      39.01770782470703,
+      59.210856199264526
+    ],
+    "submit": [
+      39.3090877532959,
+      59.24690771102905
+    ],
+    "transfer": [
+      39.33447480201721,
+      59.23851418495178
+    ],
+    "dispatch": [
+      39.334569215774536,
+      59.2386839389801
+    ]
+  },
+  "official_wall_window_trimmed_1s": {
+    "duration": 62.832794189453125,
+    "event_counts": {
+      "consume": 212,
+      "submit": 109,
+      "transfer": 106,
+      "dispatch": 212
+    }
+  }
+}

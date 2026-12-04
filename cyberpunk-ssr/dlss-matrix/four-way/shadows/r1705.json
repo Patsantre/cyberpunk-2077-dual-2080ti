@@ -1,0 +1,103 @@
+{
+  "valid": true,
+  "errors": [],
+  "frames": 1855,
+  "seconds": 64.76676177978516,
+  "fps": 28.641234315639014,
+  "p95_ms": 44.628,
+  "both_boards_j_per_frame": 9.639092812083158,
+  "boards": {
+    "gpu0": {
+      "energy_j": 15697.792193753718,
+      "temperature.gpu": {
+        "n": 62,
+        "median": 79.5,
+        "range": [
+          75.0,
+          80.0
+        ]
+      },
+      "power.draw [W]": {
+        "n": 62,
+        "median": 244.89499999999998,
+        "range": [
+          98.9,
+          264.76
+        ]
+      },
+      "power.limit [W]": {
+        "n": 62,
+        "median": 250.0,
+        "range": [
+          250.0,
+          250.0
+        ]
+      },
+      "utilization.gpu [%]": {
+        "n": 62,
+        "median": 99.0,
+        "range": [
+          60.0,
+          100.0
+        ]
+      },
+      "clocks.current.graphics [MHz]": {
+        "n": 62,
+        "median": 1635.0,
+        "range": [
+          1605.0,
+          1800.0
+        ]
+      }
+    },
+    "gpu1": {
+      "energy_j": 2182.724972660541,
+      "temperature.gpu": {
+        "n": 62,
+        "median": 41.0,
+        "range": [
+          40.0,
+          41.0
+        ]
+      },
+      "power.draw [W]": {
+        "n": 62,
+        "median": 33.685,
+        "range": [
+          32.84,
+          34.55
+        ]
+      },
+      "power.limit [W]": {
+        "n": 62,
+        "median": 250.0,
+        "range": [
+          250.0,
+          250.0
+        ]
+      },
+      "utilization.gpu [%]": {
+        "n": 62,
+        "median": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ]
+      },
+      "clocks.current.graphics [MHz]": {
+        "n": 62,
+        "median": 300.0,
+        "range": [
+          300.0,
+          300.0
+        ]
+      }
+    }
+  },
+  "driver": "Nvidia v 59599 [r62115_experimental-11.0-20261123b...#<truncated>#",
+  "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+  "graphics_profile_sha256": "09bcdda7d8605ea61d5346e7f6e6c61eb9d13327fef6b89e29b4c060edbeb281",
+  "rayTracingEnabled": true,
+  "rayTracedReflections": true,
+  "rayTracedSunShadows": true
+}

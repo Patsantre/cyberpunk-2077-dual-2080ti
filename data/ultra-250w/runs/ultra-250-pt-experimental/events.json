@@ -1,0 +1,17 @@
+[
+  {
+    "event": "launcher_started",
+    "monotonic": 18952.661116536,
+    "unix": 1796234319.8562863
+  },
+  {
+    "event": "new_report_directory",
+    "monotonic": 18967.095771513,
+    "unix": 1796234334.290941
+  },
+  {
+    "event": "driver_fault_frozen_frame",
+    "monotonic": 19077.625834391,
+    "unix": 1796234444.821004
+  }
+]

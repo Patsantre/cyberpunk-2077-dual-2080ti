@@ -1,0 +1,12 @@
+[
+  {
+    "event": "launcher_started",
+    "monotonic": 17788.774781436,
+    "unix": 1796233155.969951
+  },
+  {
+    "event": "new_report_directory",
+    "monotonic": 17803.194173614,
+    "unix": 1796233170.3893433
+  }
+]

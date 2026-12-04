@@ -1,0 +1,101 @@
+{
+  "80": {
+    "armed": {
+      "ns": 1796407301935703569,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796407301941703622
+    },
+    "scene_ready": {
+      "ns": 1796407302745710638,
+      "bytes": 162
+    },
+    "inputs": {
+      "ns": 1796407302955712470,
+      "bytes": 73471840
+    },
+    "worker_log": {
+      "ns": 1796407304153722924,
+      "bytes": 75
+    },
+    "certificate": {
+      "ns": 1796407304036721903,
+      "bytes": 7347184
+    },
+    "worker-return": {
+      "ns": 1796407304206723386,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796407304249723761,
+      "observed_together": false
+    }
+  },
+  "240": {
+    "armed": {
+      "ns": 1796407310549778717,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796407310564778848
+    },
+    "scene_ready": {
+      "ns": 1796407311669788485,
+      "bytes": 164
+    },
+    "inputs": {
+      "ns": 1796407311858790133,
+      "bytes": 73261560
+    },
+    "worker_log": {
+      "ns": 1796407313157801460,
+      "bytes": 76
+    },
+    "certificate": {
+      "ns": 1796407313006800144,
+      "bytes": 7326156
+    },
+    "worker-return": {
+      "ns": 1796407313200801835,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796407313272802463,
+      "observed_together": false
+    }
+  },
+  "400": {
+    "armed": {
+      "ns": 1796407320080861809,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796407320088861878
+    },
+    "scene_ready": {
+      "ns": 1796407321522874375,
+      "bytes": 164
+    },
+    "inputs": {
+      "ns": 1796407321674875699,
+      "bytes": 64920560
+    },
+    "worker_log": {
+      "ns": 1796407322960886905,
+      "bytes": 76
+    },
+    "certificate": {
+      "ns": 1796407322835885816,
+      "bytes": 6492056
+    },
+    "worker-return": {
+      "ns": 1796407323003887279,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796407323070887863,
+      "observed_together": false
+    }
+  }
+}

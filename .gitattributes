@@ -1,2 +1,9 @@
 # A unified diff stores each empty context line as one literal space.
 *.patch whitespace=-blank-at-eol
+# The experiment manifests hash the original bytes, including line endings.
+cyberpunk-ssr/by-day/** -text
+cyberpunk-ssr/dlss-matrix/** -text
+cyberpunk-ssr/early-series/** -text
+data/other-cdpr/** -text
+data/ultra-250w/** -text
+data/ultra-250w/analysis/phase.csv whitespace=cr-at-eol

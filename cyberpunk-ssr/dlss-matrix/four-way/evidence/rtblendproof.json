@@ -1,0 +1,44 @@
+[
+  {
+    "fps": 32.001872246709,
+    "frames": 2074,
+    "seconds": 64.80870819091797,
+    "p95_ms": 34.0235,
+    "both_boards_j_per_frame": 10.399814095540238,
+    "graphics_profile_sha256": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": false,
+    "run": "split-verifyshared01-r1760",
+    "valid": true,
+    "mode": "blend",
+    "diagnostic": true,
+    "matrix": "verification_failed",
+    "mux_route_samples": 103,
+    "queue_samples": 13,
+    "errors": [],
+    "specified_adapter": "1e8b6259c3f19c6bd6ebf0add394f82460360f239288da1d63380842c7656399",
+    "verified_offload": true,
+    "scored_peer_counter_delta": 2040,
+    "proof": {
+      "checked": 72,
+      "active": 69,
+      "identical_color_and_mask": true,
+      "pixels_per_frame": 3686400,
+      "changed_cut_vs_count": 37,
+      "unique_midpoints": 36,
+      "gpu0_cut_histogram": {
+        "2208": 8,
+        "2144": 10,
+        "2112": 6,
+        "2080": 10,
+        "2048": 20,
+        "2176": 2,
+        "2272": 3,
+        "2304": 2,
+        "2400": 3,
+        "2368": 3,
+        "2336": 2
+      }
+    }
+  }
+]

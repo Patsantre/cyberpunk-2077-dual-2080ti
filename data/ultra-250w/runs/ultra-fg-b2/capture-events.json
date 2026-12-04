@@ -1,0 +1,22 @@
+[
+  {
+    "event": "capture_started",
+    "monotonic": 20731.055611135,
+    "unix": 1796236098.2507806
+  },
+  {
+    "event": "ready_observed",
+    "monotonic": 20732.659331527,
+    "unix": 1796236099.854501
+  },
+  {
+    "event": "stop_requested",
+    "monotonic": 21084.227089935,
+    "unix": 1796236451.4222596
+  },
+  {
+    "event": "capture_exited",
+    "monotonic": 21084.591617384,
+    "unix": 1796236451.786787
+  }
+]

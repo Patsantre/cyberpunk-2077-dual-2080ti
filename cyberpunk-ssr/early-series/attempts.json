@@ -1,0 +1,604 @@
+[
+  {
+    "directory": "first",
+    "started": "2026-12-02T23:33:09+03:00",
+    "has_frames": false,
+    "kind": "started; no matching scored CDPR export",
+    "fps": null
+  },
+  {
+    "directory": "probe-one",
+    "started": "2026-12-02T23:35:04+03:00",
+    "has_frames": false,
+    "ended": "2026-12-02T23:37:26+03:00",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-35-47"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "benchmark_2026-12-02_23-35-47"
+  },
+  {
+    "directory": "paired-one",
+    "started": "2026-12-02T23:39:09+03:00",
+    "has_frames": false,
+    "ended": "2026-12-02T23:41:47+03:00",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-39-44"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "benchmark_2026-12-02_23-39-44"
+  },
+  {
+    "directory": "marker-peek",
+    "started": "2026-12-02T23:44:41+03:00",
+    "has_frames": false,
+    "ended": "2026-12-02T23:46:59+03:00",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-45-18"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "benchmark_2026-12-02_23-45-18"
+  },
+  {
+    "directory": "compare-one",
+    "started": "2026-12-02T23:48:54+03:00",
+    "has_frames": false,
+    "ended": "2026-12-02T23:50:38+03:00",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-49-08"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "benchmark_2026-12-02_23-49-08"
+  },
+  {
+    "directory": "compare-two",
+    "started": "2026-12-02T23:50:38+03:00",
+    "has_frames": false,
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-50-52"
+    ],
+    "kind": "started game; empty CDPR export",
+    "fps": null
+  },
+  {
+    "directory": "mixed-one",
+    "started": "2026-12-02T23:53:42+03:00",
+    "has_frames": false,
+    "ended": "2026-12-02T23:55:28+03:00",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-53-56"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "mixed-720p"
+  },
+  {
+    "directory": "full-4k-250/single",
+    "started": "2026-12-02T23:56:24+03:00",
+    "has_frames": true,
+    "ended": "2026-12-02T23:58:10+03:00",
+    "frames_sha256": "a4a435d4934db2efff271adfa698f7bbf0884e114fc6d355d8f851c5b62fb5f2",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-56-37"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "full-4k-250-single"
+  },
+  {
+    "directory": "full-4k-250/replace",
+    "started": "2026-12-02T23:58:10+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T00:03:25+03:00",
+    "frames_sha256": "98ac32ca7dee7293c1356e96c17e92874fc320c42c9d5a8125a75dd303194688",
+    "prefix_exports": [
+      "benchmark_2026-12-02_23-58-24"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "full-4k-250-replace"
+  },
+  {
+    "directory": "full-4k-250/replace-cached",
+    "started": "2026-12-03T00:03:25+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T00:06:00+03:00",
+    "frames_sha256": "19e4f077ee39b835b92ebf80f93ea3608616e578fc89e05b5d05c1225ce2a444",
+    "prefix_exports": [
+      "benchmark_2026-12-03_00-03-38"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "full-4k-250-replace-cached"
+  },
+  {
+    "directory": "ultra-4k-raster-one",
+    "started": "2026-12-03T06:33:23+03:00",
+    "has_frames": true,
+    "frames_sha256": "d6e19707b7f69647f8fc5b15e491d11dacd8a3f8c3304dcfde5adbe9c2c2876e",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-33-38"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ultra-4k-raster-one"
+  },
+  {
+    "directory": "ssr-live-one",
+    "started": "2026-12-03T06:48:52+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T06:50:54+03:00",
+    "frames_sha256": "eed14de985a6329b09f2646a813b4eec5a24b7b4543ce417ecb3068ba925825d",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-49-06"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-live-one"
+  },
+  {
+    "directory": "ssr-4k-250-a/single",
+    "started": "2026-12-03T06:52:27+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T06:54:09+03:00",
+    "frames_sha256": "2f183a18ca7fe1e9fe156c770604b42ea02443a061f42d519f636c75e7632ba8",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-52-41"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-4k-250-a-single"
+  },
+  {
+    "directory": "ssr-4k-250-a/split",
+    "started": "2026-12-03T06:54:10+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T06:55:55+03:00",
+    "frames_sha256": "9e2d92843e66f6a59e002087e7eff62a51e9fa232f3e42b54cc747c12187d0e2",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-54-25"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-4k-250-a-split"
+  },
+  {
+    "directory": "ssr-4k-250-a/vanilla",
+    "started": "2026-12-03T06:55:56+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T06:57:42+03:00",
+    "frames_sha256": "a4d846e918f4a4750e02011bbd5ca125b99dabf763d792a8db01e590545a462e",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-56-13"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-4k-250-a-vanilla"
+  },
+  {
+    "directory": "ssr-live-verify",
+    "started": "2026-12-03T06:59:11+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:00:56+03:00",
+    "frames_sha256": "b9aa52bd0daa3ef790518e1c1e918ca1a118c3808543af5daddd49aeb1cb188c",
+    "prefix_exports": [
+      "benchmark_2026-12-03_06-59-26"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-live-verify"
+  },
+  {
+    "directory": "ssr-4k-b2",
+    "started": "2026-12-03T07:02:34+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:04:24+03:00",
+    "frames_sha256": "e35ccb98c71b7bdc1ca4e25b8589312f1bf65eb4414b051bc49ec4ced66df51f",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-02-48"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-4k-b2"
+  },
+  {
+    "directory": "ssr-live-v3",
+    "started": "2026-12-03T07:05:59+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:07:50+03:00",
+    "frames_sha256": "fc5664915eb5e14d74086180ba255c831cef95d6e2705275878e422dac5f4ce9",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-06-13"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-live-v3"
+  },
+  {
+    "directory": "ssr-live-b3",
+    "started": "2026-12-03T07:11:49+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:13:34+03:00",
+    "frames_sha256": "9f52576dbaa687b56b60742498a0f88af73a482ba76f26d166f122b6bcfe946f",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-12-03"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-live-b3"
+  },
+  {
+    "directory": "ssr-live-b4",
+    "started": "2026-12-03T07:15:05+03:00",
+    "has_frames": false,
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-15-20"
+    ],
+    "kind": "started game; empty CDPR export",
+    "fps": null,
+    "device_error": "NVIDIA Xid 13"
+  },
+  {
+    "directory": "ssr-dense-repeats/vanilla-1",
+    "started": "2026-12-03T07:18:20+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:20:03+03:00",
+    "frames_sha256": "ccdf0379bfee9630708b10b4aedd1452c0ddb34e0ebb7c208bcaabfdba667294",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-18-34"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-repeats-vanilla-1"
+  },
+  {
+    "directory": "ssr-dense-repeats/split-1",
+    "started": "2026-12-03T07:20:04+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:21:50+03:00",
+    "frames_sha256": "375cf47da19aca919d9b9dae00655eaeb8bfc0e9f62cc7d169146b9db9a0910e",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-20-19"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-repeats-split-1"
+  },
+  {
+    "directory": "ssr-dense-repeats/single",
+    "started": "2026-12-03T07:21:51+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:23:35+03:00",
+    "frames_sha256": "bfc77e94454864766a5afa71cbf31336c2c21d6ddd59d94f87df9f60e8e3d436",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-22-05"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-repeats-single"
+  },
+  {
+    "directory": "ssr-dense-repeats/split-2",
+    "started": "2026-12-03T07:23:36+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:25:20+03:00",
+    "frames_sha256": "7bd60577fa0fb0d57031823d9bff79edc7d448651c8e554af2bef95224cb945d",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-23-50"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-repeats-split-2"
+  },
+  {
+    "directory": "ssr-dense-repeats/vanilla-2",
+    "started": "2026-12-03T07:25:21+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:27:05+03:00",
+    "frames_sha256": "c263b521a7e0b4838e93ea049d2737e708699c83088c63cf2101901ebdd4c0f0",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-25-35"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-repeats-vanilla-2"
+  },
+  {
+    "directory": "ssr-live-b5",
+    "started": "2026-12-03T07:28:51+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:30:37+03:00",
+    "frames_sha256": "d8d936c3b983fb61a79f6314f485d1a252a7728e071acfedf5fbeb95b70096e8",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-29-06"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-live-b5"
+  },
+  {
+    "directory": "ssr-dense-final-verify",
+    "started": "2026-12-03T07:32:03+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T07:33:49+03:00",
+    "frames_sha256": "96166b3dd4816d8619485dd70b01ae7a1d23309af3968d9f5d4305696ca15661",
+    "prefix_exports": [
+      "benchmark_2026-12-03_07-32-18"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "ssr-dense-final-verify"
+  },
+  {
+    "directory": "pipeline-stages-0837/split-layout",
+    "started": "2026-12-03T08:37:41+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:39:26+03:00",
+    "frames_sha256": "2d3dc1542207495eeafb29a136589bf430b7d8a9721a6f1350779e11ef4ddc30",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-37-56"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0837-split-layout"
+  },
+  {
+    "directory": "pipeline-stages-0837/split-native",
+    "started": "2026-12-03T08:39:27+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:41:12+03:00",
+    "frames_sha256": "6d0127a7128f7ddbddc2f53dfc457ee967759e3d5c1043020735f764f120f75b",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-39-42"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0837-split-native"
+  },
+  {
+    "directory": "pipeline-stages-0844/split-gather",
+    "started": "2026-12-03T08:44:42+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:46:26+03:00",
+    "frames_sha256": "2cadf05df00fc93fc6b7a17d52a88e16c19610651cffe91b090679626e9024d1",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-44-55"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-split-gather"
+  },
+  {
+    "directory": "pipeline-stages-0844/split-compact",
+    "started": "2026-12-03T08:46:36+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:48:20+03:00",
+    "frames_sha256": "890069b572a0e524729c70d5e2e2d3156e72a93fb9b75264ec58cb4dfabe010c",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-46-50"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-split-compact"
+  },
+  {
+    "directory": "pipeline-stages-0844/split-overflow",
+    "started": "2026-12-03T08:48:21+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:50:06+03:00",
+    "frames_sha256": "b0665024105dd5b6ec8f8c6681b570255be6ccd929ec6aebef34a1f0abf2720d",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-48-36"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-split-overflow"
+  },
+  {
+    "directory": "pipeline-stages-0844/split-v5fast",
+    "started": "2026-12-03T08:50:07+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:51:52+03:00",
+    "frames_sha256": "c5940d9c99a21a1dd4fdd80c2d817d1b63b3c6bd821d1788f9309a7c64def8c4",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-50-21"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-split-v5fast"
+  },
+  {
+    "directory": "pipeline-stages-0844/single",
+    "started": "2026-12-03T08:52:00+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:53:45+03:00",
+    "frames_sha256": "ee147166da10da189a66067db768fcfa69e2fadf033aeeecf1c82b94c895753d",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-52-15"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-single"
+  },
+  {
+    "directory": "pipeline-stages-0844/split-queue",
+    "started": "2026-12-03T08:53:47+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:55:32+03:00",
+    "frames_sha256": "beab37ac3aa0b0c58cf4cdd88b7d626c2046e833c8bc775d99d6d2f811e5373f",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-54-02"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stages-0844-split-queue"
+  },
+  {
+    "directory": "pipeline-replay-250",
+    "started": "2026-12-03T08:55:33+03:00",
+    "has_frames": false,
+    "ended": "2026-12-03T08:56:05+03:00",
+    "kind": "offline replay of a captured frame"
+  },
+  {
+    "directory": "pipeline-pm2-cross/split-input-diag",
+    "started": "2026-12-03T08:57:35+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T08:59:20+03:00",
+    "frames_sha256": "1434b8bae0daf56d9c6a36ccd155cea19287fa1abbfa61b444fc0559fc215ae2",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-57-50"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm2-cross-split-input-diag"
+  },
+  {
+    "directory": "pipeline-pm2-cross/split-v5-a",
+    "started": "2026-12-03T08:59:20+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:01:05+03:00",
+    "frames_sha256": "84435468f9be89b87f030400f1a01f0a7d69ac96d9450e9e2fb1a3abbbfd04d0",
+    "prefix_exports": [
+      "benchmark_2026-12-03_08-59-35"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm2-cross-split-v5-a"
+  },
+  {
+    "directory": "pipeline-pm2-cross/split-winner-a",
+    "started": "2026-12-03T09:01:06+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:02:51+03:00",
+    "frames_sha256": "135cb0353d9061a82ae336da3ca4382c60793800065a46c011cad4f692cb749f",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-01-21"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm2-cross-split-winner-a"
+  },
+  {
+    "directory": "pipeline-pm2-cross-b/single",
+    "started": "2026-12-03T09:04:37+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:06:20+03:00",
+    "frames_sha256": "ed8f32e2f5207d761c6f3ce8e611b1ee803f348d0ec8f5bc74e224f7df992c31",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-04-51"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm2-cross-b-single"
+  },
+  {
+    "directory": "pipeline-pm2-cross-b/split-winner-b",
+    "started": "2026-12-03T09:06:21+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:08:06+03:00",
+    "frames_sha256": "e076ee8b1a5be68edd5aed0a34638790d1176e5c5f758fa094b6d7665c10ffe8",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-06-36"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm2-cross-b-split-winner-b"
+  },
+  {
+    "directory": "pipeline-pm2-cross-b/split-v5-b",
+    "started": "2026-12-03T09:08:07+03:00",
+    "has_frames": false,
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-08-22"
+    ],
+    "kind": "started game; empty CDPR export",
+    "fps": null,
+    "device_error": "NVIDIA Xid 13"
+  },
+  {
+    "directory": "pipeline-recovered-pm2-0914/vanilla",
+    "started": "2026-12-03T09:15:05+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:16:50+03:00",
+    "frames_sha256": "6956a84bfd358ddfab8c461a903f77dab22072f69f78f9abfa2122dab1d2749e",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-15-21"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-recovered-pm2-0914-vanilla"
+  },
+  {
+    "directory": "pipeline-recovered-pm2-0914/split-strong",
+    "started": "2026-12-03T09:16:50+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:18:35+03:00",
+    "frames_sha256": "c7e762b6086cdf611cf1784c38484694ee749d98e6a1697c4b79048b71dc6185",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-17-05"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-recovered-pm2-0914-split-strong"
+  },
+  {
+    "directory": "pipeline-recovered-pm2-0914/split-winner-c",
+    "started": "2026-12-03T09:18:36+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:20:21+03:00",
+    "frames_sha256": "3d2171558ccb7562cdac05dd5b747f600ce47fba329eed5c6ec9f43204e9a367",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-18-51"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-recovered-pm2-0914-split-winner-c"
+  },
+  {
+    "directory": "pipeline-stock-cross-pm2/vanilla-d",
+    "started": "2026-12-03T09:21:57+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:23:41+03:00",
+    "frames_sha256": "de49f36224261561674a529644dbaa06ac0ba5e8c46fd9cdf2b492aa0a65fb30",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-22-12"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stock-cross-pm2-vanilla-d"
+  },
+  {
+    "directory": "pipeline-stock-cross-pm2/split-winner-d",
+    "started": "2026-12-03T09:23:41+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:25:27+03:00",
+    "frames_sha256": "371e48067559eb9967f952637319eb30edc1cadea7350d91342b2f4f4677770e",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-23-56"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stock-cross-pm2-split-winner-d"
+  },
+  {
+    "directory": "pipeline-stock-cross-pm2/vanilla-e",
+    "started": "2026-12-03T09:25:28+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:27:12+03:00",
+    "frames_sha256": "4f81565b97daa5f71a97f52c2e112736f57cf619592c42bb5e57a6c3fc182e80",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-25-43"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-stock-cross-pm2-vanilla-e"
+  },
+  {
+    "directory": "pipeline-pm1-final/split-winner-a",
+    "started": "2026-12-03T09:29:44+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:31:28+03:00",
+    "frames_sha256": "4a901f34faefaf988a399e0a7585f64986a4fa9a5164949730b80341bd86a02b",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-29-58"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm1-final-split-winner-a"
+  },
+  {
+    "directory": "pipeline-pm1-final/single",
+    "started": "2026-12-03T09:31:29+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:33:13+03:00",
+    "frames_sha256": "4a8ce557d21ce6452d3b1b7c2f26f746a3f0fa41b682a275deae418e3a7d6f37",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-31-43"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm1-final-single"
+  },
+  {
+    "directory": "pipeline-pm1-final/split-winner-b",
+    "started": "2026-12-03T09:33:14+03:00",
+    "has_frames": true,
+    "ended": "2026-12-03T09:34:59+03:00",
+    "frames_sha256": "329a420f482a0ca18e0311f51efd255b098ae4accfacbafd422fa3ccd9a448a7",
+    "prefix_exports": [
+      "benchmark_2026-12-03_09-33-29"
+    ],
+    "kind": "game route with CDPR export",
+    "early_run": "pipeline-pm1-final-split-winner-b"
+  },
+  {
+    "directory": "dlss-frame-diagnostic",
+    "started": "2026-12-03T10:45:56+03:00",
+    "frames_sha256": "191af1cecf36733dd515546cd3ba5c24a187dcd4fc7f7d2cfbc02614f58b2620",
+    "has_frames": true,
+    "prefix_exports": [
+      "benchmark_2026-12-03_10-46-12"
+    ],
+    "kind": "RenderDoc diagnostic capture, invalid settings for DLSS comparison"
+  }
+]

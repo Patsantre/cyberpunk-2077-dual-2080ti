@@ -1,0 +1,61 @@
+{
+  "trim_edge_seconds": 1,
+  "accepted_presents": 1833,
+  "presents_with_rt": 589,
+  "sites": {
+    "screen_mask": {
+      "gpu_samples": 84,
+      "submitted": 589,
+      "median_ms_per_dispatch": 1.260672,
+      "mean_ms_per_dispatch": 1.2929729523809523,
+      "estimate_ms_per_present": 0.4154724871535084
+    },
+    "cascade": {
+      "gpu_samples": 336,
+      "submitted": 2356,
+      "median_ms_per_dispatch": 0.047119999999999995,
+      "mean_ms_per_dispatch": 0.05423828571428571,
+      "estimate_ms_per_present": 0.06971380313303717
+    },
+    "heavy": {
+      "gpu_samples": 84,
+      "submitted": 589,
+      "median_ms_per_dispatch": 9.610704,
+      "mean_ms_per_dispatch": 9.490208761904762,
+      "estimate_ms_per_present": 3.049499705816642
+    },
+    "light": {
+      "gpu_samples": 84,
+      "submitted": 589,
+      "median_ms_per_dispatch": 0.18468800000000002,
+      "mean_ms_per_dispatch": 0.20025219047619047,
+      "estimate_ms_per_present": 0.06434726687969242
+    }
+  },
+  "per_rt_present_as_operations": {
+    "AS_TLAS_build": {
+      "median": 2,
+      "sum": 1178,
+      "p90": 2,
+      "maximum": 2
+    },
+    "AS_TLAS_update": {
+      "median": 0,
+      "sum": 0,
+      "p90": 0,
+      "maximum": 0
+    },
+    "AS_BLAS_build": {
+      "median": 87,
+      "sum": 57221,
+      "p90": 115,
+      "maximum": 5510
+    },
+    "AS_BLAS_update": {
+      "median": 112,
+      "sum": 62695,
+      "p90": 138,
+      "maximum": 150
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "token": 160,
+    "entries": 113648,
+    "certified_misses": 21799,
+    "SHA256": "02be3084014ad9ad2ab995f1c56e47ef4521774a5e82b9e09ee070a347436d43"
+  },
+  {
+    "token": 260,
+    "entries": 113461,
+    "certified_misses": 14715,
+    "SHA256": "a56d2598235276b1615dce2ec58d3d6c8a121b896063992938cfad3e93bc1a39"
+  },
+  {
+    "token": 360,
+    "entries": 107520,
+    "certified_misses": 15055,
+    "SHA256": "b56db8a8b99b8a9d414eab67da877ebb4313d61677c98df38af6b0f9c41ffba1"
+  },
+  {
+    "token": 460,
+    "entries": 82769,
+    "certified_misses": 25214,
+    "SHA256": "79095a5974c1d686f811923db420af25dbd523a3d6ff28cb6f49384940893f20"
+  },
+  {
+    "token": 560,
+    "entries": 88304,
+    "certified_misses": 19530,
+    "SHA256": "cd75b945a9aa20d28b85dd67e2a340aa7f1b603a4aed2ba34a8a13d9fa6a1b18"
+  }
+]

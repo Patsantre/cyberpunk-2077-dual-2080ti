@@ -1,0 +1,82 @@
+{
+  "single_gpu_runs": [
+    "r1606",
+    "r1680"
+  ],
+  "single_gpu_fps_separate": [
+    28.96839714050293,
+    28.967782974243164
+  ],
+  "single_gpu_fps": 28.96809048055124,
+  "gpu1_runs": [
+    "r1635",
+    "r1636"
+  ],
+  "gpu1_fps_separate": [
+    27.93027687072754,
+    27.847341537475586
+  ],
+  "gpu1_frames": 3638,
+  "gpu1_seconds": 130.44666290283203,
+  "gpu1_fps_pooled": 27.888793159161896,
+  "fps_difference": -1.079297321389344,
+  "difference_percent": -3.725814520339088,
+  "p95_ms_control": 42.64,
+  "p95_ms_pooled": 46.603,
+  "one_percent_low_fps_control": 11.403603538718235,
+  "one_percent_low_fps_pooled": 9.045459546015719,
+  "slices_fps": {
+    "2-35": {
+      "control": 31.523097833503456,
+      "gpu1_pooled": 31.427833326056266,
+      "difference_percent": -0.3022054112522543
+    },
+    "40-64": {
+      "control": 25.690382100643323,
+      "gpu1_pooled": 23.23338447047959,
+      "difference_percent": -9.563881224258663
+    }
+  },
+  "settings_sha256": "b9b5a95bf7ee4bbf0a586530c075f975aa15c9cdf26bfebf95092cb3d9c8fead",
+  "gpu1_dispatches": 1177,
+  "gpu1_confirmed_at_pci04": 1177,
+  "completed_inside_full_cdpr_windows": 1175,
+  "full_copyback_readbacks_verified": 16,
+  "fallback_or_binding_errors": 0,
+  "dual_reference": {
+    "cells": 339968,
+    "content_mismatches": 0,
+    "order_mismatches_gpu0_gpu1": 45810,
+    "order_mismatches_gpu0_gpu0": 46019
+  },
+  "color_frame_400": {
+    "pristine-native": {
+      "affected_pixels": 1778470,
+      "different_channels": 7006972,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 10000.0,
+      "sum_absolute_channel_errors": 2771088253.33
+    },
+    "native1-native2": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    },
+    "native1-peer": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    },
+    "native2-peer": {
+      "affected_pixels": 0,
+      "different_channels": 0,
+      "special_values": 0,
+      "maximum_absolute_channel_error": 0.0,
+      "sum_absolute_channel_errors": 0.0
+    }
+  }
+}

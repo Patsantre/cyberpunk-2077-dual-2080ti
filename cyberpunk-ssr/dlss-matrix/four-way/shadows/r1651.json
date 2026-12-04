@@ -1,0 +1,103 @@
+{
+  "valid": true,
+  "errors": [],
+  "frames": 1856,
+  "seconds": 64.82963562011719,
+  "fps": 28.628882180915227,
+  "p95_ms": 44.17,
+  "both_boards_j_per_frame": 9.623679793256107,
+  "boards": {
+    "gpu0": {
+      "energy_j": 15702.48575785994,
+      "temperature.gpu": {
+        "n": 62,
+        "median": 76.5,
+        "range": [
+          72.0,
+          78.0
+        ]
+      },
+      "power.draw [W]": {
+        "n": 62,
+        "median": 245.11,
+        "range": [
+          151.0,
+          250.08
+        ]
+      },
+      "power.limit [W]": {
+        "n": 62,
+        "median": 250.0,
+        "range": [
+          250.0,
+          250.0
+        ]
+      },
+      "utilization.gpu [%]": {
+        "n": 62,
+        "median": 99.0,
+        "range": [
+          54.0,
+          100.0
+        ]
+      },
+      "clocks.current.graphics [MHz]": {
+        "n": 62,
+        "median": 1665.0,
+        "range": [
+          1620.0,
+          1725.0
+        ]
+      }
+    },
+    "gpu1": {
+      "energy_j": 2159.0639384233946,
+      "temperature.gpu": {
+        "n": 62,
+        "median": 37.0,
+        "range": [
+          37.0,
+          37.0
+        ]
+      },
+      "power.draw [W]": {
+        "n": 62,
+        "median": 33.325,
+        "range": [
+          32.67,
+          34.22
+        ]
+      },
+      "power.limit [W]": {
+        "n": 62,
+        "median": 250.0,
+        "range": [
+          250.0,
+          250.0
+        ]
+      },
+      "utilization.gpu [%]": {
+        "n": 62,
+        "median": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ]
+      },
+      "clocks.current.graphics [MHz]": {
+        "n": 62,
+        "median": 300.0,
+        "range": [
+          300.0,
+          300.0
+        ]
+      }
+    }
+  },
+  "driver": "Nvidia v 59599 [r62115_experimental-11.0-20261123b...#<truncated>#",
+  "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+  "graphics_profile_sha256": "09bcdda7d8605ea61d5346e7f6e6c61eb9d13327fef6b89e29b4c060edbeb281",
+  "rayTracingEnabled": true,
+  "rayTracedReflections": true,
+  "rayTracedSunShadows": true
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "phase": "dlss-placements",
+    "series": "qhdrstream",
+    "case": "split-hdrstream1-r30",
+    "started": "2026-12-03T15:47:35,574737159+03:00",
+    "ended": "2026-12-03T15:50:42,743247103+03:00",
+    "recorded_status": "started_without_game_frames",
+    "files_sha256": {
+      "started": "ca043e1c1f83552d8c9d68992bbcf788275691c57893b7c69dd7c6b8bcf65928",
+      "ended": "aaba11be337bcec5a9726a6f8140a4345156180e875ccdf4526992b2f191dfbb",
+      "input-settings.sha256": "f27bcc7c223aeccf5fde2b78726492ed9e7e891ab16cc5e75e8a74c4a7877d05",
+      "gpu.csv": "4aab4984cceefc21889111e6e786ee3bb0d6f6c1849c470cf254f8e0753c49f5"
+    }
+  },
+  {
+    "phase": "dlss-placements",
+    "series": "qngxlive",
+    "case": "split-ngxlive-r1",
+    "started": "2026-12-03T14:38:40,473813876+03:00",
+    "ended": "2026-12-03T14:39:27,941041197+03:00",
+    "recorded_status": "incomplete",
+    "files_sha256": {
+      "started": "4829a85f0726d0419adfc56909a377712ce70cf747b54a5bcbbc6729c3879f84",
+      "ended": "3f1343b3fa585d4864930a03778bf761b926c8e940a954847984e6d5ac92ccee",
+      "input-settings.sha256": "f27bcc7c223aeccf5fde2b78726492ed9e7e891ab16cc5e75e8a74c4a7877d05",
+      "gpu.csv": "bf7100d7475d0aa21b097026e599460fe8c819f3517e5ac6a1f256f9038c0320"
+    }
+  },
+  {
+    "phase": "dlss-placements",
+    "series": "qsharedfirst",
+    "case": "split-shared03-r40",
+    "started": "2026-12-03T16:59:15,365753380+03:00",
+    "ended": "2026-12-03T17:05:15,889229471+03:00",
+    "recorded_status": "game_watchdog",
+    "files_sha256": {
+      "started": "8d4658ea0d16424c53ffe6778533b22cb4c1fbf6a7c4e46ea80dca5c27779b42",
+      "ended": "c9176014a4308ad8a2d192eeb8d1e9b9806a851392d28a8246e50942c327cc1e",
+      "input-settings.sha256": "f27bcc7c223aeccf5fde2b78726492ed9e7e891ab16cc5e75e8a74c4a7877d05",
+      "gpu.csv": "ac2d905f6c1381d6859b435419fe32f2c576e3541004e38d840a3a523d8258ea"
+    }
+  },
+  {
+    "phase": "hardware-rt",
+    "series": "qfullgpurtmatwideproof",
+    "case": "split-shared16-r1521",
+    "started": "2026-12-04T19:04:40,262622831+03:00",
+    "ended": "2026-12-04T19:07:08,308030288+03:00",
+    "recorded_status": "directory_without_frame_export",
+    "files_sha256": {
+      "started": "d09732f0824057eef77c155cb742c5a1d7a291402f5c392809f235f15dabc922",
+      "ended": "04f9cc645ba1e053d179cd568eb9c34d66d72e4b6b583fac6889afdb6f83a881",
+      "input-settings.sha256": "502a7beed52dd3aac35def91c39c98699d478e3ca33ba7169c34eb4afb08bd77",
+      "gpu.csv": "679decbf5f384f50c4f568f91bfc3ff43c2494b25f1a8e5151d1b0f3d17bbb92"
+    }
+  },
+  {
+    "phase": "hardware-rt",
+    "series": "qfullgpurtreversedlssproof",
+    "case": "split-verifyshared04-r1320",
+    "started": "2026-12-04T16:39:39,549027846+03:00",
+    "ended": "2026-12-04T16:40:53,069587142+03:00",
+    "recorded_status": "directory_without_frame_export",
+    "files_sha256": {
+      "started": "4f08cee502e485dcc893da72ba553d73a372eb813d20ba7d928980ea1f706888",
+      "ended": "003651330eaf2e5095f6f6f7c07530dcbe313cdf18b51ecd7031baf3a59a0643",
+      "input-settings.sha256": "502a7beed52dd3aac35def91c39c98699d478e3ca33ba7169c34eb4afb08bd77",
+      "gpu.csv": "71e3f5e8f762c9857f67333cc68c789678d351e4f1d3f2a5e7ddb234db3058d5"
+    }
+  },
+  {
+    "phase": "hardware-rt",
+    "series": "qfullgpurtreversedlssproof3",
+    "case": "split-verifyshared04-r1325",
+    "started": "2026-12-04T16:58:47,657791269+03:00",
+    "ended": "2026-12-04T17:00:15,096166890+03:00",
+    "recorded_status": "directory_without_frame_export",
+    "files_sha256": {
+      "started": "6124c100219efd2b718ae6456d2c34fd4e1a3218cb483fa96e2dbc1aca158c8b",
+      "ended": "762c09e8929087d460752e5ffff2114560b418154d2f397d60ab39b028a3b35b",
+      "input-settings.sha256": "502a7beed52dd3aac35def91c39c98699d478e3ca33ba7169c34eb4afb08bd77",
+      "gpu.csv": "60ed68d11143caed3032f72bebba86d787786b4adab17611013e8629c410a62b"
+    }
+  },
+  {
+    "phase": "hardware-rt",
+    "series": "qfullgpurtreversedlssproof4",
+    "case": "split-verifyshared04-r1326",
+    "started": "2026-12-04T17:01:58,075671999+03:00",
+    "ended": "2026-12-04T17:02:23,065248887+03:00",
+    "recorded_status": "directory_without_frame_export",
+    "files_sha256": {
+      "started": "4af46b011ed3071b8ebffa91931299b3e829e6bf93c4e406bf637dc45145b4b9",
+      "ended": "7ec23d3a42c86a0cf06271e4e1fc0a1222d48f30a36cf8d4b388f04d3f541474",
+      "input-settings.sha256": "502a7beed52dd3aac35def91c39c98699d478e3ca33ba7169c34eb4afb08bd77",
+      "gpu.csv": "062a83342bc1025f661eeedfb3b86a6edbc3b1fd571b6305f927887a3268a413"
+    }
+  },
+  {
+    "phase": "hardware-rt",
+    "series": "qfullgpurtwholediag4k",
+    "case": "split-shared00-r1313",
+    "started": "2026-12-04T16:24:55,599059249+03:00",
+    "ended": "2026-12-04T16:27:08,654450514+03:00",
+    "recorded_status": "directory_without_frame_export",
+    "files_sha256": {
+      "started": "1a4a117ff6ad2e7c5b9d35a2189eed7c1b1221868d3592a24b3a6b9cb61065e8",
+      "ended": "9d833fe8b5fba34721529d4a509e6ae6f297991d367e1669841cbc4be7350bb4",
+      "input-settings.sha256": "502a7beed52dd3aac35def91c39c98699d478e3ca33ba7169c34eb4afb08bd77",
+      "gpu.csv": "fdc651cc670b5a950264573b100878ca0b9236d0d5a5c7139ad5818ec87c5975"
+    }
+  }
+]

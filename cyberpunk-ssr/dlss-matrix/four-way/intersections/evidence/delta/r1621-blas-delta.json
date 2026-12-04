@@ -1,0 +1,50 @@
+[
+  {
+    "from": "snapshot-160",
+    "to": "snapshot-260",
+    "BLAS_previous": 5462,
+    "BLAS_current": 5963,
+    "BLAS_byte_and_address_identical": 4622,
+    "BLAS_upload_objects": 1341,
+    "BLAS_bytes": 201681896,
+    "BLAS_exact_reusable_bytes": 132346512,
+    "BLAS_bytes_to_upload": 69335384,
+    "TLAS_serialized_bytes": 7331256,
+    "TLAS_original_reference_count": 40224,
+    "size_of_flat_64B_instance_list": 2574336,
+    "reusable_object_fraction": 0.7751131980546705,
+    "reusable_byte_fraction": 0.6562141403113346
+  },
+  {
+    "from": "snapshot-260",
+    "to": "snapshot-360",
+    "BLAS_previous": 5963,
+    "BLAS_current": 6257,
+    "BLAS_byte_and_address_identical": 4690,
+    "BLAS_upload_objects": 1567,
+    "BLAS_bytes": 205975480,
+    "BLAS_exact_reusable_bytes": 131827440,
+    "BLAS_bytes_to_upload": 74148040,
+    "TLAS_serialized_bytes": 7834192,
+    "TLAS_original_reference_count": 42979,
+    "size_of_flat_64B_instance_list": 2750656,
+    "reusable_object_fraction": 0.7495604922486815,
+    "reusable_byte_fraction": 0.640015209577373
+  },
+  {
+    "from": "snapshot-360",
+    "to": "snapshot-460",
+    "BLAS_previous": 6257,
+    "BLAS_current": 5774,
+    "BLAS_byte_and_address_identical": 4826,
+    "BLAS_upload_objects": 948,
+    "BLAS_bytes": 179602704,
+    "BLAS_exact_reusable_bytes": 132906032,
+    "BLAS_bytes_to_upload": 46696672,
+    "TLAS_serialized_bytes": 7686832,
+    "TLAS_original_reference_count": 42175,
+    "size_of_flat_64B_instance_list": 2699200,
+    "reusable_object_fraction": 0.8358157256667821,
+    "reusable_byte_fraction": 0.7400001728259058
+  }
+]

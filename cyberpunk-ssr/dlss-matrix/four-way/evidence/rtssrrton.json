@@ -1,0 +1,57 @@
+[
+  {
+    "fps": 28.968397969239035,
+    "frames": 1877,
+    "seconds": 64.79474639892578,
+    "p95_ms": 42.262,
+    "both_boards_j_per_frame": 9.580258734436446,
+    "graphics_profile_sha256": "b9b5a95bf7ee4bbf0a586530c075f975aa15c9cdf26bfebf95092cb3d9c8fead",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": true,
+    "run": "split-shared00-r1606",
+    "valid": true,
+    "mode": "native",
+    "diagnostic": false,
+    "matrix": "invalid_settings_or_frames",
+    "mux_route_samples": 40,
+    "queue_samples": 0,
+    "errors": []
+  },
+  {
+    "fps": 28.420199482601348,
+    "frames": 1856,
+    "seconds": 65.3056640625,
+    "p95_ms": 44.31,
+    "both_boards_j_per_frame": 11.253514159852319,
+    "graphics_profile_sha256": "b9b5a95bf7ee4bbf0a586530c075f975aa15c9cdf26bfebf95092cb3d9c8fead",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": true,
+    "run": "split-verifyshared01-r1607",
+    "valid": true,
+    "mode": "cost",
+    "diagnostic": true,
+    "matrix": "invalid_settings_or_frames",
+    "mux_route_samples": 58,
+    "queue_samples": 9,
+    "errors": [],
+    "specified_adapter": "659b496ede5c5fb07a6a2770e2ac437fe63753f24ed3fabcc84bdf274e71020d",
+    "verified_offload": true,
+    "scored_peer_counter_delta": 1140,
+    "proof": {
+      "checked": 72,
+      "active": 70,
+      "identical_color_and_mask": true,
+      "pixels_per_frame": 3686400,
+      "changed_cut_vs_count": 30,
+      "gpu0_cut_histogram": {
+        "2112": 16,
+        "2048": 24,
+        "2176": 11,
+        "2240": 6,
+        "2368": 4,
+        "2304": 6,
+        "2432": 3
+      }
+    }
+  }
+]

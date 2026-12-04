@@ -1,0 +1,14 @@
+[
+  {
+    "token": 80,
+    "entries": 1837575,
+    "certified_misses": 74151,
+    "SHA256": "cc95c0249323b8ff43f0747cf9e627747c5bf15ebb9929c1eb2ffe6c4bd9f809"
+  },
+  {
+    "token": 240,
+    "entries": 1832834,
+    "certified_misses": 281521,
+    "SHA256": "e44a781fe4e3c249916226def55ec4e2265a95f2c0e8dd54e53a997b86086af0"
+  }
+]

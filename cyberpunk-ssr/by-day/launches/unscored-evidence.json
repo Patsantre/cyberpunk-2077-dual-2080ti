@@ -1,0 +1,330 @@
+[
+  {
+    "series": "qfullgpurtmatwideproof",
+    "case": "split-shared16-r1521",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "d09732f0824057eef77c155cb742c5a1d7a291402f5c392809f235f15dabc922"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "04f9cc645ba1e053d179cd568eb9c34d66d72e4b6b583fac6889afdb6f83a881"
+      },
+      "steam-1091500.log": {
+        "bytes": 699968,
+        "sha256": "4e312ee4d62d1ff3aeedd9e930ee6be3711df470628bd9f62e24c01d6910adc8"
+      },
+      "material-combined-stop.txt": {
+        "bytes": 36,
+        "sha256": "3d0e351a8a08e1dc01a27630f08c321a85a36d1190a45909e51d0654c8f8b14a"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 220,
+        "sha256": "8ca92ef5a854be00fa8b91c339bbf22f7773b01477e587ea9b79c331eeece4b2"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Watchdog timeout! (120 seconds)": 2
+      },
+      "material-combined-stop.txt": {
+        "marker_msk": "2026-12-04T19:07:06.893105936+03:00"
+      },
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 5
+      }
+    }
+  },
+  {
+    "series": "qfullgpurtreversedlssproof",
+    "case": "split-verifyshared04-r1320",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "4f08cee502e485dcc893da72ba553d73a372eb813d20ba7d928980ea1f706888"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "003651330eaf2e5095f6f6f7c07530dcbe313cdf18b51ecd7031baf3a59a0643"
+      },
+      "steam-1091500.log": {
+        "bytes": 713726,
+        "sha256": "e84d9d60296961d9ebbc2cbb3174d3c94cec9348bc81e550084cf2c4c3a9fbf9"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 166,
+        "sha256": "3b9f8ae194ab279af16bf0dbe18fb5b71e3e887459f7a8edc53e26ea5a5c607a"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Failed to initialize viewport": 2
+      },
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 4
+      }
+    }
+  },
+  {
+    "series": "qfullgpurtreversedlssproof3",
+    "case": "split-verifyshared04-r1325",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "6124c100219efd2b718ae6456d2c34fd4e1a3218cb483fa96e2dbc1aca158c8b"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "762c09e8929087d460752e5ffff2114560b418154d2f397d60ab39b028a3b35b"
+      },
+      "steam-1091500.log": {
+        "bytes": 708629,
+        "sha256": "e85d562f0d8ab0ec3d87cad001f49c8ba75dda869e93edc43974b93ae2296739"
+      },
+      "diagnostic-ended-early.txt": {
+        "bytes": 135,
+        "sha256": "254394a80d349d0fa9143c9478ed288f84ad7e535410246665466fbc4d47c772"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 105756,
+        "sha256": "b82c49ae26585e7c385104903714b38e8fa14d2c0bde8b199700579ef2c73ece"
+      }
+    },
+    "matched_diagnostics": {
+      "diagnostic-ended-early.txt": {
+        "source_identity_check_rejected_before_peer_init": true
+      },
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 1959
+      }
+    }
+  },
+  {
+    "series": "qfullgpurtreversedlssproof4",
+    "case": "split-verifyshared04-r1326",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "4af46b011ed3071b8ebffa91931299b3e829e6bf93c4e406bf637dc45145b4b9"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "7ec23d3a42c86a0cf06271e4e1fc0a1222d48f30a36cf8d4b388f04d3f541474"
+      },
+      "steam-1091500.log": {
+        "bytes": 679169,
+        "sha256": "2b3e2eda04adb9d22092cfb99bbcdfeaa529bdd656757532199eef9be198b8c1"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 166,
+        "sha256": "e5a25f4693a44f703cf5fed66219d5fdb46b98ee4d4a6a734bc77ab4e2d30890"
+      },
+      "r1326-device-identity.log": {
+        "bytes": 202,
+        "sha256": "b9603bee9fe339114cdcd09574994b690c4a1b7a7db3a5dd5919bb061f6a658c"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Invalid physicalDevice": 1
+      },
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 4
+      },
+      "r1326-device-identity.log": {
+        "function": "vkGetPhysicalDeviceProperties2",
+        "driver_error": "Invalid physicalDevice"
+      }
+    }
+  },
+  {
+    "series": "qfullgpurtwholediag4k",
+    "case": "split-shared00-r1313",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "1a4a117ff6ad2e7c5b9d35a2189eed7c1b1221868d3592a24b3a6b9cb61065e8"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "9d833fe8b5fba34721529d4a509e6ae6f297991d367e1669841cbc4be7350bb4"
+      },
+      "steam-1091500.log": {
+        "bytes": 578876,
+        "sha256": "c60e171ca860af8a03e21dde0c51de8f576b7363af104399e1f3c5853209c10e"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Watchdog timeout! (120 seconds)": 2
+      }
+    }
+  },
+  {
+    "series": "pipeline-pm2-cross-b",
+    "case": "split-v5-b",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "6a50565f33db66de5563d3b68c051d1da69d4491f110471be53d0e063a6a5028"
+      },
+      "steam-1091500.log": {
+        "bytes": 976793,
+        "sha256": "7c57035d3373b774c6f313faf68043b119e2d2d74844623622b1c5ff1a06d951"
+      },
+      "failure.json": {
+        "bytes": 505,
+        "sha256": "2f0a0b42406f7ed06d5a375100f3ec58f49230e4cf43d74b7a43f86a0ba6597d"
+      },
+      "kernel-fault.txt": {
+        "bytes": 197,
+        "sha256": "7e94236242855f21062212af55a68cbd44d464bb7f40d6a393ff63363f954145"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "VK_ERROR_DEVICE_LOST": 27
+      },
+      "failure.json": {
+        "status": "aborted_device_lost",
+        "scored_fps": null,
+        "xid": 13,
+        "vulkan_result": "VK_ERROR_DEVICE_LOST",
+        "gpu_reset_or_reboot": false
+      },
+      "kernel-fault.txt": {
+        "nvidia_xid": [
+          13
+        ]
+      }
+    }
+  },
+  {
+    "series": "capture",
+    "case": "ssr-live-b4",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "14bfb1d45dc9b19b3c8db409f6ce847cdb5b60208bdc28f3f19d26b5ea00a499"
+      },
+      "steam-1091500.log": {
+        "bytes": 903686,
+        "sha256": "1d19d01c1e8d7f76b7fd3ed1af005382fa834c8edb89e44598fa847b56158903"
+      },
+      "incident-kernel.log": {
+        "bytes": 180,
+        "sha256": "5ee37610e69761bd6d4eae147c240288c0c2cc24af86f9699c52c3838aac4eb3"
+      }
+    },
+    "matched_diagnostics": {
+      "incident-kernel.log": {
+        "nvidia_xid": [
+          13
+        ]
+      }
+    }
+  },
+  {
+    "series": "qhdrstream",
+    "case": "split-hdrstream1-r30",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "ca043e1c1f83552d8c9d68992bbcf788275691c57893b7c69dd7c6b8bcf65928"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "aaba11be337bcec5a9726a6f8140a4345156180e875ccdf4526992b2f191dfbb"
+      },
+      "steam-1091500.log": {
+        "bytes": 982727,
+        "sha256": "476cd91744c48e2acc6d7d1e65518594d6e2a0fd6feac0b3a80ca86f44b91460"
+      },
+      "stalled-first-submit": {
+        "bytes": 36,
+        "sha256": "c28795848529413cb12d29280800cdeafc772fd9b46f41bcf016ce2d99665457"
+      },
+      "hdr-stream-run.json": {
+        "bytes": 453,
+        "sha256": "da010fbecc4e632f4df53f21274b326ac9fd9d7ea5afaef6b281d0d4c64dd398"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Watchdog timeout! (120 seconds)": 2
+      },
+      "stalled-first-submit": {
+        "marker_msk": "2026-12-03T15:50:41.433167212+03:00"
+      },
+      "hdr-stream-run.json": {
+        "valid": false,
+        "valid_performance": false,
+        "route": "persistent_HDR_peer_dma",
+        "enabled": true,
+        "error": "ValueError('No CDPR report')"
+      }
+    }
+  },
+  {
+    "series": "qngxlive",
+    "case": "split-ngxlive-r1",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "4829a85f0726d0419adfc56909a377712ce70cf747b54a5bcbbc6729c3879f84"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "3f1343b3fa585d4864930a03778bf761b926c8e940a954847984e6d5ac92ccee"
+      },
+      "steam-1091500.log": {
+        "bytes": 616285,
+        "sha256": "538533a5f85535889bd9e11048b54d1f32849deaa63abad1aa76548c6870e5d3"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 1442,
+        "sha256": "5b7b4b756cfe68e15255541231c3bb5581ba9ad54d414d463a2a9a1396baf7db"
+      }
+    },
+    "matched_diagnostics": {
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 25
+      }
+    }
+  },
+  {
+    "series": "qsharedfirst",
+    "case": "split-shared03-r40",
+    "files": {
+      "started": {
+        "bytes": 36,
+        "sha256": "8d4658ea0d16424c53ffe6778533b22cb4c1fbf6a7c4e46ea80dca5c27779b42"
+      },
+      "ended": {
+        "bytes": 36,
+        "sha256": "c9176014a4308ad8a2d192eeb8d1e9b9806a851392d28a8246e50942c327cc1e"
+      },
+      "steam-1091500.log": {
+        "bytes": 704140,
+        "sha256": "a90347dafc85a54337b3792ccab2925e808c929db5f30ada6f5ccb555ca83b57"
+      },
+      "watchdog-excerpt.log": {
+        "bytes": 1016,
+        "sha256": "49623581db77429255ce4f7c0ae676910f258ab16ce228a8bfb167fe697dc0a6"
+      },
+      "observer/sl-tags.tsv": {
+        "bytes": 68651,
+        "sha256": "0f58df556fc8a48f8e51034db0928aebf9a7fbf7b4ae5884e5577df26b4e35f6"
+      }
+    },
+    "matched_diagnostics": {
+      "steam-1091500.log": {
+        "Watchdog timeout! (120 seconds)": 2
+      },
+      "observer/sl-tags.tsv": {
+        "row_count_with_header": 1272
+      }
+    }
+  }
+]

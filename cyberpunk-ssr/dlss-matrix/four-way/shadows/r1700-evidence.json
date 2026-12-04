@@ -1,0 +1,255 @@
+{
+  "route_seconds": 82.24341583251953,
+  "frame_times": {
+    "frames": 1826,
+    "fps": 22.202385218513612,
+    "p99_ms": 122.29,
+    "p999_ms": 1685.21175,
+    "max_ms": 1905.7,
+    "count_ge_100_ms": 26,
+    "count_ge_1000_ms": 11,
+    "seconds_in_frames_ge_1000_ms": 16.41616
+  },
+  "captures": [
+    {
+      "token": 121,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 30336,
+      "original_misses": 3313,
+      "worker_status": 0,
+      "certified": 2820,
+      "mismatch": 0,
+      "applied": 2820,
+      "elapsed_ms": 2657,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 30336
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 44.14409112930298,
+      "near_exchange_max_frame_ms": 1606.83,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 30336,
+        "geometric_misses": 2820,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 5541
+      },
+      "worker_roundtrip_ms_lower_bound": 1368.011678,
+      "accepted": true
+    },
+    {
+      "token": 241,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 34213,
+      "original_misses": 7571,
+      "worker_status": 0,
+      "certified": 6971,
+      "mismatch": 0,
+      "applied": 6971,
+      "elapsed_ms": 2469,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 34213
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 49.184134006500244,
+      "near_exchange_max_frame_ms": 1565.61,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 34213,
+        "geometric_misses": 6971,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 5494
+      },
+      "worker_roundtrip_ms_lower_bound": 1285.010967,
+      "accepted": true
+    },
+    {
+      "token": 361,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 34777,
+      "original_misses": 17211,
+      "worker_status": 0,
+      "certified": 14784,
+      "mismatch": 0,
+      "applied": 14784,
+      "elapsed_ms": 2765,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 34777
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 54.458178997039795,
+      "near_exchange_max_frame_ms": 1679.75,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 34777,
+        "geometric_misses": 14784,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 5541
+      },
+      "worker_roundtrip_ms_lower_bound": 1375.011733,
+      "accepted": true
+    },
+    {
+      "token": 481,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 31042,
+      "original_misses": 7391,
+      "worker_status": 0,
+      "certified": 6721,
+      "mismatch": 0,
+      "applied": 6721,
+      "elapsed_ms": 3126,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 31042
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 60.314229011535645,
+      "near_exchange_max_frame_ms": 1710.96,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 31042,
+        "geometric_misses": 6721,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 6010
+      },
+      "worker_roundtrip_ms_lower_bound": 1475.012584,
+      "accepted": true
+    },
+    {
+      "token": 601,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 29431,
+      "original_misses": 2908,
+      "worker_status": 0,
+      "certified": 2117,
+      "mismatch": 0,
+      "applied": 2117,
+      "elapsed_ms": 3264,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 29431
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 66.2262794971466,
+      "near_exchange_max_frame_ms": 1905.7,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 29431,
+        "geometric_misses": 2117,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 6225
+      },
+      "worker_roundtrip_ms_lower_bound": 1585.013519,
+      "accepted": true
+    },
+    {
+      "token": 721,
+      "width": 2560,
+      "height": 1440,
+      "proof": 1,
+      "audit": 0,
+      "ready": 1,
+      "done": 1,
+      "active": 13928,
+      "original_misses": 1116,
+      "worker_status": 0,
+      "certified": 552,
+      "mismatch": 0,
+      "applied": 552,
+      "elapsed_ms": 2914,
+      "opaque_shadow_hits": 0,
+      "source_mask_flags": {
+        "36/16": 13928
+      },
+      "inside_cdpr": true,
+      "seconds_into_cdpr": 72.08432936668396,
+      "near_exchange_max_frame_ms": 1671.61,
+      "worker_evidence": {
+        "pci_bus": 4,
+        "rays": 13928,
+        "geometric_misses": 552,
+        "opaque_shadow_hits": 0,
+        "scene_objects": 5976
+      },
+      "worker_roundtrip_ms_lower_bound": 1449.012357,
+      "accepted": true
+    }
+  ],
+  "eligible_events_in_scored_window": 6,
+  "consecutive_serialized_scenes": [
+    {
+      "from_token": 121,
+      "to_token": 241,
+      "same_tlas": false,
+      "unchanged_blas_objects": 4985,
+      "current_blas_objects": 5493,
+      "unchanged_blas_bytes": 137996792,
+      "current_blas_bytes": 163057560
+    },
+    {
+      "from_token": 241,
+      "to_token": 361,
+      "same_tlas": false,
+      "unchanged_blas_objects": 4981,
+      "current_blas_objects": 5540,
+      "unchanged_blas_bytes": 141740568,
+      "current_blas_bytes": 163211360
+    },
+    {
+      "from_token": 361,
+      "to_token": 481,
+      "same_tlas": false,
+      "unchanged_blas_objects": 4838,
+      "current_blas_objects": 6009,
+      "unchanged_blas_bytes": 137140816,
+      "current_blas_bytes": 196613496
+    },
+    {
+      "from_token": 481,
+      "to_token": 601,
+      "same_tlas": false,
+      "unchanged_blas_objects": 4828,
+      "current_blas_objects": 6224,
+      "unchanged_blas_bytes": 136194080,
+      "current_blas_bytes": 210033792
+    },
+    {
+      "from_token": 601,
+      "to_token": 721,
+      "same_tlas": false,
+      "unchanged_blas_objects": 4891,
+      "current_blas_objects": 5975,
+      "unchanged_blas_bytes": 138886760,
+      "current_blas_bytes": 203393544
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "qfullgpuopt04h5armed/split-shared00-r932": {
+    "CP_READERS_ARM": "1",
+    "CP_READERS_PERIOD": "120",
+    "CP_READERS_WINDOWS": "16",
+    "CP_MATRIX_PROFILE_ROUTE": "1",
+    "CP_LIVE_PROFILE": "1"
+  },
+  "qfullgpuopt04h5armed/split-shared01-r933": {
+    "CP_READERS_ARM": "1",
+    "CP_READERS_PERIOD": "120",
+    "CP_READERS_WINDOWS": "16",
+    "CP_MATRIX_PROFILE_ROUTE": "1",
+    "CP_LIVE_PROFILE": "1"
+  },
+  "qfullgpuopt04h5readers/split-shared01-r929": {
+    "CP_READERS_START": "7200",
+    "CP_READERS_PERIOD": "120",
+    "CP_READERS_WINDOWS": "120"
+  },
+  "qfullgpurtmatcachedjoint/split-shared16-r1530": {
+    "CP_MAT_ROUTE": "produce"
+  },
+  "qfullgpurtmatlastset/split-shared00-r1532": {
+    "CP_MAT_ROUTE": "produce"
+  },
+  "qfullgpurtmatlastset/split-shared00-r1533": {
+    "CP_MAT_ROUTE": "proof"
+  },
+  "qfullgpurtmatlastset/split-shared00-r1534": {
+    "CP_MAT_ROUTE": "native"
+  },
+  "qfullgpurtmatproofa/split-shared00-r1520": {
+    "CP_MAT_ROUTE": "proof"
+  },
+  "qfullgpurtmatproofjoint/split-shared16-r1524": {
+    "CP_MAT_ROUTE": "proof"
+  },
+  "qfullgpurtmatvolproof/split-verifyshared16-r1514": {
+    "CP_CHAIN_VERIFY": "1"
+  },
+  "qfullgpurtp04audit/split-verifyshared04-r1324": {
+    "CP_CASE_SHA256": "398e7d29a1a76f679fc214e4e621e4e5e21488d8a0e3ad1b97e6f864151e6309",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab",
+    "CP_TAIL_MODE": "proof",
+    "CP_TAIL_CAPTURE_OPAQUE": "1",
+    "CP_EXPECT_DLL_SHA": "b540313f275f4995f02851d6eadf756c99d499f4374bae9f379b9c59ded8d3e1"
+  },
+  "qfullgpurtabbae/split-shared00-r1304": {
+    "CP_CASE_SHA256": "3474c47da124e5e544c1b67a08901c7f6e3af4ec61be324d94bc9b974836b42a",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab"
+  },
+  "qfullgpurtabbae/split-shared00-r1305": {
+    "CP_CASE_SHA256": "3474c47da124e5e544c1b67a08901c7f6e3af4ec61be324d94bc9b974836b42a",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab"
+  },
+  "qfullgpurtabbae/split-shared04-r1321": {
+    "CP_CASE_SHA256": "3474c47da124e5e544c1b67a08901c7f6e3af4ec61be324d94bc9b974836b42a",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab"
+  },
+  "qfullgpurtabbae/split-shared04-r1322": {
+    "CP_CASE_SHA256": "3474c47da124e5e544c1b67a08901c7f6e3af4ec61be324d94bc9b974836b42a",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab"
+  },
+  "qfullgpurtreversedlssproof2/split-verifyshared04-r1323": {
+    "CP_CASE_SHA256": "398e7d29a1a76f679fc214e4e621e4e5e21488d8a0e3ad1b97e6f864151e6309",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab",
+    "CP_TAIL_MODE": "proof",
+    "CP_TAIL_CAPTURE_OPAQUE": "1"
+  },
+  "qfullgpurtreversedlssproof5/split-verifyshared04-r1327": {
+    "CP_CASE_SHA256": "3474c47da124e5e544c1b67a08901c7f6e3af4ec61be324d94bc9b974836b42a",
+    "CP_CASE_PREPROBE_SHA": "b95b2eef628252287714b0b777de8fbc08ed2b82f4cdfa556ebfd7b7312f8aab",
+    "CP_TAIL_MODE": "proof",
+    "CP_TAIL_CAPTURE_OPAQUE": "1"
+  },
+  "qfullgpuopt04h1ab/split-shared01-r890": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "fixed-remap"
+  },
+  "qfullgpuopt04h1ab/split-shared01-r891": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04h1ba/split-shared01-r892": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04h1ba/split-shared01-r893": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "fixed-remap"
+  },
+  "qfullgpuopt04h1proof/split-verifyshared01-r880": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1",
+    "CP_SSR_SPLIT_MODE": "fixed-remap"
+  },
+  "qfullgpuopt04h1proof/split-verifyshared01-r881": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04h1proof2/split-verifyshared01-r882": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_VERIFY_FROM": "1200",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1",
+    "CP_SSR_SPLIT_MODE": "adaptive",
+    "CP_SSR_ACTIVITY": "1"
+  },
+  "qfullgpuopt04h1proof2/split-verifyshared01-r883": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_VERIFY_FROM": "1200",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1",
+    "CP_SSR_SPLIT_MODE": "fixed-remap",
+    "CP_SSR_ACTIVITY": "1"
+  },
+  "qfullgpuopt04h1stock/split-shared01-r982": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04h1stock/split-shared01-r983": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "fixed-remap"
+  },
+  "qfullgpuopt04h1stockrev/split-shared01-r984": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "fixed-remap"
+  },
+  "qfullgpuopt04h1stockrev/split-shared01-r985": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04h2ab/split-shared01-r944": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel"
+  },
+  "qfullgpuopt04h2ab/split-shared01-r945": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "active-kernel"
+  },
+  "qfullgpuopt04h2ba/split-shared01-r946": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "active-kernel"
+  },
+  "qfullgpuopt04h2ba/split-shared01-r947": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel"
+  },
+  "qfullgpuopt04h2proof/split-verifyshared01-r940": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h2proof/split-verifyshared01-r941": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "active-kernel",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h2proof2/split-verifyshared01-r942": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "active-kernel",
+    "CP_SSR_VERIFY_FROM": "1450",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h2proof2/split-verifyshared01-r943": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel",
+    "CP_SSR_VERIFY_FROM": "1450",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h2stock/split-shared01-r948": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "stock"
+  },
+  "qfullgpuopt04h2stock/split-shared01-r949": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel"
+  },
+  "qfullgpuopt04h2stockrev/split-shared01-r950": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "fixed-kernel"
+  },
+  "qfullgpuopt04h2stockrev/split-shared01-r951": {
+    "CP_CASE_SHA256": "564723a099f9001467c41769b0f0eb2819b38db640841f389112368878e412ca",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_LENGTH_MODE": "stock"
+  },
+  "qfullgpuopt04h3proof/split-verifyshared01-r960": {
+    "CP_CASE_SHA256": "c29f1362f9ef06d6ac49a4aa9ec5ef17dbfd6c1c99c6159aca5b83b01b5ceb7f",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_PYRAMID_MODE": "late",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h3proof/split-verifyshared01-r961": {
+    "CP_CASE_SHA256": "c29f1362f9ef06d6ac49a4aa9ec5ef17dbfd6c1c99c6159aca5b83b01b5ceb7f",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_PYRAMID_MODE": "early",
+    "CP_SSR_VERIFY_FROM": "420",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h3proof2/split-verifyshared01-r962": {
+    "CP_CASE_SHA256": "c29f1362f9ef06d6ac49a4aa9ec5ef17dbfd6c1c99c6159aca5b83b01b5ceb7f",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_PYRAMID_MODE": "early",
+    "CP_SSR_VERIFY_FROM": "1450",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h3proof2/split-verifyshared01-r963": {
+    "CP_CASE_SHA256": "c29f1362f9ef06d6ac49a4aa9ec5ef17dbfd6c1c99c6159aca5b83b01b5ceb7f",
+    "CP_SSR_SPLIT_MODE": "stock",
+    "CP_SSR_PYRAMID_MODE": "late",
+    "CP_SSR_VERIFY_FROM": "1450",
+    "CP_SSR_VERIFY_FIRST": "72",
+    "CP_SSR_VERIFY_MERGE": "1",
+    "CP_SSR_VERIFY_RESTORE": "1",
+    "CP_SSR_VERIFY_GUARDED": "1",
+    "CP_ASYNC_TIMESTAMPS": "1"
+  },
+  "qfullgpuopt04h6ab/split-shared02-r922": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "0"
+  },
+  "qfullgpuopt04h6ab/split-shared02-r923": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "1"
+  },
+  "qfullgpuopt04h6ba/split-shared02-r924": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "1"
+  },
+  "qfullgpuopt04h6ba/split-shared02-r925": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "0"
+  },
+  "qfullgpuopt04h6proof/split-verifyshared02-r920": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "0",
+    "CP_SHADOW_GUARD_FORCE_REFERENCE": "1"
+  },
+  "qfullgpuopt04h6proof/split-verifyshared02-r921": {
+    "CP_SHADOW_GUARD_WORKER_SHA": "48e607f476ed6dc903148a09189aac3415b507dc3a4d02740c61a8a60091f5d6",
+    "CP_SHADOW_CACHED_REFERENCE": "1",
+    "CP_SHADOW_GUARD_FORCE_REFERENCE": "1"
+  },
+  "qfullgpuopt04ind1/split-shared01-r1202": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind1/split-shared01-r1203": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind2/split-shared01-r1204": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind2/split-shared01-r1205": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind3/split-shared01-r1206": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind3/split-shared01-r1207": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind4/split-shared01-r1208": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind4/split-shared01-r1209": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind5/split-shared01-r1210": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind5/split-shared01-r1211": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind6/split-shared01-r1212": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind6/split-shared01-r1213": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind7/split-shared01-r1214": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  },
+  "qfullgpuopt04ind7/split-shared01-r1215": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind8/split-shared01-r1216": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "adaptive"
+  },
+  "qfullgpuopt04ind8/split-shared01-r1217": {
+    "CP_CASE_SHA256": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "CP_SSR_SPLIT_MODE": "stock"
+  }
+}

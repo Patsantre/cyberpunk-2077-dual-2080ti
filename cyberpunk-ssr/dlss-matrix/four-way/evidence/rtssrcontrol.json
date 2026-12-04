@@ -1,0 +1,41 @@
+[
+  {
+    "fps": 31.278614562736166,
+    "frames": 2011,
+    "seconds": 64.29312896728516,
+    "p95_ms": 35.765,
+    "both_boards_j_per_frame": 8.957258496606958,
+    "graphics_profile_sha256": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": false,
+    "run": "split-shared00-r1600",
+    "valid": true,
+    "mode": "native",
+    "diagnostic": false,
+    "matrix": "ok",
+    "mux_route_samples": 67,
+    "queue_samples": 0,
+    "errors": []
+  },
+  {
+    "fps": 33.05329249344809,
+    "frames": 2127,
+    "seconds": 64.35062408447266,
+    "p95_ms": 33.357,
+    "both_boards_j_per_frame": 10.11592138770437,
+    "graphics_profile_sha256": "ee0fe9de75224395d886794635de4507b5abb867a9ed210bd38cb6ff6c398b9a",
+    "d3d12core": "ee0ad66d88bebafed5dc7c6e0233964ef9b66b8bf1e77015c646b756362e8b5d",
+    "rayTracedReflections": false,
+    "run": "split-shared01-r1601",
+    "valid": true,
+    "mode": "adaptive",
+    "diagnostic": false,
+    "matrix": "ok",
+    "mux_route_samples": 106,
+    "queue_samples": 13,
+    "errors": [],
+    "specified_adapter": "0eb8bf34f40c7dc9f92cdcff0edff2ac91e704ad686526d2afd5f8fc5ff31316",
+    "verified_offload": true,
+    "scored_peer_counter_delta": 2100
+  }
+]

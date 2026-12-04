@@ -1,0 +1,76 @@
+{
+  "160": {
+    "armed": {
+      "ns": 1796406891397045341,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406891406045423
+    },
+    "scene_ready": {
+      "ns": 1796406892466055123,
+      "bytes": 172
+    },
+    "inputs": {
+      "ns": 1796406892491055351,
+      "bytes": 4572760
+    },
+    "worker_log": {
+      "ns": 1796406894035069477,
+      "bytes": 74
+    },
+    "certificate": {
+      "ns": 1796406893947068671,
+      "bytes": 457276
+    },
+    "worker-return": {
+      "ns": 1796406894055069660,
+      "observed_together": false
+    },
+    "image-comparison": {
+      "ns": 1796406894134070382,
+      "observed_together": true
+    },
+    "gpu0-consumed": {
+      "ns": 1796406894134070382,
+      "observed_together": true
+    }
+  },
+  "260": {
+    "armed": {
+      "ns": 1796406898085106510,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406898096106610
+    },
+    "scene_ready": {
+      "ns": 1796406899086115659,
+      "bytes": 172
+    },
+    "inputs": {
+      "ns": 1796406899104115824,
+      "bytes": 4563400
+    },
+    "worker_log": {
+      "ns": 1796406900602129513,
+      "bytes": 74
+    },
+    "certificate": {
+      "ns": 1796406900513128700,
+      "bytes": 456340
+    },
+    "worker-return": {
+      "ns": 1796406900623129705,
+      "observed_together": false
+    },
+    "image-comparison": {
+      "ns": 1796406900705130454,
+      "observed_together": true
+    },
+    "gpu0-consumed": {
+      "ns": 1796406900705130454,
+      "observed_together": true
+    }
+  }
+}

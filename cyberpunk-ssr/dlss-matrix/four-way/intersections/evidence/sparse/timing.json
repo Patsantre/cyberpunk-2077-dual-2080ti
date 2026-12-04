@@ -1,0 +1,167 @@
+{
+  "160": {
+    "armed": {
+      "ns": 1796406682310094178,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406682319094264
+    },
+    "scene_ready": {
+      "ns": 1796406683188102553,
+      "bytes": 168
+    },
+    "inputs": {
+      "ns": 1796406683200102667,
+      "bytes": 4545920
+    },
+    "worker_log": {
+      "ns": 1796406684760117542,
+      "bytes": 74
+    },
+    "certificate": {
+      "ns": 1796406684674116722,
+      "bytes": 454592
+    },
+    "worker-return": {
+      "ns": 1796406684801117933,
+      "observed_together": true
+    },
+    "gpu0-consumed": {
+      "ns": 1796406684801117933,
+      "observed_together": true
+    }
+  },
+  "260": {
+    "armed": {
+      "ns": 1796406688836156383,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406688850156516
+    },
+    "scene_ready": {
+      "ns": 1796406689868166211,
+      "bytes": 168
+    },
+    "inputs": {
+      "ns": 1796406689878166306,
+      "bytes": 4538440
+    },
+    "worker_log": {
+      "ns": 1796406691522181958,
+      "bytes": 74
+    },
+    "certificate": {
+      "ns": 1796406691431181091,
+      "bytes": 453844
+    },
+    "worker-return": {
+      "ns": 1796406691546182186,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796406691562182338,
+      "observed_together": false
+    }
+  },
+  "360": {
+    "armed": {
+      "ns": 1796406695901223618,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406695909223694
+    },
+    "scene_ready": {
+      "ns": 1796406697174235721,
+      "bytes": 168
+    },
+    "inputs": {
+      "ns": 1796406697179235769,
+      "bytes": 4300800
+    },
+    "worker_log": {
+      "ns": 1796406698912252239,
+      "bytes": 74
+    },
+    "certificate": {
+      "ns": 1796406698806251232,
+      "bytes": 430080
+    },
+    "worker-return": {
+      "ns": 1796406698957252667,
+      "observed_together": true
+    },
+    "gpu0-consumed": {
+      "ns": 1796406698957252667,
+      "observed_together": true
+    }
+  },
+  "460": {
+    "armed": {
+      "ns": 1796406702618287439,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406702623287487
+    },
+    "scene_ready": {
+      "ns": 1796406703525296049,
+      "bytes": 168
+    },
+    "inputs": {
+      "ns": 1796406703534296135,
+      "bytes": 3310760
+    },
+    "worker_log": {
+      "ns": 1796406705067310684,
+      "bytes": 73
+    },
+    "certificate": {
+      "ns": 1796406704974309802,
+      "bytes": 331076
+    },
+    "worker-return": {
+      "ns": 1796406705088310883,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796406705098310978,
+      "observed_together": false
+    }
+  },
+  "560": {
+    "armed": {
+      "ns": 1796406708506343303,
+      "observed_together": false
+    },
+    "queue_submission": {
+      "ns": 1796406708510343341
+    },
+    "scene_ready": {
+      "ns": 1796406709524352954,
+      "bytes": 168
+    },
+    "inputs": {
+      "ns": 1796406709534353049,
+      "bytes": 3532160
+    },
+    "worker_log": {
+      "ns": 1796406711139368260,
+      "bytes": 73
+    },
+    "certificate": {
+      "ns": 1796406711048367398,
+      "bytes": 353216
+    },
+    "worker-return": {
+      "ns": 1796406711160368459,
+      "observed_together": false
+    },
+    "gpu0-consumed": {
+      "ns": 1796406711172368573,
+      "observed_together": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "run": "r1606",
+  "score": {
+    "fps_in_cdpr_slices": {
+      "2-35": 31.440601064250703,
+      "40-64": 26.016694045345762
+    },
+    "average_fps": 28.96839714050293,
+    "frame_count_cdpr": 1877,
+    "seconds": 64.79474639892578,
+    "frame_csv_count": 1877,
+    "p95_ms": 42.262,
+    "p99_ms": 44.6212,
+    "slowest_1pc_fps": 11.666175459278909,
+    "settings": {
+      "gameVersion": "2.5",
+      "renderWidth": 3840,
+      "renderHeight": 2160,
+      "DLSSEnabled": true,
+      "DLSSQuality": 2,
+      "DLSSFrameGenEnabled": false,
+      "rayTracingEnabled": true,
+      "rayTracedReflections": true,
+      "rayTracedSunShadows": false,
+      "rayTracedLocalShadows": false,
+      "rayTracedLightingQuality": 0,
+      "rayTracedPathTracingEnabled": false
+    }
+  }
+}

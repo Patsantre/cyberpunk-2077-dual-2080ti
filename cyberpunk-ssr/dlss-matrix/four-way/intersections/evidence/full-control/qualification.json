@@ -1,0 +1,28 @@
+{
+  "game_version": "2.5",
+  "frames": 1871,
+  "game_seconds": 64.99785614013672,
+  "official_avg_fps": 28.785564422607422,
+  "official_min_fps": 23.251272201538086,
+  "official_max_fps": 37.841949462890625,
+  "finish_unix": 1796407531.793694,
+  "inferred_start_unix": 1796407466.7958379,
+  "score_interval_method": "CDPR frame file mtime minus official duration; whole-second GPU0 event timestamps imply about 1 s ambiguity near endpoints",
+  "tokens": [],
+  "tokens_fully_in_score": 0,
+  "in_score_native_verified": 0,
+  "in_score_physical_substitutions": 0,
+  "in_score_eligible_rays": 0,
+  "captured_route_frames_pct": 0.0,
+  "first_checked_RT_dispatch": 80,
+  "last_checked_RT_dispatch": 560,
+  "heavy_dispatch_count_bounds": [
+    560,
+    719
+  ],
+  "transfer_bytes": {
+    "source_scene_archives": 0,
+    "submitted_ray_bytes": 0,
+    "returned_cert_bytes": 0
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "game_version": "2.5",
+  "frames": 1858,
+  "game_seconds": 72.59455108642578,
+  "official_avg_fps": 25.594207763671875,
+  "official_min_fps": 23.218555450439453,
+  "official_max_fps": 37.97819137573242,
+  "finish_unix": 1796407331.798963,
+  "inferred_start_unix": 1796407259.204412,
+  "score_interval_method": "CDPR frame file mtime minus official duration; whole-second GPU0 event timestamps imply about 1 s ambiguity near endpoints",
+  "tokens": [
+    {
+      "token": 80,
+      "events": {
+        "armed": [
+          1796407301,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worker-return": [
+          1796407304,
+          1836796,
+          74596,
+          1,
+          0,
+          0
+        ],
+        "gpu0-consumed": [
+          1796407304,
+          1836796,
+          0,
+          74596,
+          0,
+          0
+        ]
+      },
+      "scene": {
+        "source_pci_bus": 3,
+        "present_at_capture": 4886,
+        "build_instances": 34718,
+        "tlas_bytes": 6327976,
+        "serialized_references": 34718,
+        "unique_children": 5529,
+        "blas_bytes": 160602744,
+        "packed_blas_bytes": 161347384,
+        "archive_bytes": 167808088
+      },
+      "gpu1": {
+        "pci_bus": 4,
+        "rays": 1836796,
+        "geometric_misses": 74596,
+        "scene_objects": 5530
+      },
+      "active": 1836796,
+      "native_verified": 0,
+      "substituted": 74596,
+      "wrong_miss": 0,
+      "operand_mismatch": 0,
+      "consumed_within_score": true,
+      "seconds_relative_to_start": 44.796,
+      "consistent": true,
+      "CDPR_frames_at_file_publication": {
+        "ready": {
+          "index": 1307,
+          "frame_ms": 819.65
+        },
+        "input": {
+          "index": 1309,
+          "frame_ms": 1493.66
+        },
+        "cert": {
+          "index": 1309,
+          "frame_ms": 1493.66
+        }
+      },
+      "worker_elapsed_ms": 1081.009433,
+      "host_gather_ms": 210.00183199999998,
+      "phases_ms": {
+        "GPU0_prefix_and_scene_snapshot": 804.007,
+        "GPU0_raygen_readback_and_host_gather": 210.002,
+        "worker_create_import_trace_and_result_write": 1081.009,
+        "worker_finalization_and_host_install_return": 170.001,
+        "GPU0_continuation_and_receipt": 43.0
+      }
+    },
+    {
+      "token": 240,
+      "events": {
+        "armed": [
+          1796407310,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worker-return": [
+          1796407313,
+          1831539,
+          287799,
+          1,
+          0,
+          0
+        ],
+        "gpu0-consumed": [
+          1796407313,
+          1831539,
+          0,
+          287799,
+          0,
+          0
+        ]
+      },
+      "scene": {
+        "source_pci_bus": 3,
+        "present_at_capture": 5046,
+        "build_instances": 39166,
+        "tlas_bytes": 7138600,
+        "serialized_references": 39166,
+        "unique_children": 5635,
+        "blas_bytes": 169989544,
+        "packed_blas_bytes": 170747832,
+        "archive_bytes": 178021704
+      },
+      "gpu1": {
+        "pci_bus": 4,
+        "rays": 1831539,
+        "geometric_misses": 287799,
+        "scene_objects": 5636
+      },
+      "active": 1831539,
+      "native_verified": 0,
+      "substituted": 287799,
+      "wrong_miss": 0,
+      "operand_mismatch": 0,
+      "consumed_within_score": true,
+      "seconds_relative_to_start": 53.796,
+      "consistent": true,
+      "CDPR_frames_at_file_publication": {
+        "ready": {
+          "index": 1467,
+          "frame_ms": 1128.83
+        }
+      },
+      "phases_ms": {
+        "GPU0_prefix_and_scene_snapshot": 1105.01,
+        "GPU0_raygen_readback_and_host_gather": 189.002,
+        "worker_create_import_trace_and_result_write": 1148.01,
+        "worker_finalization_and_host_install_return": 194.002,
+        "GPU0_continuation_and_receipt": 72.001
+      }
+    },
+    {
+      "token": 400,
+      "events": {
+        "armed": [
+          1796407320,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worker-return": [
+          1796407323,
+          1623014,
+          288093,
+          1,
+          0,
+          0
+        ],
+        "gpu0-consumed": [
+          1796407323,
+          1623014,
+          0,
+          288093,
+          0,
+          0
+        ]
+      },
+      "scene": {
+        "source_pci_bus": 3,
+        "present_at_capture": 5206,
+        "build_instances": 42487,
+        "tlas_bytes": 7744240,
+        "serialized_references": 42487,
+        "unique_children": 6025,
+        "blas_bytes": 204686584,
+        "packed_blas_bytes": 205492664,
+        "archive_bytes": 213381536
+      },
+      "gpu1": {
+        "pci_bus": 4,
+        "rays": 1623014,
+        "geometric_misses": 288093,
+        "scene_objects": 6026
+      },
+      "active": 1623014,
+      "native_verified": 0,
+      "substituted": 288093,
+      "wrong_miss": 0,
+      "operand_mismatch": 0,
+      "consumed_within_score": true,
+      "seconds_relative_to_start": 63.796,
+      "consistent": true,
+      "CDPR_frames_at_file_publication": {
+        "ready": {
+          "index": 1627,
+          "frame_ms": 1418.23
+        }
+      },
+      "phases_ms": {
+        "GPU0_prefix_and_scene_snapshot": 1434.012,
+        "GPU0_raygen_readback_and_host_gather": 152.001,
+        "worker_create_import_trace_and_result_write": 1161.01,
+        "worker_finalization_and_host_install_return": 168.001,
+        "GPU0_continuation_and_receipt": 67.001
+      }
+    }
+  ],
+  "tokens_fully_in_score": 3,
+  "in_score_native_verified": 0,
+  "in_score_physical_substitutions": 650488,
+  "in_score_eligible_rays": 5291349,
+  "captured_route_frames_pct": 0.16146393972012918,
+  "selection_statuses": {
+    "selected": 3
+  },
+  "first_checked_RT_dispatch": 80,
+  "last_checked_RT_dispatch": 560,
+  "heavy_dispatch_count_bounds": [
+    560,
+    719
+  ],
+  "transfer_bytes": {
+    "source_scene_archives": 559211328,
+    "submitted_ray_bytes": 211653960,
+    "returned_cert_bytes": 21165396
+  }
+}

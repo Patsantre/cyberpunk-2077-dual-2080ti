@@ -1,0 +1,80 @@
+#version 460
+#extension GL_EXT_samplerless_texture_functions : require
+layout(local_size_x=64) in;
+layout(binding=0,std430) buffer Args {uint x,y,z;} peer;
+layout(binding=1,std430) buffer Local {uint words[];} result;
+layout(binding=2,std430) readonly buffer Tiles {uint coords[];} tiles;
+layout(binding=3) uniform texture2D depthTex;
+layout(binding=4) uniform texture2D surfaceTex;
+layout(binding=5,std430) readonly buffer Settings {vec4 v[];} settings;
+layout(binding=6,std430) readonly buffer Lighting {vec4 v[];} lighting;
+layout(push_constant) uniform Config {uint capacity,fixedPrefix,mode;} cfg;
+shared uint weights[64];
+shared uint localCount,remoteCount,originalCount;
+uint tileWeight(uint packed){
+    ivec2 origin=ivec2(int(packed&65535u),int(packed>>16u))*32;
+    ivec2 extent=textureSize(depthTex,0);
+    uint weight=1;
+    for(int i=0;i<4;i++){
+        ivec2 p=origin+ivec2(8+16*(i%2),8+16*(i/2));
+        if(any(greaterThanEqual(p,extent)))continue;
+        float raw=texelFetch(depthTex,p,0).r;
+        float rough=clamp(texelFetch(surfaceTex,p,0).a,0.04,1.0);
+        float d=(lighting.v[26].x*raw+lighting.v[26].y)*lighting.v[25].x+lighting.v[25].y;
+        float distance=1.0/max(d,1.0e-7);
+        if(rough<=settings.v[38].x && distance<=settings.v[39].y)weight+=2;
+    }
+    return weight;
+}
+void main(){
+    uint lane=gl_LocalInvocationIndex;
+    if(lane==0)originalCount=peer.x/4;
+    barrier();
+    uint n=originalCount;
+    bool eligible=peer.y==4 && peer.z==1 && peer.x%4==0 && n>cfg.fixedPrefix && n-cfg.fixedPrefix<=cfg.capacity && n<=tiles.coords.length();
+    uint begin=n*lane/64,end=n*(lane+1)/64;
+    uint cost=0;
+    if(eligible && end>begin){
+        for(uint i=0;i<4;i++){
+            uint index=begin+(2*i+1)*(end-begin)/8;
+            cost+=tileWeight(tiles.coords[index]);
+        }
+    }
+    weights[lane]=(end-begin)*cost;
+    barrier();
+    if(lane==0){
+        uint local=n;remoteCount=0;
+        if(eligible){
+            uint total=0;
+            for(uint i=0;i<64;i++)total+=weights[i];
+            uint goal=2*total/3;
+            uint accumulated=0;
+            for(uint i=0;i<64;i++){
+                uint next=accumulated+weights[i];
+                if(next>=goal && weights[i]>0){
+                    uint base=n*i/64;
+                    uint span=n*(i+1)/64-base;
+                    local=base+(goal-accumulated)*span/weights[i];
+                    break;
+                }
+                accumulated=next;
+            }
+            local=clamp(((local+32)/64)*64,min(n-1,max(n-min(n,cfg.capacity),2048u)),min(n-1,2688u));
+#ifdef CP_SSR_BLEND
+            // Average the two admissible cuts. Adjacent 64-tile proposals yield a 32-tile midpoint.
+            uint countCut=clamp(((2*n/3+32)/64)*64,min(n-1,max(n-min(n,cfg.capacity),2048u)),min(n-1,2688u));
+            local=(local+countCut)/2;
+#endif
+            remoteCount=n-local;
+        }
+        localCount=local;
+        result.words[0]=remoteCount>0?4*remoteCount:0;
+        result.words[1]=remoteCount>0?peer.y:0;
+        result.words[2]=remoteCount>0?peer.z:0;
+        result.words[3]=remoteCount>0?4*local:peer.x;
+        result.words[4]=peer.y;result.words[5]=peer.z;
+        peer.x=result.words[0];peer.y=result.words[1];peer.z=result.words[2];
+    }
+    barrier();
+    for(uint i=lane;i<remoteCount;i+=64)result.words[64+i]=tiles.coords[localCount+i];
+}

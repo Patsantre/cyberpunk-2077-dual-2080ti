@@ -1,0 +1,910 @@
+[
+  {
+    "id": "benchmark_2026-12-02_23-35-47",
+    "capture": "native-prefix/benchmark_2026-12-02_23-35-47",
+    "frame_count": 5559,
+    "seconds": 64.26644134521484,
+    "fps": 86.49926592541773,
+    "p95_ms": 16.09,
+    "frame_signature": "254dd4294b3d91ebdc50fc1e152d5243b5f4bc9d42fe2028cb233cb57991e596",
+    "original_frames_sha256": "045e87ab860e263d00ec6e61388cb81c0884b46dff2f1be5fc4ebe571e0c4fa1",
+    "original_summary_sha256": "b3e0f3aa55706a8b597cc7bbeb5b0177aaf3aebc5b901c450e3a03843234c30d",
+    "frames": {
+      "file": "runs/benchmark_2026-12-02_23-35-47/frames.csv"
+    },
+    "summary": "runs/benchmark_2026-12-02_23-35-47/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-35-47",
+    "finished_at": "2026-12-02T23:37:23+03:00"
+  },
+  {
+    "id": "benchmark_2026-12-02_23-39-44",
+    "capture": "native-prefix/benchmark_2026-12-02_23-39-44",
+    "frame_count": 3878,
+    "seconds": 88.51921081542969,
+    "fps": 43.80969920852514,
+    "p95_ms": 20.4515,
+    "frame_signature": "12ca152569bd43089e3fdedf54fc0ae8ecfa561c1ea416c6c3e2166827032bfb",
+    "original_frames_sha256": "81bea315600da2376857a6b541e662435aa223c71fc398ca6500afbbbb4b4bc7",
+    "original_summary_sha256": "eeb9d05a78ee8d050fef1f62ae9f3de1ae23a5db3999e90c083dd76ce7ab966d",
+    "frames": {
+      "file": "runs/benchmark_2026-12-02_23-39-44/frames.csv"
+    },
+    "summary": "runs/benchmark_2026-12-02_23-39-44/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-39-44",
+    "finished_at": "2026-12-02T23:41:44+03:00"
+  },
+  {
+    "id": "benchmark_2026-12-02_23-45-18",
+    "capture": "native-prefix/benchmark_2026-12-02_23-45-18",
+    "frame_count": 1323,
+    "seconds": 64.50524139404297,
+    "fps": 20.509961228083682,
+    "p95_ms": 65.84,
+    "frame_signature": "eb4295a095d41d44e8278e7c729af134e715ce4142c6773e8efe4d5d6be0582a",
+    "original_frames_sha256": "1d5886ffbad1ad0d2b1b937b2dd9baa2ec261e96aa17151ffb703ecc253fcd76",
+    "original_summary_sha256": "316fb2e41b872c4eae5e4adc184aef5d98e2fdc5b1ee54803c7189f2e35a0759",
+    "frames": {
+      "file": "runs/benchmark_2026-12-02_23-45-18/frames.csv"
+    },
+    "summary": "runs/benchmark_2026-12-02_23-45-18/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-45-18",
+    "finished_at": "2026-12-02T23:46:56+03:00"
+  },
+  {
+    "id": "benchmark_2026-12-02_23-49-08",
+    "capture": "native-prefix/benchmark_2026-12-02_23-49-08",
+    "frame_count": 1285,
+    "seconds": 64.86064147949219,
+    "fps": 19.811706617275668,
+    "p95_ms": 69.956,
+    "frame_signature": "898235ee75344e5d7e0efa0e47bf28b071558d99ec4ddc47f5317b1530d0c623",
+    "original_frames_sha256": "f95ed23c607e6093d5237c91ce378a2cb293c40bbd0007044075901c633bc0e8",
+    "original_summary_sha256": "9bee84b7f293ef697eb51b8ea8160ce5b3f780a52958223b894a7766b948033d",
+    "frames": {
+      "file": "runs/benchmark_2026-12-02_23-49-08/frames.csv"
+    },
+    "summary": "runs/benchmark_2026-12-02_23-49-08/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-49-08",
+    "finished_at": "2026-12-02T23:50:35+03:00"
+  },
+  {
+    "id": "benchmark_2026-12-03_10-46-12",
+    "capture": "native-prefix/benchmark_2026-12-03_10-46-12",
+    "frame_count": 1182,
+    "seconds": 64.32279968261719,
+    "fps": 18.376065809203695,
+    "p95_ms": 63.619,
+    "frame_signature": "461c110a65adb48fcf5247b10b139a875261814e98f4556eec730f64652e91d8",
+    "original_frames_sha256": "191af1cecf36733dd515546cd3ba5c24a187dcd4fc7f7d2cfbc02614f58b2620",
+    "original_summary_sha256": "1b34669acc75dbf8e50681abfa5471dbb40ff55acc415d689abe556504efacae",
+    "frames": {
+      "file": "runs/benchmark_2026-12-03_10-46-12/frames.csv"
+    },
+    "summary": "runs/benchmark_2026-12-03_10-46-12/summary.json",
+    "prefix_export": "benchmark_2026-12-03_10-46-12",
+    "finished_at": "2026-12-03T10:48:08+03:00",
+    "role": "diagnostic capture; DLSS disabled and the DLSS Quality gate failed"
+  },
+  {
+    "id": "ssr-live-one",
+    "capture": "capture/ssr-live-one",
+    "frame_count": 988,
+    "seconds": 77.87378692626953,
+    "fps": 12.687196025736272,
+    "p95_ms": 92.5,
+    "frame_signature": "9afdac3fa9ddd77763c22775d2063ca47b98653cd9256b15f2830dc5a618f41f",
+    "original_frames_sha256": "eed14de985a6329b09f2646a813b4eec5a24b7b4543ce417ecb3068ba925825d",
+    "original_summary_sha256": "87b488874bebe1024550ac2adf50bc7481866e523e8af0bd7e43b13922d5b487",
+    "frames": {
+      "file": "runs/ssr-live-one/frames.csv"
+    },
+    "summary": "runs/ssr-live-one/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-49-06",
+    "finished_at": "2026-12-03T06:50:51+03:00"
+  },
+  {
+    "id": "full-4k-250-replace-cached",
+    "capture": "capture/full-4k-250/replace-cached",
+    "frame_count": 972,
+    "seconds": 105.55899810791016,
+    "fps": 9.208120742168756,
+    "p95_ms": 135.6645,
+    "frame_signature": "03ae591b2e05e26a8a2c3c37813537aaa5d4ef1f792dae1b38dd4805373691dd",
+    "original_frames_sha256": "19e4f077ee39b835b92ebf80f93ea3608616e578fc89e05b5d05c1225ce2a444",
+    "original_summary_sha256": "cb6fbbb3007cc31761eff64f73d356074e4648522f3d140115c2a04b783d8074",
+    "frames": {
+      "file": "runs/full-4k-250-replace-cached/frames.csv"
+    },
+    "summary": "runs/full-4k-250-replace-cached/summary.json",
+    "prefix_export": "benchmark_2026-12-03_00-03-38",
+    "finished_at": "2026-12-03T00:05:57+03:00"
+  },
+  {
+    "id": "full-4k-250-replace",
+    "capture": "capture/full-4k-250/replace",
+    "frame_count": 972,
+    "seconds": 237.4581756591797,
+    "fps": 4.0933524284929135,
+    "p95_ms": 297.6145,
+    "frame_signature": "03ce486337fe0f75f7174c35d5edb2ae870decf0c485b6c9f0f0e27ac35f9a7c",
+    "original_frames_sha256": "98ac32ca7dee7293c1356e96c17e92874fc320c42c9d5a8125a75dd303194688",
+    "original_summary_sha256": "31b4af444a8fe3009b08c8ef4400f3fbcf205417d5a38e39fad3b16fde67840a",
+    "frames": {
+      "file": "runs/full-4k-250-replace/frames.csv"
+    },
+    "summary": "runs/full-4k-250-replace/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-58-24",
+    "finished_at": "2026-12-03T00:03:21+03:00"
+  },
+  {
+    "id": "full-4k-250-single",
+    "capture": "capture/full-4k-250/single",
+    "frame_count": 1201,
+    "seconds": 66.2701644897461,
+    "fps": 18.122785860684402,
+    "p95_ms": 77.75,
+    "frame_signature": "b6afa9bf46a49e39f23a85a58927e56970008fad2a63d5499595cda544fdd34f",
+    "original_frames_sha256": "a4a435d4934db2efff271adfa698f7bbf0884e114fc6d355d8f851c5b62fb5f2",
+    "original_summary_sha256": "b4abf5fd0554cfb6ac49c0b191b888d1a024ca00a9ef07562d8b71ae3cfbcf01",
+    "frames": {
+      "file": "runs/full-4k-250-single/frames.csv"
+    },
+    "summary": "runs/full-4k-250-single/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-56-37",
+    "finished_at": "2026-12-02T23:58:06+03:00"
+  },
+  {
+    "id": "pipeline-pm1-final-single",
+    "capture": "capture/pipeline-pm1-final/single",
+    "frame_count": 1199,
+    "seconds": 64.51324462890625,
+    "fps": 18.5853309176573,
+    "p95_ms": 63.922,
+    "frame_signature": "47e9323a074c082e108855b871ddfdbd9fd1649bd356968535a8ae06682708ce",
+    "original_frames_sha256": "4a8ce557d21ce6452d3b1b7c2f26f746a3f0fa41b682a275deae418e3a7d6f37",
+    "original_summary_sha256": "eb40a9847ccc5c6f1935173f745dd8a792143379aeb94fae1c6530c0d3df2f3d",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "clocks/single"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm1-final/single/frames.csv",
+      "summary.json": "capture/pipeline-pm1-final/single/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-31-43",
+    "finished_at": "2026-12-03T09:33:10+03:00"
+  },
+  {
+    "id": "pipeline-pm1-final-split-winner-a",
+    "capture": "capture/pipeline-pm1-final/split-winner-a",
+    "frame_count": 1320,
+    "seconds": 64.43821716308594,
+    "fps": 20.48473806559898,
+    "p95_ms": 56.351000000000006,
+    "frame_signature": "ebf920bcad7cd78fb0a6d097246a9032942cc5156013a53b8416d74dabdd4abf",
+    "original_frames_sha256": "4a901f34faefaf988a399e0a7585f64986a4fa9a5164949730b80341bd86a02b",
+    "original_summary_sha256": "4b6f1857b4befde100b52e6ddf816bccdecaad1da1248f8723fe095351d5f719",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "clocks/split-winner-a"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm1-final/split-winner-a/frames.csv",
+      "summary.json": "capture/pipeline-pm1-final/split-winner-a/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-29-58",
+    "finished_at": "2026-12-03T09:31:25+03:00"
+  },
+  {
+    "id": "pipeline-pm1-final-split-winner-b",
+    "capture": "capture/pipeline-pm1-final/split-winner-b",
+    "frame_count": 1323,
+    "seconds": 64.4034423828125,
+    "fps": 20.54238020595421,
+    "p95_ms": 56.05000000000001,
+    "frame_signature": "580896120969af1f98ccc7ce230b11cbb5a220fc5e10a6b6a88c4aaca2608a0c",
+    "original_frames_sha256": "329a420f482a0ca18e0311f51efd255b098ae4accfacbafd422fa3ccd9a448a7",
+    "original_summary_sha256": "a6c4e853deb561b93cb54657080ae25f22b1ab5e7d59cd473f7bba163a18b5f7",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "clocks/split-winner-b"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm1-final/split-winner-b/frames.csv",
+      "summary.json": "capture/pipeline-pm1-final/split-winner-b/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-33-29",
+    "finished_at": "2026-12-03T09:34:55+03:00"
+  },
+  {
+    "id": "pipeline-pm2-cross-b-single",
+    "capture": "capture/pipeline-pm2-cross-b/single",
+    "frame_count": 1196,
+    "seconds": 64.39289855957031,
+    "fps": 18.57347668382364,
+    "p95_ms": 63.1975,
+    "frame_signature": "427bc304a6a8d1f66a9589f115c87a017c954a910db0995ef4fb2d168f492918",
+    "original_frames_sha256": "ed8f32e2f5207d761c6f3ce8e611b1ee803f348d0ec8f5bc74e224f7df992c31",
+    "original_summary_sha256": "2b474196ebe571e966cc7bd91dd20bfe1a6e61103617d90dac7dd1dfa09b9622",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "cross-b/single"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm2-cross-b/single/frames.csv",
+      "summary.json": "capture/pipeline-pm2-cross-b/single/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-04-51",
+    "finished_at": "2026-12-03T09:06:17+03:00"
+  },
+  {
+    "id": "pipeline-pm2-cross-b-split-winner-b",
+    "capture": "capture/pipeline-pm2-cross-b/split-winner-b",
+    "frame_count": 1331,
+    "seconds": 64.39765930175781,
+    "fps": 20.6684530840342,
+    "p95_ms": 55.36,
+    "frame_signature": "afae2825be926fb727319536a8a619401f5f3f8a068fa706839ae0e65d27838b",
+    "original_frames_sha256": "e076ee8b1a5be68edd5aed0a34638790d1176e5c5f758fa094b6d7665c10ffe8",
+    "original_summary_sha256": "c52d342179e8483360b0139a05245939d4f114a929f0799b9f0fc2037ccb2b62",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "cross-b/split-winner-b"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm2-cross-b/split-winner-b/frames.csv",
+      "summary.json": "capture/pipeline-pm2-cross-b/split-winner-b/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-06-36",
+    "finished_at": "2026-12-03T09:08:03+03:00"
+  },
+  {
+    "id": "pipeline-pm2-cross-split-input-diag",
+    "capture": "capture/pipeline-pm2-cross/split-input-diag",
+    "frame_count": 1322,
+    "seconds": 64.38813018798828,
+    "fps": 20.531734593632002,
+    "p95_ms": 55.96849999999999,
+    "frame_signature": "0b3da2a96a68d74d2890d48a9794a7798c557184294f812a211f2f87cd1b7313",
+    "original_frames_sha256": "1434b8bae0daf56d9c6a36ccd155cea19287fa1abbfa61b444fc0559fc215ae2",
+    "original_summary_sha256": "6e021978423057b59286963096adae45183a4fa80411b0c31e5af28819e85edf",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "cross/split-input-diag"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm2-cross/split-input-diag/frames.csv",
+      "summary.json": "capture/pipeline-pm2-cross/split-input-diag/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-57-50",
+    "finished_at": "2026-12-03T08:59:16+03:00"
+  },
+  {
+    "id": "pipeline-pm2-cross-split-v5-a",
+    "capture": "capture/pipeline-pm2-cross/split-v5-a",
+    "frame_count": 1243,
+    "seconds": 64.43378448486328,
+    "fps": 19.291122040053448,
+    "p95_ms": 58.102999999999994,
+    "frame_signature": "908dd6b9b3a250e5c4f289a57ca2104af432aa048830e67038fb89bf46f965b1",
+    "original_frames_sha256": "84435468f9be89b87f030400f1a01f0a7d69ac96d9450e9e2fb1a3abbbfd04d0",
+    "original_summary_sha256": "5ca6ad59ea7efd0c8659ddf4d3ef39ec8d4f1ecda7f9c0a246b1fa030f78218d",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "cross/split-v5-a"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm2-cross/split-v5-a/frames.csv",
+      "summary.json": "capture/pipeline-pm2-cross/split-v5-a/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-59-35",
+    "finished_at": "2026-12-03T09:01:02+03:00"
+  },
+  {
+    "id": "pipeline-pm2-cross-split-winner-a",
+    "capture": "capture/pipeline-pm2-cross/split-winner-a",
+    "frame_count": 1326,
+    "seconds": 64.34811401367188,
+    "fps": 20.606664551478048,
+    "p95_ms": 55.47,
+    "frame_signature": "fb42f4157c9014eb05aabf0c316ca50b9bcf95a8b2cdd7a9f4708c62c5abb94b",
+    "original_frames_sha256": "135cb0353d9061a82ae336da3ca4382c60793800065a46c011cad4f692cb749f",
+    "original_summary_sha256": "ef2073e7eaa90e600ac2ad2d38c49ca7dbc96d80a960a69545b46ba15955dfcc",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "cross/split-winner-a"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-pm2-cross/split-winner-a/frames.csv",
+      "summary.json": "capture/pipeline-pm2-cross/split-winner-a/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-01-21",
+    "finished_at": "2026-12-03T09:02:47+03:00"
+  },
+  {
+    "id": "pipeline-recovered-pm2-0914-split-strong",
+    "capture": "capture/pipeline-recovered-pm2-0914/split-strong",
+    "frame_count": 1322,
+    "seconds": 64.45005798339844,
+    "fps": 20.512006371515312,
+    "p95_ms": 55.805,
+    "frame_signature": "c19a9d0ceab1dfe53a2c2ebd1dbc52567af67cf10df1caf5bc201fcc339aacea",
+    "original_frames_sha256": "c7e762b6086cdf611cf1784c38484694ee749d98e6a1697c4b79048b71dc6185",
+    "original_summary_sha256": "e12b5875dc96601596b1e99d846be4e429cce138203c7fef2561157e2fcb127a",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "validation/split-strong"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-recovered-pm2-0914/split-strong/frames.csv",
+      "summary.json": "capture/pipeline-recovered-pm2-0914/split-strong/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-17-05",
+    "finished_at": "2026-12-03T09:18:32+03:00"
+  },
+  {
+    "id": "pipeline-recovered-pm2-0914-split-winner-c",
+    "capture": "capture/pipeline-recovered-pm2-0914/split-winner-c",
+    "frame_count": 1319,
+    "seconds": 64.33345794677734,
+    "fps": 20.50255096020488,
+    "p95_ms": 56.154,
+    "frame_signature": "5bf070be2ac8e7bc4383b59ea828724f0558e687597ad205b365cb7cb6fc80c6",
+    "original_frames_sha256": "3d2171558ccb7562cdac05dd5b747f600ce47fba329eed5c6ec9f43204e9a367",
+    "original_summary_sha256": "d22d8c1ddec342146e24dc8550eae20a5f5ba20aba7ccc57b6b38a9e88348e4c",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "validation/split-winner-c"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-recovered-pm2-0914/split-winner-c/frames.csv",
+      "summary.json": "capture/pipeline-recovered-pm2-0914/split-winner-c/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-18-51",
+    "finished_at": "2026-12-03T09:20:18+03:00"
+  },
+  {
+    "id": "pipeline-recovered-pm2-0914-vanilla",
+    "capture": "capture/pipeline-recovered-pm2-0914/vanilla",
+    "frame_count": 1235,
+    "seconds": 64.3696060180664,
+    "fps": 19.186073620729893,
+    "p95_ms": 60.318999999999996,
+    "frame_signature": "65c16f55f09cfcc22409a0babb6693b99fdf98d4184f54c805997bee0bb5df28",
+    "original_frames_sha256": "6956a84bfd358ddfab8c461a903f77dab22072f69f78f9abfa2122dab1d2749e",
+    "original_summary_sha256": "4b7b9e02c1472deb28537be00d0fe7140168fe207cf38a9c0bdee19f0f30b47d",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "validation/vanilla"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-recovered-pm2-0914/vanilla/frames.csv",
+      "summary.json": "capture/pipeline-recovered-pm2-0914/vanilla/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-15-21",
+    "finished_at": "2026-12-03T09:16:46+03:00"
+  },
+  {
+    "id": "pipeline-stages-0837-split-layout",
+    "capture": "capture/pipeline-stages-0837/split-layout",
+    "frame_count": 1245,
+    "seconds": 64.44939422607422,
+    "fps": 19.317481800260456,
+    "p95_ms": 58.692,
+    "frame_signature": "4a39a1a36c90c18fb156972316642b1ae313c256949967d4c339f71918bdc47d",
+    "original_frames_sha256": "2d3dc1542207495eeafb29a136589bf430b7d8a9721a6f1350779e11ef4ddc30",
+    "original_summary_sha256": "2fdac0fec86684f7cb97770a9a5b9f03fc9d0bb58aed944fb1b8cee39eace17b",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "stages/split-layout"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0837/split-layout/frames.csv",
+      "summary.json": "capture/pipeline-stages-0837/split-layout/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-37-56",
+    "finished_at": "2026-12-03T08:39:23+03:00"
+  },
+  {
+    "id": "pipeline-stages-0837-split-native",
+    "capture": "capture/pipeline-stages-0837/split-native",
+    "frame_count": 1193,
+    "seconds": 64.55680084228516,
+    "fps": 18.479850061259178,
+    "p95_ms": 64.21799999999999,
+    "frame_signature": "3bb6b896c31f124c77d5a1bf9cce79cfc5315973d601672f47b56b70ec40e8b9",
+    "original_frames_sha256": "6d0127a7128f7ddbddc2f53dfc457ee967759e3d5c1043020735f764f120f75b",
+    "original_summary_sha256": "de85698d194ad45ce73b53d8348ccec8c71d3fcd782e420989847d2ca75ad387",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "stages/split-native"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0837/split-native/frames.csv",
+      "summary.json": "capture/pipeline-stages-0837/split-native/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-39-42",
+    "finished_at": "2026-12-03T08:41:09+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-single",
+    "capture": "capture/pipeline-stages-0844/single",
+    "frame_count": 1194,
+    "seconds": 64.6070785522461,
+    "fps": 18.480947084373156,
+    "p95_ms": 64.55149999999999,
+    "frame_signature": "da0b945b96ae32a7b3161a734e26270e3ab4b4694bad078341b9f831c460b9ff",
+    "original_frames_sha256": "ee147166da10da189a66067db768fcfa69e2fadf033aeeecf1c82b94c895753d",
+    "original_summary_sha256": "0d1e6ae4d0904426c3837b1538ce21a65e9c632391e08de889dffac8f9b65e6e",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/single"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/single/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/single/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-52-15",
+    "finished_at": "2026-12-03T08:53:41+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-split-compact",
+    "capture": "capture/pipeline-stages-0844/split-compact",
+    "frame_count": 1302,
+    "seconds": 64.4300765991211,
+    "fps": 20.207953625461947,
+    "p95_ms": 56.357,
+    "frame_signature": "2f4f49fa62698ce1230700129a69a9a02bacb1904079e78bc4053897e0648c14",
+    "original_frames_sha256": "890069b572a0e524729c70d5e2e2d3156e72a93fb9b75264ec58cb4dfabe010c",
+    "original_summary_sha256": "cb8e3596d73f71da39ec0a6cb33708793c8f12e22341fed25b95415ccba4e5b0",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/split-compact"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/split-compact/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/split-compact/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-46-50",
+    "finished_at": "2026-12-03T08:48:17+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-split-gather",
+    "capture": "capture/pipeline-stages-0844/split-gather",
+    "frame_count": 1275,
+    "seconds": 64.62602233886719,
+    "fps": 19.72889486087392,
+    "p95_ms": 58.202,
+    "frame_signature": "cfde9c00a4af5130d92a560bf21b9d4e08e36ff20b00f727fbf8cc65e7318838",
+    "original_frames_sha256": "2cadf05df00fc93fc6b7a17d52a88e16c19610651cffe91b090679626e9024d1",
+    "original_summary_sha256": "62bf701c33d252ee71ac047b8e91b5f8013efe5ea7d468b6a77aa2b13bf832aa",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/split-gather"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/split-gather/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/split-gather/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-44-55",
+    "finished_at": "2026-12-03T08:46:23+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-split-overflow",
+    "capture": "capture/pipeline-stages-0844/split-overflow",
+    "frame_count": 1160,
+    "seconds": 64.3644027709961,
+    "fps": 18.02238426925511,
+    "p95_ms": 64.76,
+    "frame_signature": "6aee3a6a23e25fb2c9cf507c9e857897322bab66db598a495836a19ee8738456",
+    "original_frames_sha256": "b0665024105dd5b6ec8f8c6681b570255be6ccd929ec6aebef34a1f0abf2720d",
+    "original_summary_sha256": "2dda156f895bd92b389096b71d1bd0dd9a3ba942dede2bd86eeca244fc10e29b",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/split-overflow"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/split-overflow/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/split-overflow/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-48-36",
+    "finished_at": "2026-12-03T08:50:03+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-split-queue",
+    "capture": "capture/pipeline-stages-0844/split-queue",
+    "frame_count": 1217,
+    "seconds": 64.38237762451172,
+    "fps": 18.90268804761666,
+    "p95_ms": 58.91999999999999,
+    "frame_signature": "30090a20a5fb1f460477d11794c1dfdacfa9fcc764e3532df040d3b93b92e596",
+    "original_frames_sha256": "beab37ac3aa0b0c58cf4cdd88b7d626c2046e833c8bc775d99d6d2f811e5373f",
+    "original_summary_sha256": "3200087d3055ce75fc8dbea67a8d9a2c4a622bd2dac9d6554cd419c65bf0074c",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/split-queue"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/split-queue/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/split-queue/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-54-02",
+    "finished_at": "2026-12-03T08:55:29+03:00"
+  },
+  {
+    "id": "pipeline-stages-0844-split-v5fast",
+    "capture": "capture/pipeline-stages-0844/split-v5fast",
+    "frame_count": 1240,
+    "seconds": 64.49897003173828,
+    "fps": 19.22511319777398,
+    "p95_ms": 59.43,
+    "frame_signature": "8d10f24984721f65e98eba23f0cf355907aa37631c0046eeec2d30438c691891",
+    "original_frames_sha256": "c5940d9c99a21a1dd4fdd80c2d817d1b63b3c6bd821d1788f9309a7c64def8c4",
+    "original_summary_sha256": "4d2198df035eb0a866655a7bef0e945f9dfe42d54fb03207d6f1e84b8d89107a",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "variants/split-v5fast"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stages-0844/split-v5fast/frames.csv",
+      "summary.json": "capture/pipeline-stages-0844/split-v5fast/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_08-50-21",
+    "finished_at": "2026-12-03T08:51:49+03:00"
+  },
+  {
+    "id": "pipeline-stock-cross-pm2-split-winner-d",
+    "capture": "capture/pipeline-stock-cross-pm2/split-winner-d",
+    "frame_count": 1320,
+    "seconds": 64.33113861083984,
+    "fps": 20.51883471214637,
+    "p95_ms": 56.236,
+    "frame_signature": "dfa0aea1d28fe0839d12ca4a924be92008b030b84eb43b41f6a4716b14d8a635",
+    "original_frames_sha256": "371e48067559eb9967f952637319eb30edc1cadea7350d91342b2f4f4677770e",
+    "original_summary_sha256": "8da0bbcdb8cec7433c64efa56eea34cbc472237da5c9884f665152eabe4ff8b4",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "stock-repeat/split-winner-d"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stock-cross-pm2/split-winner-d/frames.csv",
+      "summary.json": "capture/pipeline-stock-cross-pm2/split-winner-d/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-23-56",
+    "finished_at": "2026-12-03T09:25:24+03:00"
+  },
+  {
+    "id": "pipeline-stock-cross-pm2-vanilla-d",
+    "capture": "capture/pipeline-stock-cross-pm2/vanilla-d",
+    "frame_count": 1233,
+    "seconds": 64.33123779296875,
+    "fps": 19.166427420035806,
+    "p95_ms": 61.356,
+    "frame_signature": "c14f7cab0c7c8b82c0187784da7989e2e3a51417b11c9306815de0eebcc4e96e",
+    "original_frames_sha256": "de49f36224261561674a529644dbaa06ac0ba5e8c46fd9cdf2b492aa0a65fb30",
+    "original_summary_sha256": "01abbcefef0d21a94a1cbba3ee711cc2e943c4f42c330d463e21bbed4a72c0d9",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "stock-repeat/vanilla-d"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stock-cross-pm2/vanilla-d/frames.csv",
+      "summary.json": "capture/pipeline-stock-cross-pm2/vanilla-d/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-22-12",
+    "finished_at": "2026-12-03T09:23:38+03:00"
+  },
+  {
+    "id": "pipeline-stock-cross-pm2-vanilla-e",
+    "capture": "capture/pipeline-stock-cross-pm2/vanilla-e",
+    "frame_count": 1226,
+    "seconds": 64.21437072753906,
+    "fps": 19.092299529055666,
+    "p95_ms": 61.76,
+    "frame_signature": "a8fc69256e58dac6adc59366d76195d6dd2039ee515402cd1f4ee84d38bf50e3",
+    "original_frames_sha256": "4f81565b97daa5f71a97f52c2e112736f57cf619592c42bb5e57a6c3fc182e80",
+    "original_summary_sha256": "59f52f878c5c9272216aee4e2705ef55ebafbc0ed4ac1f3adab0fddfed333944",
+    "frames": {
+      "file": "../pipeline/frames.csv",
+      "run": "stock-repeat/vanilla-e"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/pipeline-stock-cross-pm2/vanilla-e/frames.csv",
+      "summary.json": "capture/pipeline-stock-cross-pm2/vanilla-e/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_09-25-43",
+    "finished_at": "2026-12-03T09:27:09+03:00"
+  },
+  {
+    "id": "ssr-4k-250-a-single",
+    "capture": "capture/ssr-4k-250-a/single",
+    "frame_count": 1200,
+    "seconds": 64.37625885009766,
+    "fps": 18.640412186645413,
+    "p95_ms": 64.132,
+    "frame_signature": "6183a5cac49e929195e7f9a971174fe0b39cd5c61ae1f0bf40796fb46f19557f",
+    "original_frames_sha256": "2f183a18ca7fe1e9fe156c770604b42ea02443a061f42d519f636c75e7632ba8",
+    "original_summary_sha256": "29d32c8d78edff10e2fba3fa878c2960a09122d5ac3c6954c6c3cbc8fe0268a4",
+    "frames": {
+      "file": "runs/ssr-4k-250-a-single/frames.csv"
+    },
+    "summary": "runs/ssr-4k-250-a-single/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-52-41",
+    "finished_at": "2026-12-03T06:54:06+03:00"
+  },
+  {
+    "id": "ssr-4k-250-a-split",
+    "capture": "capture/ssr-4k-250-a/split",
+    "frame_count": 1181,
+    "seconds": 64.36087036132812,
+    "fps": 18.34965862595941,
+    "p95_ms": 63.8,
+    "frame_signature": "cb08b870b905e80d70e815778c3301c73845f1055df2a735abf4cb5e66928068",
+    "original_frames_sha256": "9e2d92843e66f6a59e002087e7eff62a51e9fa232f3e42b54cc747c12187d0e2",
+    "original_summary_sha256": "4c79912410b77de02ec403f96072cc2f5db02036d6b96a4dbe7f51003b71fc76",
+    "frames": {
+      "file": "runs/ssr-4k-250-a-split/frames.csv"
+    },
+    "summary": "runs/ssr-4k-250-a-split/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-54-25",
+    "finished_at": "2026-12-03T06:55:52+03:00"
+  },
+  {
+    "id": "ssr-4k-250-a-vanilla",
+    "capture": "capture/ssr-4k-250-a/vanilla",
+    "frame_count": 1234,
+    "seconds": 64.23748016357422,
+    "fps": 19.209968959830682,
+    "p95_ms": 61.0745,
+    "frame_signature": "73b89d0e6d8a10896320240c0ec6a2cbfd224ab1c414f4125fb4c6f7b4f977b8",
+    "original_frames_sha256": "a4d846e918f4a4750e02011bbd5ca125b99dabf763d792a8db01e590545a462e",
+    "original_summary_sha256": "bb32db8f4fc205fd5423b3662d34bc4c8faa861122fe049f8e4f9c1e1f93ac32",
+    "frames": {
+      "file": "runs/ssr-4k-250-a-vanilla/frames.csv"
+    },
+    "summary": "runs/ssr-4k-250-a-vanilla/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-56-13",
+    "finished_at": "2026-12-03T06:57:39+03:00"
+  },
+  {
+    "id": "ssr-4k-b2",
+    "capture": "capture/ssr-4k-b2",
+    "frame_count": 975,
+    "seconds": 68.75125885009766,
+    "fps": 14.18155850972633,
+    "p95_ms": 75.1,
+    "frame_signature": "bdd69104534ce22e8d8e83de6736d87894bbadfc2f5e6def533618de27bfb522",
+    "original_frames_sha256": "e35ccb98c71b7bdc1ca4e25b8589312f1bf65eb4414b051bc49ec4ced66df51f",
+    "original_summary_sha256": "0ba2501f8b6a93d108c31a59f5b5e2ea08593d21a77497e48445f7716732f710",
+    "frames": {
+      "file": "runs/ssr-4k-b2/frames.csv"
+    },
+    "summary": "runs/ssr-4k-b2/summary.json",
+    "prefix_export": "benchmark_2026-12-03_07-02-48",
+    "finished_at": "2026-12-03T07:04:21+03:00"
+  },
+  {
+    "id": "ssr-dense-final-verify",
+    "capture": "capture/ssr-dense-final-verify",
+    "frame_count": 1232,
+    "seconds": 64.5468978881836,
+    "fps": 19.086897129188582,
+    "p95_ms": 60.43,
+    "frame_signature": "0d0ee010f99ab7ad9b112f698ed216bd7def5400932876789361336cf1b8ff3b",
+    "original_frames_sha256": "96166b3dd4816d8619485dd70b01ae7a1d23309af3968d9f5d4305696ca15661",
+    "original_summary_sha256": "62733395425b19463f0778316e388003b12158e8e47e883ad457a4b245f393ff",
+    "frames": {
+      "file": "runs/ssr-dense-final-verify/frames.csv"
+    },
+    "summary": "runs/ssr-dense-final-verify/summary.json",
+    "prefix_export": "benchmark_2026-12-03_07-32-18",
+    "finished_at": "2026-12-03T07:33:45+03:00"
+  },
+  {
+    "id": "ssr-dense-repeats-single",
+    "capture": "capture/ssr-dense-repeats/single",
+    "frame_count": 1195,
+    "seconds": 64.43978881835938,
+    "fps": 18.544443144722653,
+    "p95_ms": 64.246,
+    "frame_signature": "23bbb34b1f9a7b018b26e9ac257382eb65b64c75cd43a1a23b7492aeb5e17f43",
+    "original_frames_sha256": "bfc77e94454864766a5afa71cbf31336c2c21d6ddd59d94f87df9f60e8e3d436",
+    "original_summary_sha256": "4be2133b35dbabc14768e3d2b1db3dada11680f2ea850393f754f93c4d657096",
+    "frames": {
+      "file": "../data/frame-times.csv",
+      "run": "patched-single"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/ssr-dense-repeats/single/frames.csv",
+      "summary.json": "capture/ssr-dense-repeats/single/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_07-22-05",
+    "finished_at": "2026-12-03T07:23:31+03:00"
+  },
+  {
+    "id": "ssr-dense-repeats-split-1",
+    "capture": "capture/ssr-dense-repeats/split-1",
+    "frame_count": 1245,
+    "seconds": 64.5406494140625,
+    "fps": 19.2901684644148,
+    "p95_ms": 59.23,
+    "frame_signature": "c5a743bee6ed59e0031618213d52ffa047f694f9d241214fadc09be185636ae1",
+    "original_frames_sha256": "375cf47da19aca919d9b9dae00655eaeb8bfc0e9f62cc7d169146b9db9a0910e",
+    "original_summary_sha256": "126c218057bcd7d65c9bbccbb6c02850fe6d6135866120e477efd5d3311bbc76",
+    "frames": {
+      "file": "../data/frame-times.csv",
+      "run": "split-1"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/ssr-dense-repeats/split-1/frames.csv",
+      "summary.json": "capture/ssr-dense-repeats/split-1/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_07-20-19",
+    "finished_at": "2026-12-03T07:21:47+03:00"
+  },
+  {
+    "id": "ssr-dense-repeats-split-2",
+    "capture": "capture/ssr-dense-repeats/split-2",
+    "frame_count": 1244,
+    "seconds": 64.4842758178711,
+    "fps": 19.29152470462015,
+    "p95_ms": 58.13849999999999,
+    "frame_signature": "bfcee6d2f43c61d7a77e4601f99b703ca08423f8806667beabe8785c72dfd80d",
+    "original_frames_sha256": "7bd60577fa0fb0d57031823d9bff79edc7d448651c8e554af2bef95224cb945d",
+    "original_summary_sha256": "f3a8e6094b1e28d5f8ab408d2e4c319e61ba63ce76d67981f3d2248a933a11b9",
+    "frames": {
+      "file": "../data/frame-times.csv",
+      "run": "split-2"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/ssr-dense-repeats/split-2/frames.csv",
+      "summary.json": "capture/ssr-dense-repeats/split-2/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_07-23-50",
+    "finished_at": "2026-12-03T07:25:17+03:00"
+  },
+  {
+    "id": "ssr-dense-repeats-vanilla-1",
+    "capture": "capture/ssr-dense-repeats/vanilla-1",
+    "frame_count": 1203,
+    "seconds": 64.35211181640625,
+    "fps": 18.69402520047992,
+    "p95_ms": 62.54600000000001,
+    "frame_signature": "c5676cf8249b496068d4335cd0709ded1c958c4409dc629b14937238f466dbb5",
+    "original_frames_sha256": "ccdf0379bfee9630708b10b4aedd1452c0ddb34e0ebb7c208bcaabfdba667294",
+    "original_summary_sha256": "ba17e7df7392303461fa1d5aac0c86c46343b3f76bfd5efecf6f024859c9844d",
+    "frames": {
+      "file": "../data/frame-times.csv",
+      "run": "stock-1"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/ssr-dense-repeats/vanilla-1/frames.csv",
+      "summary.json": "capture/ssr-dense-repeats/vanilla-1/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_07-18-34",
+    "finished_at": "2026-12-03T07:20:00+03:00"
+  },
+  {
+    "id": "ssr-dense-repeats-vanilla-2",
+    "capture": "capture/ssr-dense-repeats/vanilla-2",
+    "frame_count": 1197,
+    "seconds": 64.38841247558594,
+    "fps": 18.590301484042097,
+    "p95_ms": 63.354,
+    "frame_signature": "af64db775c3d1ad5cd0676d0fdef7ba30fc182d4467514ee17a0165635a4798b",
+    "original_frames_sha256": "c263b521a7e0b4838e93ea049d2737e708699c83088c63cf2101901ebdd4c0f0",
+    "original_summary_sha256": "72235396047082df5d47b65bc6b7e38ebfd0275cddd791239064d2e6807561ad",
+    "frames": {
+      "file": "../data/frame-times.csv",
+      "run": "stock-2"
+    },
+    "original_files_in_observations_zip": {
+      "frames.csv": "capture/ssr-dense-repeats/vanilla-2/frames.csv",
+      "summary.json": "capture/ssr-dense-repeats/vanilla-2/summary.json"
+    },
+    "prefix_export": "benchmark_2026-12-03_07-25-35",
+    "finished_at": "2026-12-03T07:27:02+03:00"
+  },
+  {
+    "id": "ssr-live-b3",
+    "capture": "capture/ssr-live-b3",
+    "frame_count": 1247,
+    "seconds": 64.41753387451172,
+    "fps": 19.358083506102744,
+    "p95_ms": 57.846,
+    "frame_signature": "fd4d48a6d63376226b276dc20c557982e2e8e573380183e6658d620044fa9c33",
+    "original_frames_sha256": "9f52576dbaa687b56b60742498a0f88af73a482ba76f26d166f122b6bcfe946f",
+    "original_summary_sha256": "4dd619b3bb9740ad75054eebc7544ded2bc3fcbdd819c3a133fec2969a486c3f",
+    "frames": {
+      "file": "runs/ssr-live-b3/frames.csv"
+    },
+    "summary": "runs/ssr-live-b3/summary.json",
+    "prefix_export": "benchmark_2026-12-03_07-12-03",
+    "finished_at": "2026-12-03T07:13:30+03:00"
+  },
+  {
+    "id": "ssr-live-b5",
+    "capture": "capture/ssr-live-b5",
+    "frame_count": 1190,
+    "seconds": 64.51872253417969,
+    "fps": 18.444258554089956,
+    "p95_ms": 63.665499999999994,
+    "frame_signature": "dba504ced57eedf4dd60d4fc71f6df55626d1011cfd4d4b121a7e35bc7cfc01a",
+    "original_frames_sha256": "d8d936c3b983fb61a79f6314f485d1a252a7728e071acfedf5fbeb95b70096e8",
+    "original_summary_sha256": "72309aa110881c253add1f80a89fdd74cca12c81a64ebb0b995dcc1314096ef0",
+    "frames": {
+      "file": "runs/ssr-live-b5/frames.csv"
+    },
+    "summary": "runs/ssr-live-b5/summary.json",
+    "prefix_export": "benchmark_2026-12-03_07-29-06",
+    "finished_at": "2026-12-03T07:30:32+03:00"
+  },
+  {
+    "id": "ssr-live-v3",
+    "capture": "capture/ssr-live-v3",
+    "frame_count": 975,
+    "seconds": 69.05221557617188,
+    "fps": 14.119749697596193,
+    "p95_ms": 75.3,
+    "frame_signature": "83f086bb829d6f49f94b03e799de1233407675ccc2b70e597cdace9282787a58",
+    "original_frames_sha256": "fc5664915eb5e14d74086180ba255c831cef95d6e2705275878e422dac5f4ce9",
+    "original_summary_sha256": "399c67467f64ee6b633dc6c8012206efbe03c9e04dd8c7239c00d8403ab27600",
+    "frames": {
+      "file": "runs/ssr-live-v3/frames.csv"
+    },
+    "summary": "runs/ssr-live-v3/summary.json",
+    "prefix_export": "benchmark_2026-12-03_07-06-13",
+    "finished_at": "2026-12-03T07:07:46+03:00"
+  },
+  {
+    "id": "ssr-live-verify",
+    "capture": "capture/ssr-live-verify",
+    "frame_count": 1203,
+    "seconds": 64.46029663085938,
+    "fps": 18.662650699377675,
+    "p95_ms": 63.143,
+    "frame_signature": "6bbb75b2e459957b114e3d3eb36d117db6b964d055533d9bb10b76682865e6db",
+    "original_frames_sha256": "b9aa52bd0daa3ef790518e1c1e918ca1a118c3808543af5daddd49aeb1cb188c",
+    "original_summary_sha256": "6569ff772fa73e6d98490c98d2cc28c7f6b12cd7d6b407d0c523b63d1e8e4856",
+    "frames": {
+      "file": "runs/ssr-live-verify/frames.csv"
+    },
+    "summary": "runs/ssr-live-verify/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-59-26",
+    "finished_at": "2026-12-03T07:00:53+03:00"
+  },
+  {
+    "id": "ultra-4k-raster-one",
+    "capture": "capture/ultra-4k-raster-one",
+    "frame_count": 986,
+    "seconds": 110.33291625976562,
+    "fps": 8.936589672646567,
+    "p95_ms": 94.11,
+    "frame_signature": "fbb8702ecd28ac91b6133b607ac92674610468635551e5ee2afb2334108bc51d",
+    "original_frames_sha256": "d6e19707b7f69647f8fc5b15e491d11dacd8a3f8c3304dcfde5adbe9c2c2876e",
+    "original_summary_sha256": "d5b744b8a83522d703e3a893c297a7c417104035eb3e7038f7ff8cbb03e5b37a",
+    "frames": {
+      "file": "runs/ultra-4k-raster-one/frames.csv"
+    },
+    "summary": "runs/ultra-4k-raster-one/summary.json",
+    "prefix_export": "benchmark_2026-12-03_06-33-38",
+    "finished_at": "2026-12-03T06:36:26+03:00"
+  },
+  {
+    "id": "mixed-720p",
+    "capture": "evidence/mixed-720p",
+    "frame_count": 1202,
+    "seconds": 65.82427978515625,
+    "fps": 18.260739106044237,
+    "p95_ms": 76.1295,
+    "frame_signature": "4a37c27b00d33900d9e2ea628daf0771324a12516c663550a1256b26d1c76f98",
+    "original_frames_sha256": "201ddbe3a6d10cced2f36f07faedf987d654d29a665507b635867a1ae228e8df",
+    "original_summary_sha256": "51369b2363e4b028ac72130c546784bc459ccf6924c11f4e02ef514807ba35b9",
+    "frames": {
+      "file": "runs/mixed-720p/frames.csv"
+    },
+    "summary": "runs/mixed-720p/summary.json",
+    "prefix_export": "benchmark_2026-12-02_23-53-56",
+    "finished_at": "2026-12-02T23:55:25+03:00"
+  }
+]

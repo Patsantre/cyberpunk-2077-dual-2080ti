@@ -1,0 +1,20 @@
+ssr_remap_mode	mode=4
+compact_ready	tiles=1296	local_prefix_tiles=2304	return_bytes=6635520	forward_bytes=51277568
+peer_ready	bytes=88583936	inputs=70151936
+peer_pair	1	indirect_delta=12	output_bytes=18432000
+peer_pair	2	indirect_delta=12	output_bytes=18432000
+peer_pair	3	indirect_delta=12	output_bytes=18432000
+peer_pair	4	indirect_delta=12	output_bytes=18432000
+peer_pair	120	indirect_delta=12	output_bytes=18432000
+peer_pair	240	indirect_delta=12	output_bytes=18432000
+peer_pair	360	indirect_delta=12	output_bytes=18432000
+peer_pair	480	indirect_delta=12	output_bytes=18432000
+peer_pair	600	indirect_delta=12	output_bytes=18432000
+peer_pair	720	indirect_delta=12	output_bytes=18432000
+peer_pair	840	indirect_delta=12	output_bytes=18432000
+peer_pair	960	indirect_delta=12	output_bytes=18432000
+peer_pair	1080	indirect_delta=12	output_bytes=18432000
+peer_pair	1200	indirect_delta=12	output_bytes=18432000
+peer_pair	1320	indirect_delta=12	output_bytes=18432000
+peer_pair	1440	indirect_delta=12	output_bytes=18432000
+peer_pair	1560	indirect_delta=12	output_bytes=18432000
